@@ -94,7 +94,6 @@
 - [art. 73](art-073.md)
 - [art. 74](art-074.md)
 - [Art. 75. · (Legge 26 giugno 1990, n. 162, art. 15, commi 1, 2 e 3) Sanzioni amministrative](art-075.md)
-- [art. 76](art-076.md)
 - [Art. 77. · (Legge 26 giugno 1990, n. 162, art. 16, comma 1) Abbandono di siringhe](art-077.md)
 - [Art. 78. · (Legge 26 giugno 1990, n. 162, art. 16, commi 1 e 2) Quantificazione delle sostanze](art-078.md)
 - [Art. 79. · (Legge 26 giugno 1990, n. 162, art. 17, comma 1) Agevolazione dell'uso di sostanze stupefacenti o psicotrope](art-079.md)
