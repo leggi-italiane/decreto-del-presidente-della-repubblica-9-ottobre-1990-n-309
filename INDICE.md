@@ -109,7 +109,7 @@
 - [art. 87](art-087.md)
 - [art. 88](art-088.md)
 - [art. 89](art-089.md)
-- [Art. 90. · (Legge 26 giugno 1990, n. 162, art. 24, comma 1) Sospensione dell'esecuzione della pena detentiva](art-090.md)
+- [Art. 90. · Legge 26 giugno 1990, n. 162, art. 24, comma 1) Sospensione dell'esecuzione della pena detentiva](art-090.md)
 - [Art. 91. · (Legge 26 giugno 1990, n. 162, art. 24, comma 1) Istanza per la sospensione dell'esecuzione](art-091.md)
 - [Art. 92. · (Legge 26 giugno 1990, n. 162, art. 24, comma 1) Procedimento innanzi alla sezione di sorveglianza](art-092.md)
 - [Art. 93. · (Legge 26 giugno 1990, n. 162, art. 24, comma 1) Estinzione del reato. Revoca della sospensione](art-093.md)
