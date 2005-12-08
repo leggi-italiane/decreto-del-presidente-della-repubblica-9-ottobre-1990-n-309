@@ -113,6 +113,7 @@
 - [Art. 92. · (Legge 26 giugno 1990, n. 162, art. 24, comma 1) Procedimento innanzi alla sezione di sorveglianza](art-092.md)
 - [Art. 93. · (Legge 26 giugno 1990, n. 162, art. 24, comma 1) Estinzione del reato. Revoca della sospensione](art-093.md)
 - [art. 94](art-094.md)
+- [Art. 94-bis. · (Concessione dei benefici ai recidivi).](art-094-bis.md)
 - [art. 95](art-095.md)
 - [art. 96](art-096.md)
 - [XIX](altro/chp_XIX.md)

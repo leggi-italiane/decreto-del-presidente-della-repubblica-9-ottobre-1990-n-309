@@ -1,0 +1,3 @@
+## Art. 94-bis. · (Concessione dei benefici ai recidivi).
+
+1. La sospensione dell'esecuzione della pena detentiva e l'affidamento in prova in casi particolari nei confronti di persona tossicodipendente o alcooldipendente, cui sia stata applicata la recidiva prevista dall'articolo 99, quarto comma, del codice penale, possono essere concessi se la pena detentiva inflitta o ancora da scontare non supera i tre anni. La sospensione dell'esecuzione della pena detentiva e l'affidamento in prova in casi particolari nei confronti di persona tossicodipendente o alcooldipendente, cui sia stata applicata la recidiva prevista dall'articolo 99, quarto comma, del codice penale, possono essere concessi una sola volta
