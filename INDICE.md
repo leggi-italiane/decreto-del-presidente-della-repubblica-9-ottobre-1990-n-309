@@ -89,7 +89,7 @@
 - [Art. 70. · (Sostanze suscettibili di impiego per la produzione di sostanze stupefacenti o psicotrope).](art-070.md)
 - [TITOLO VIII · DELLA REPRESSIONE DELLE ATTIVITA' ILLECITE Capo I DISPOSIZIONI PENALI E SANZIONI AMMINISTRATIVE](altro/chp_XVII.md)
 - [Art. 72. · (Legge 26 giugno 1990, n. 162, art. 13, comma 1) Attivita' illecite](art-072.md)
-- [Art. 73.](art-073.md)
+- [art. 73](art-073.md)
 - [art. 74](art-074.md)
 - [Art. 75. · (Condotte integranti illeciti amministrativi).](art-075.md)
 - [Art. 75-bis. · (Provvedimenti a tutela della sicurezza pubblica).](art-075-bis.md)
