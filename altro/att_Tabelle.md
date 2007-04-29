@@ -16,7 +16,7 @@ Parte di provvedimento in formato grafico
 
 Tabella II Sezione C
 
-Ricetta da rinnovarsi volta per volta
+...
 
 Composizioni medicinali contenenti:
 
@@ -30,31 +30,19 @@ PENTAZOCINA
 
 TABELLA II SEZIONE D
 
-Ricetta da rinnovarsi volta per volta
+...
 
-Per i medicinali contrassegnati con \*\* prescritti per il trattamento del dolore severo in corso di patologia neoplastica o
+...
 
-degenerativa (allegato III-bis): Ricetta a ricalco
-
-COMPOSIZIONI ad uso diverso da quello parenterale, le quali in associazione con altri principi attivi o in quantita' totale per confezione non superiore alla dose massima delle 24h (FU Tabella n. 8) contengono acetildiidrocodeina, codeina\*\*, diidrocodeina\*\*, etilmorfina, folcodina, nicocodina, nicodicodina, norcodeina e loro sali per un quantitativo complessivo delle suddette sostanze, espresso come base anidra, compreso tra 1'1 per cento e il 2,5 per cento inclusi o per le composizioni monodose una quantita' superiore a 0,010 g per unita' di somministrazione per via orale o a 0,020 g per unita' di somministrazione per via rettale, fino ad un massimo di 0,100 g per unita' di somministrazione e comunque in quantita' totale, per ciascuna confezione, non superiore a 0,500 g delle suddette sostanze; le suddette composizioni debbono essere tali da impedire praticamente il recupero dello stupefacente con facili ed
-
-estemporanei procedimenti estrattivi.
+COMPOSIZIONI ad uso diverso da quello parenterale, le quali in associazione con altri principi attivi o in quantita' totale per confezione non superiore alla dose massima delle 24h (FU Tabella n. 8) contengono acetildiidrocodeina, codeina\*\*, diidrocodeina\*\*, etilmorfina, folcodina, nicocodina, nicodicodina, norcodeina e loro sali per un quantitativo complessivo delle suddette sostanze, espresso come base anidra, compreso tra 1'1 per cento e il 2,5 per cento inclusi o per le composizioni monodose una quantita' superiore a 0,010 g per unita' di somministrazione per via orale o a 0,020 g per unita' di somministrazione per via rettale, fino ad un massimo di 0,100 g per unita' di somministrazione e comunque in quantita' totale, per ciascuna confezione, non superiore a 0,500 g delle suddette sostanze; le suddette composizioni debbono essere tali da impedire praticamente il recupero dello stupefacente con facili ed estemporanei procedimenti estrattivi.
 
 COMPOSIZIONI ad uso diverso da quello parenterale, le quali in associazione con altri principi attivi non stupefacenti, contengono alcaloidi totali dell'oppio con equivalente ponderale in morfina, espresso come base anidra, non superiore allo 0,05 per cento; le suddette composizioni debbono essere tali da impedire praticamente il recupero dello stupefacente con facili ed estemporanei procedimenti estrattivi.
 
-COMPOSIZIONI di difenossilato contenenti, per unita' di dosaggio, come massimo 2,5 mg di difenossilato calcolato come base anidra e come minimo una quantita' di solfato di atropina pari all'1 per cento
+COMPOSIZIONI di difenossilato contenenti, per unita' di dosaggio, come massimo 2,5 mg di difenossilato calcolato come base anidra e come minimo una quantita' di solfato di atropina pari all'1 per cento della quantita' di difenossilato.
 
-della quantita' di difenossilato.
-
-COMPOSIZIONI di difenossina contenenti, per unita' di dosaggio, come massimo 0,5 mg di difenossina e come minimo una quantita' di
-
-atropina pari al 5 per cento della quantita' di difenossina.
+COMPOSIZIONI di difenossina contenenti, per unita' di dosaggio, come massimo 0,5 mg di difenossina e come minimo una quantita' di atropina pari al 5 per cento della quantita' di difenossina.
 
 COMPOSIZIONI che contengono, per unita' di somministrazione, non piu di 0,1 g di propiram mescolati ad una quantita' almeno uguale di metilcellulosa.
-
-COMPOSIZIONI per uso diverso da quello iniettabile, le quali contengono destropropossifene in associazione con altri principi
-
-attivi
 
 ...
 
@@ -70,15 +58,13 @@ MIDAZOLAM
 
 TABELLA II SEZIONE E
 
-Ricetta medica
+procedimenti estrattivi
 
-COMPOSIZIONI ad uso diverso da quello parenterale, le quali in associazione con altri principi attivi o in quantita' totale per confezione non superiore alla dose massima delle 24 h (FU Tabella n. 8) contengono acetildiidrocodeina, codeina, diidrocodeina, etilmorfina, folcodina, nicocodina, nicodicodina, norcodeina e loro sali per un quantitativo complessivo delle suddette sostanze, espresso come base anidra, non superiore all' 1 per le composizioni multidose, o per le composizioni monodose una quantita' non superiore a 0,010 g per unita' di somministrazione per via orale o a 0,020 g per unita' di somministrazione per via rettale, e comunque in quantita' totale, per ciascuna confezione, non superiore a 0,250 g delle suddette sostanze; le suddette composizioni debbono essere tali da impedire praticamente il recupero dello stupefacente con facili ed
+...
 
-estemporanei procedimenti estrattivi.
+Composizioni ad uso diverso da quello parenterale, le quali in associazione con altri principi attivi o in quantita' totale per confezione non superiore alla dose massima delle 24 h (F.U. Tabella n. 8) contengono acetildiidrocodeina, codeina, diidrocodeina, etilmorfina, folcodina, nicocodina, nicodicodina, norcodeina e loro sali per un quantitativo complessivo delle suddette sostanze, espresso come base anidra, inferiore all'1% p/p per le composizioni multidose, o per le composizioni monodose una quantita' non superiore a 0,010 g per unita' di somministrazione per via orale o a 0,020 g per unita' di somministrazione per via rettale, e comunque in quantita' totale, per ciascuna confezione, non superiore a 0,250 g delle suddette sostanze; le suddette composizioni debbono essere tali da impedire praticamente il recupero dello stupefacente con facili ed estemporanei procedimenti estrattivi.
 
-COMPOSIZIONI le quali, in associazione con altri principi attivi, contengono i barbiturici od altre sostanze ad azione ipnotico
-
-sedativa comprese nelle tabelle II sezione A e II sezione B.
+COMPOSIZIONI le quali, in associazione con altri principi attivi, contengono i barbiturici od altre sostanze ad azione ipnotico sedativa comprese nelle tabelle II sezione A e II sezione B.
 
 COMPOSIZIONI ad uso diverso da quello parenterale contenenti:
 
@@ -149,3 +135,5 @@ ZALEPLON
 ZOLPIDEM
 
 ZOPICLONE
+
+Composizioni medicinali per uso diverso da quello iniettabile che contengono Destropropossifene in associazione con altri principi attivi.
