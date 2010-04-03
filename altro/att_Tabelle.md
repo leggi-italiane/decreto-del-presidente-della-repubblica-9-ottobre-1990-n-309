@@ -28,19 +28,23 @@ PENTAZOCINA
 
 TABELLA II SEZIONE D
 
-COMPOSIZIONI ad uso diverso da quello parenterale, le quali in associazione con altri principi attivi o in quantita' totale per confezione non superiore alla dose massima delle 24h (FU Tabella n. 8) contengono acetildiidrocodeina, codeina\*\*, diidrocodeina\*\*, etilmorfina, folcodina, nicocodina, nicodicodina, norcodeina e loro sali per un quantitativo complessivo delle suddette sostanze, espresso come base anidra, compreso tra 1'1 per cento e il 2,5 per cento inclusi o per le composizioni monodose una quantita' superiore a 0,010 g per unita' di somministrazione per via orale o a 0,020 g per unita' di somministrazione per via rettale, fino ad un massimo di 0,100 g per unita' di somministrazione e comunque in quantita' totale, per ciascuna confezione, non superiore a 0,500 g delle suddette sostanze; le suddette composizioni debbono essere tali da impedire praticamente il recupero dello stupefacente con facili ed estemporanei procedimenti estrattivi.
+Ricetta da rinnovarsi volta per volta.
 
-Composizioni ad uso diverso da quello parenterale, le quali in associazione con altri principi attivi o in quantita' totale per confezione non superiore alla dose massima delle 24 ore (Tabella n. 8 della Farmacopea ufficiale della Repubblica italiana), contengono ossicodone e suoi sali per un quantitativo complessivo della suddetta sostanza, espresso come base anidra, inferiore al 2,5 per cento incluso per le composizioni multidose o per le composizioni monodose una quantita' non superiore a 0,010 g per unita' di somministrazione per via orale o non superiore a 0,020 g per unita' di somministrazione per via rettale, e comunque in quantita' totale, per ciascuna confezione, non superiore a 0,300 g della suddetta sostanza.
+I medicinali contrassegnati con \*\* sono inclusi nell'allegato III bis.
 
-Le suddette composizioni debbono essere tali da impedire praticamente il recupero dello stupefacente con facili ed estemporanei procedimenti estrattivi.
+COMPOSIZIONI per somministrazioni ad uso diverso da quello parenterale, contenenti acetildiidrocodeina, etilmorfina, folcodina, nicocodina, nicodicodina, norcodeina e loro sali in quantita', espressa in base anidra, superiore a 10 mg fino a 100 mg, per unita' di somministrazione o in quantita' percentuale, espressa in base anidra, compresa tra l'1% ed il 2,5% p/v (peso/volume), della soluzione multidose; composizioni per somministrazione rettale contenenti acetildiidrocodeina, etilmorfina, folcodina, nicocodina, nicodicodina, norcodeina e loro sali in quantita', espressa in base anidra, superiore a 20 mg fino a 100 mg per unita' di somministrazione;
 
-COMPOSIZIONI ad uso diverso da quello parenterale, le quali in associazione con altri principi attivi non stupefacenti, contengono alcaloidi totali dell'oppio con equivalente ponderale in morfina, espresso come base anidra, non superiore allo 0,05 per cento; le suddette composizioni debbono essere tali da impedire praticamente il recupero dello stupefacente con facili ed estemporanei procedimenti estrattivi.
+COMPOSIZIONI per somministrazioni ad uso diverso da quello parenterale contenenti codeina\*\* e diidrocodeina\*\* in quantita', espressa in base anidra, superiore a 10 mg per unita' di somministrazione o in quantita' percentuale, espressa in base anidra, superiore all'1% p/v (peso/volume) della soluzione multidose; composizioni per somministrazione rettale contenenti codeina\*\*, diidrocodeina\*\* e loro sali in quantita', espressa in base anidra, superiore a 20 mg per unita' di somministrazione;
 
-COMPOSIZIONI di difenossilato contenenti, per unita' di dosaggio, come massimo 2,5 mg di difenossilato calcolato come base anidra e come minimo una quantita' di solfato di atropina pari all'1 per cento della quantita' di difenossilato.
+COMPOSIZIONI per somministrazioni ad uso diverso da quello parenterale contenenti fentanyl\*\*, idrocodone\*\*, idromorfone\*\*, morfina\*\*, ossicodone\*\*, ossimorfone\*\*
 
-COMPOSIZIONI di difenossina contenenti, per unita' di dosaggio, come massimo 0,5 mg di difenossina e come minimo una quantita' di atropina pari al 5 per cento della quantita' di difenossina.
+COMPOSIZIONI per somministrazioni ad uso transdermico contenenti buprenorfina\*\*;
 
-COMPOSIZIONI che contengono, per unita' di somministrazione, non piu di 0,1 g di propiram mescolati ad una quantita' almeno uguale di metilcellulosa.
+COMPOSIZIONI di difenossilato contenenti, per unita' di dosaggio, come massimo 2,5 mg di difenossilato calcolato come base anidra e come minimo una quantita' di solfato di atropina pari all'1 per cento della quantita' di difenossilato;
+
+COMPOSIZIONI di difenossina contenenti, per unita' di dosaggio, come massimo 0,5 mg di difenossina e come minimo una quantita' di atropina pari al 5 per cento della quantita' di difenossina;
+
+COMPOSIZIONI che contengono, per unita' di somministrazione, non piu' di 0,1 g di propiram mescolati ad una quantita' almeno uguale di metilcellulosa;
 
 COMPOSIZIONI per uso parenterale contenenti:
 
@@ -50,7 +54,7 @@ DIAZEPAM
 
 LORAZEPAM
 
-MIDAZOLAM
+MIDAZOLAM.
 
 TABELLA II SEZIONE E
 
