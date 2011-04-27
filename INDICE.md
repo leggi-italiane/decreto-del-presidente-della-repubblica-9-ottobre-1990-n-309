@@ -87,7 +87,7 @@
 - [Art. 67. · (Legge 22 dicembre 1975, n. 685, art. 67) Perdita, smarrimento o sottrazione](art-067.md)
 - [art. 68](art-068.md)
 - [TITOLO VII · PRESCRIZIONI PARTICOLARI RELATIVE ALLE SOSTANZE INDICATE NELLA IV, V E NELLA VI TABELLA.](altro/chp_XVI.md)
-- [Art. 70. · (Sostanze suscettibili di impiego per la produzione di sostanze stupefacenti o psicotrope).](art-070.md)
+- [Art. 70. · (Precursori di droghe).](art-070.md)
 - [TITOLO VIII · DELLA REPRESSIONE DELLE ATTIVITA' ILLECITE Capo I DISPOSIZIONI PENALI E SANZIONI AMMINISTRATIVE](altro/chp_XVII.md)
 - [Art. 72. · (Legge 26 giugno 1990, n. 162, art. 13, comma 1) Attivita' illecite](art-072.md)
 - [art. 73](art-073.md)
