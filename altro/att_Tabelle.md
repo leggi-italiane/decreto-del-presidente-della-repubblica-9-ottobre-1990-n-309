@@ -36,7 +36,7 @@ COMPOSIZIONI per somministrazioni ad uso diverso da quello parenterale, contenen
 
 COMPOSIZIONI per somministrazioni ad uso diverso da quello parenterale contenenti codeina\*\* e diidrocodeina\*\* in quantita', espressa in base anidra, superiore a 10 mg per unita' di somministrazione o in quantita' percentuale, espressa in base anidra, superiore all'1% p/v (peso/volume) della soluzione multidose; composizioni per somministrazione rettale contenenti codeina\*\*, diidrocodeina\*\* e loro sali in quantita', espressa in base anidra, superiore a 20 mg per unita' di somministrazione;
 
-COMPOSIZIONI per somministrazioni ad uso diverso da quello parenterale contenenti fentanyl\*\*, idrocodone\*\*, idromorfone\*\*, morfina\*\*, ossicodone\*\*, ossimorfone\*\*
+COMPOSIZIONI per somministrazioni ad uso diverso da quello parenterale contenenti fentanyl\*\*, idrocodone\*\*, idromorfone\*\*, morfina\*\*, ossicodone\*\*, tapentadolo\*\*
 
 COMPOSIZIONI per somministrazioni ad uso transdermico contenenti buprenorfina\*\*;
 
