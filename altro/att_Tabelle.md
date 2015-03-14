@@ -928,7 +928,7 @@ Cannabis (olio)
 
 Cannabis (resina)
 
-Le preparazioni contenenti le sostanze di cui alla presente tabella,in conformita' alle modalita' di cui alla tabella dei medicinali.
+Le preparazioni contenenti le sostanze di cui alla presente tabella, in conformita' alle modalita' di cui alla tabella dei medicinali.
 
 TABELLA III
 
@@ -958,7 +958,7 @@ Secobarbital
 
 I sali delle sostanze di cui sopra, in tutti i casi in cui possono esistere.
 
-Le preparazioni contenenti le sostanze di cui alla presente tabella,in conformita' alle modalita' di cui alla tabella dei medicinali.
+Le preparazioni contenenti le sostanze di cui alla presente tabella, in conformita' alle modalita' di cui alla tabella dei medicinali.
 
 TABELLA IV
 
@@ -1696,11 +1696,11 @@ TABELLA MEDICINALI SEZIONE D
 
 MEDICINALI E SOSTANZE ATTIVE AD USO FARMACEUTICO.
 
-Medicinali soggetti a prescrizione medica da rinnovarsi volta per volta:ricetta non ripetibile. I medicinali contrassegnati con (\*\*) sono inclusi nell'allegato III-bis, e usufruiscono delle modalita' prescrittive semplificate nella terapia del dolore.
+Medicinali soggetti a prescrizione medica da rinnovarsi volta per volta: ricetta non ripetibile. I medicinali contrassegnati con (\*\*) sono inclusi nell'allegato III-bis, e usufruiscono delle modalita' prescrittive semplificate nella terapia del dolore.
 
-COMPOSIZIONI per somministrazioni ad uso diverso da quello parenterale, contenenti acetildiidrocodeina,etilmorfina,folcodina, nicocodina, nicodicodina,norcodeina e loro sali in quantita', espressa in base anidra,superiore a 10 mg fino a 100 mg,per unita' di somministrazione o in quantita' percentuale, espressa in base anidra,compresa tra l'1% ed il 2,5% p/v (peso/volume), della soluzione multidose; composizioni per somministrazione rettale contenenti acetildiidrocodeina,etilmorfina, folcodina, nicocodina, nicodicodina,norcodeina e loro sali in quantita', espressa in base anidra,superiore a 20 mg fino a 100 mg per unita' di somministrazione;
+COMPOSIZIONI per somministrazioni ad uso diverso da quello parenterale, contenenti acetildiidrocodeina, etilmorfina, folcodina, nicocodina, nicodicodina, norcodeina e loro sali in quantita', espressa in base anidra, superiore a 10 mg fino a 100 mg, per unita' di somministrazione o in quantita' percentuale, espressa in base anidra, compresa tra l'1% ed il 2,5% p/v (peso/volume), della soluzione multidose; composizioni per somministrazione rettale contenenti acetildiidrocodeina, etilmorfina, folcodina, nicocodina, nicodicodina, norcodeina e loro sali in quantita', espressa in base anidra, superiore a 20 mg fino a 100 mg per unita' di somministrazione;
 
-COMPOSIZIONI per somministrazioni ad uso diverso da quello parenterale contenenti codeina\*\* o diidrocodeina\*\* in quantita', espressa in base anidra, superiore a 10 mg per unita' di somministrazione o in quantita' percentuale,espressa in base anidra,superiore all'1% p/v (peso/volume)della soluzione multidose; composizioni per somministrazione rettale contenenti codeina\*\*, diidrocodeina\*\* e loro sali in quantita', espressa in base anidra, superiore a 20 mg per unita' di somministrazione;
+COMPOSIZIONI per somministrazioni ad uso diverso da quello parenterale contenenti codeina\*\* o diidrocodeina\*\* in quantita', espressa in base anidra, superiore a 10 mg per unita' di somministrazione o in quantita' percentuale, espressa in base anidra, superiore all'1% p/v (peso/volume) della soluzione multidose; composizioni per somministrazione rettale contenenti codeina\*\*, diidrocodeina\*\* e loro sali in quantita', espressa in base anidra, superiore a 20 mg per unita' di somministrazione;
 
 COMPOSIZIONI per somministrazioni ad uso diverso da quello parenterale contenenti fentanil\*\*, idrocodone\*\*, idromorfone\*\*, morfina\*\*, ossicodone\*\*, ossimorfone\*\*, tapentadolo\*\*
 
@@ -1708,7 +1708,7 @@ COMPOSIZIONI per somministrazioni ad uso transdermico contenenti buprenorfina\*\
 
 COMPOSIZIONI di difenossilato contenenti, per unita' di dosaggio, come massimo 2,5 mg di difenossilato calcolato come base anidra e come minimo una quantita' di solfato di atropina pari all'1 per cento della quantita' di difenossilato;
 
-COMPOSIZIONI di difenossina contenenti,per unita'di dosaggio, come massimo 0,5 mg di difenossina e come minimo una quantita' di atropina pari al 5 per cento della quantita' di difenossina;
+COMPOSIZIONI di difenossina contenenti, per unita' di dosaggio, come massimo 0,5 mg di difenossina e come minimo una quantita' di atropina pari al 5 per cento della quantita' di difenossina;
 
 COMPOSIZIONI che contengono, per unita' di somministrazione, non piu' di 0,1 g di propiram mescolati ad una quantita' almeno uguale di metilcellulosa;
 
@@ -1730,9 +1730,9 @@ MEDICINALI E SOSTANZE ATTIVE AD USO FARMACEUTICO.
 
 Medicinali soggetti a prescrizione medica: ricetta ripetibile.
 
-"Composizioni per somministrazioni ad uso diverso da quello parenterale contenenti acetildiidrocodeina, codeina\*\*, diidrocodeina\*\*,etilmorfina, folcodina, nicocodina, nicodicodina, norcodeina e loro sali in quantita',espressa in base anidra, non superiore a 10 mg per unita' di somministrazione o in quantita' percentuale, espressa in base anidra, inferiore all'1% p/v (peso/volume) della soluzione multidose; Composizioni per somministrazione rettale contenenti acetildiidrocodeina, codeina\*\*, diidrocodeina\*\*, etilmorfina, folcodina, nicocodina, nicodicodina, norcodeina e loro sali in quantita', espressa in base anidra, non superiore a 20 mg per unita' di somministrazione".
+"Composizioni per somministrazioni ad uso diverso da quello parenterale contenenti acetildiidrocodeina, codeina\*\*, diidrocodeina\*\*, etilmorfina, folcodina, nicocodina, nicodicodina, norcodeina e loro sali in quantita', espressa in base anidra, non superiore a 10 mg per unita' di somministrazione o in quantita' percentuale, espressa in base anidra, inferiore all'1% p/v (peso/volume) della soluzione multidose; Composizioni per somministrazione rettale contenenti acetildiidrocodeina, codeina\*\*, diidrocodeina\*\*, etilmorfina, folcodina, nicocodina, nicodicodina, norcodeina e loro sali in quantita', espressa in base anidra, non superiore a 20 mg per unita' di somministrazione".
 
-COMPOSIZIONI le quali, in associazione con altri principi attivi, contengono i barbiturici od altre sostanze ad azione ipnotico edativa comprese nella tabella medicinali sezioni A e B
+COMPOSIZIONI le quali, in associazione con altri principi attivi, contengono i barbiturici od altre sostanze ad azione ipnotico sedativa comprese nella tabella medicinali sezioni A e B
 
 COMPOSIZIONI medicinali per uso diverso da quello iniettabile che contengono destropropossifene in associazione con altri principi attivi
 
