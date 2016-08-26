@@ -48,11 +48,55 @@
 
 \+-------------------------+--------------------------+--------------+
 
+|2-MeO-DIFENIDINA |1-(1-(2-metossifenil) | |
+
+| |-2-feniletil)piperidina | MXP |
+
+\+-------------------------+--------------------------+--------------+
+
+|3,4-DMA NBOMe | 1-(3,4-Dimetossifenil)-N-|N-(orto-metos-|
+
+| |\[(2-metossifenil)metil\] |sibenzil)-3,4-|
+
+| |propan-2-amina |dimetossimfe- |
+
+| | | tamina |
+
+\+-------------------------+--------------------------+--------------+
+
+|3-METILFENTANIL |N-(3-metil-1-fenetil-4- | |
+
+| |piperidil)propioanilide | |
+
+\+-------------------------+--------------------------+--------------+
+
+|3-METILTIOFENTANIL |N-\[3-metil-1-\[2-(2-tienil)| |
+
+| |etil\]4-piperidil\]propiona-| |
+
+| |nilide | |
+
+\+-------------------------+--------------------------+--------------+
+
 | |3-acetil-3-idrossi- | |
 
 | |7,8-deidro-4,5-epossi-n- | |
 
 |3-Monoacetilmorfina |metilmorfinano |3-MAM |
+
+\+-------------------------+--------------------------+--------------+
+
+|4,4-DIMETILAMINOREX |para-metil-4-metilaminorex| 4,4'-DMAR |
+
+\+-------------------------+--------------------------+--------------+
+
+|4-EA NBOMe | 1-(4-Etilfenil)-N-\[(2-me-|N-(orto-Metos-|
+
+| |tossifenil)metil\]propan-2-|sibenzil)-4- |
+
+| |amina |etilamfetamina|
+
+| | | |
 
 \+-------------------------+--------------------------+--------------+
 
@@ -90,9 +134,57 @@
 
 \+-------------------------+--------------------------+--------------+
 
+| 5-APB NBOMe | 1-(Benzofuran-5-il)-N- |N-(orto-Metos-|
+
+| |\[(2-metossifenil)metil\] |sibenzil)-5- |
+
+| |propan-2-amina |(2-aminopropil)|
+
+| | | benzofurano|
+
+\+-------------------------+--------------------------+--------------+
+
 | |5-(2-amino-propil)- | |
 
 |5-APDB |2,3-diidro-benzofurano | |
+
+\+-------------------------+--------------------------+--------------+
+
+|5F-APP-PICA |N-(1-amino-1-ossi-3-fenil-| PX-1 |
+
+| |propan-2-il)-1-(5-fluoro- | |
+
+| |pentil)-1H-indol-3-carbos-| |
+
+| |samide | |
+
+\+-------------------------+--------------------------+--------------+
+
+|5F-APP-PINACA | N-(2-amino-1-benzil-2- | |
+
+| |ossi-etil)-1-(5-fluoropen-| PX-2 |
+
+| |til)indazol-3-carbossamide| |
+
+| | | |
+
+\+-------------------------+--------------------------+--------------+
+
+|5F-PB22 |Chinolin-8-il 1-(5-fluoro-| |
+
+| |pentil)-1H-indol-3-carbos-| |
+
+| |silato | |
+
+\+-------------------------+--------------------------+--------------+
+
+|5-MeO-EIPT | N-etil-N-(2-(5-metossi-1H| N-Etil-N- |
+
+| |-indol-3-il)etil)propan-2-|isopropil-5- |
+
+| |amina |metossitripta-|
+
+| | |mina |
 
 \+-------------------------+--------------------------+--------------+
 
@@ -113,6 +205,26 @@
 | |7,8-deidro-4,5-epossi-N- | |
 
 |6-Monoacetilmorfina |metilmorfinano |6-MAM |
+
+\+-------------------------+--------------------------+--------------+
+
+|AB-CHMINACA | N-\[(1S)-1-(aminocarbonil)| |
+
+| |-2-metilpropil\]-1-(cicloe-| |
+
+| |silmetil)-1H- | |
+
+| |indazol-3-carbossamide | |
+
+\+-------------------------+--------------------------+--------------+
+
+|AB-FUBINACA |N-(1-amino-3-metil-1-ossi-| |
+
+| |butan-2-il)-1-\[(4-fluoro- | |
+
+| |fenil)metil\]in | |
+
+| |dazol-3-carbossamide | |
 
 \+-------------------------+--------------------------+--------------+
 
@@ -146,6 +258,12 @@
 
 \+-------------------------+--------------------------+--------------+
 
+| ACETILFENTANIL |N-fenil-N-\[1-(2-feniletil)|desmetil- |
+
+| |piperidin-4-il\]acetamide |fentanil |
+
+\+-------------------------+--------------------------+--------------+
+
 | |3-O-acetiltetraidro- | |
 
 | |7-alfa-(1-idrossi- | |
@@ -153,6 +271,34 @@
 | |1-metilbutil)- |acetato di |
 
 |Acetorfina |6,14-endoeteno-oripavina |etorfina |
+
+\+-------------------------+--------------------------+--------------+
+
+| ADB-CHMINACA | N-\[1-(aminocarbonil)-2,2-| |
+
+| |dimetilpropil\]-1- | |
+
+| |(cicloesilmetil)-1H- | |
+
+| |indazol-3-carbossamide | |
+
+\+-------------------------+--------------------------+--------------+
+
+| ADB-FUBINACA |N-\[(1S)-1-(aminocarbonil)-| |
+
+| |2-metilpropil\]-1-\[(4-fluo-| |
+
+| |rofenil)metil\]-1H-indazol-| |
+
+| |3-carbossamide | |
+
+\+-------------------------+--------------------------+--------------+
+
+| AFLOQUALONE | 6-Amino-2-(fluorometil)-3| |
+
+| |-(2-metilfenil)-3H-china- | HQ-495 |
+
+| |zolin-4-one | |
 
 \+-------------------------+--------------------------+--------------+
 
@@ -186,17 +332,17 @@
 
 | |N-\[1-(alfa- | |
 
-| |metilfeniletil)- |3- |
+| |metilfeniletil)- | ... |
 
-|Alfametilfentanil |4-piperidil\]propioanilide |metilfentanil |
+|Alfametilfentanil |4-piperidil\]propioanilide |
 
 \+-------------------------+--------------------------+--------------+
 
 | |N-(1-\[1-metil- | |
 
-| |2-(2-tienil)etil\]- |3-metiltio- |
+| |2-(2-tienil)etil\]- | ... |
 
-|Alfametiltiofentanil |4-piperidil\]propioanilide |fentanil |
+|Alfametiltiofentanil |4-piperidil\]propioanilide | |
 
 \+-------------------------+--------------------------+--------------+
 
@@ -247,6 +393,22 @@
 | |2-amino-5-fenil-2- | |
 
 |Aminorex |ossazolina | |
+
+\+-------------------------+--------------------------+--------------+
+
+Analoghi di struttura| | |
+
+|derivanti da INDAZOL-| | |
+
+|3-CARBOSSAMIDE | | |
+
+\+-------------------------+--------------------------+--------------+
+
+|Analoghi di struttura | | |
+
+|derivanti da INDOL-3-| | |
+
+|CARBOSSAMIDE | | |
 
 \+-------------------------+--------------------------+--------------+
 
@@ -302,7 +464,25 @@
 
 \+-------------------------+--------------------------+--------------+
 
+|APP-FUBINACA |N-(1-amino-3-fenil-1-ossi-| |
+
+| |propan-2-il)-1-\[(4-fluoro-| |
+
+| |fenil)metil\]- 1H-indazol-3| |
+
+| |-carbossamide | |
+
+\+-------------------------+--------------------------+--------------+
+
 |Argyreia nervosa semi | | |
+
+\+-------------------------+--------------------------+--------------+
+
+|BB-22 | 1-(cicloesilmetil)-1H-in-| |
+
+| |dolo-3 acido carbossilico-| |
+
+| |8-chinolinil estere\] | |
 
 \+-------------------------+--------------------------+--------------+
 
@@ -457,6 +637,22 @@
 | |idrossicicloesil\]-5-(2- | |
 
 |CP47,497-omologo C8 |metilnonan-2-il)fenolo | |
+
+\+-------------------------+--------------------------+--------------+
+
+|CUMIL-5F-PINACA | 1-(5-Fluoropentil)-N-(1- | |
+
+| |metil-1-feniletil)-1H- | |
+
+| |indazol-3-carbossamide | SGT-25 |
+
+\+-------------------------+--------------------------+--------------+
+
+| DALT | N-\[2-(1H-indol-3-il)etil\]| N,N-diallil- |
+
+| |-N-prop-2-enilprop-2-en-1-| triptamina |
+
+| |amina
 
 \+-------------------------+--------------------------+--------------+
 
@@ -658,6 +854,12 @@
 
 \+-------------------------+--------------------------+--------------+
 
+|ETILFENIDATO | etil-2-fenil-2-(piperidin| |
+
+| |-2-il) acetato | |
+
+\+-------------------------+--------------------------+--------------+
+
 | |3-etilmetilamino- | |
 
 | |1,1-di-(2'-tienil)- | |
@@ -722,6 +924,14 @@
 
 \+-------------------------+--------------------------+--------------+
 
+|FENBUTRAZATO |2-(3-metil-2-fenilmorfo- | |
+
+| |lin-4-il)etil 2-fenilbuta-| |
+
+| |noato | |
+
+\+-------------------------+--------------------------+--------------+
+
 |Fendimetrazina | | |
 
 \+-------------------------+--------------------------+--------------+
@@ -764,6 +974,16 @@
 
 \+-------------------------+--------------------------+--------------+
 
+| FLUBROMAZOLAM | 8-bromo-6-(2-fluorofenil)| |
+
+| |-1-metil-4H-\[1,2,4\]triazo-| |
+
+| |lo-\[4,3a\]\[1,4 | |
+
+| |benzodiazepina | |
+
+\+-------------------------+--------------------------+--------------+
+
 |Folcodina |morfoniletilmorfina |omocodeina |
 
 \+-------------------------+--------------------------+--------------+
@@ -788,21 +1008,25 @@
 
 \+-------------------------+--------------------------+--------------+
 
-|HMMA |d,l-4-Idrossi-3- | |
+| HMMA |d,l-4-Idrossi-3- | |
 
 | | metossimetamfetamina | |
 
 \+-------------------------+--------------------------+--------------+
 
-|HHMA |2-(3,4-Diidrossifenil | |
+| HHMA |2-(3,4-Diidrossifenil | |
 
-| |-N-metilpropilamina | |
+| | -N-metilpropilamina | |
 
 \+-------------------------+--------------------------+--------------+
 
-|HMA |d,l-4-Idrossi | |
+| HMA |d,l-4-Idrossi | |
 
 | |-3metossiamfetamina | |
+
+\+-------------------------+--------------------------+--------------+
+
+|IBOGAINA |12-metossibogamina | endabuse |
 
 \+-------------------------+--------------------------+--------------+
 
@@ -994,6 +1218,20 @@
 
 \+-------------------------+--------------------------+--------------+
 
+| MDMB-CHMICA | Metil-3,3-dimetil-2-«\[(1-|N-«\[1-(cicloe-|
+
+| |(cicloesilmetil)-1H-indol-|silmetil)-1H- |
+
+| |3-il)carboni |indol-3-il\] |
+
+| |l\]amino»butanoato |carbonil»-3- |
+
+| | |metil-valina, |
+
+| | |metil estere|
+
+\+-------------------------+--------------------------+--------------+
+
 | |estere 2-(dimetilamino) | |
 
 | |etilico dell'acido | |
@@ -1078,6 +1316,12 @@
 
 \+-------------------------+--------------------------+--------------+
 
+| METILMETAQUALONE ) |3-(2,4-dimetilfenil)-2- | |
+
+| |metilchinazolin-4-one | MMQ |
+
+|-------------------------+--------------------------+--------------+
+
 |Metilone |(beta-cheto-MDMA) | |
 
 \+-------------------------+--------------------------+--------------+
@@ -1097,6 +1341,22 @@
 | | |3-benzil-6-mi-|
 
 |Mirofina |miristilbenzilmorfina |ristil-morfina|
+
+\+-------------------------+--------------------------+--------------+
+
+|MITRAGININA |16,17-dideidro-9,17-dime- | |
+
+| |tossi-17,18-seco-20-alfa- | |
+
+| |ioimban-16-car | |
+
+| |bossiacido metilestere | |
+
+\+-------------------------+--------------------------+--------------+
+
+|MITRAGYNA SPECIOSA | | |
+
+| pianta (Kratom) | | |
 
 \+-------------------------+--------------------------+--------------+
 
@@ -1159,6 +1419,10 @@
 |N-ossimorfinici (quale | | |
 
 |la N-ossicodeina). | | |
+
+\+-------------------------+--------------------------+--------------+
+
+|MORFINA-N-OSSIDO | N-ossimorfina | genomorfina|
 
 \+-------------------------+--------------------------+--------------+
 
@@ -1241,6 +1505,14 @@
 | |4,4-difenil-6- | |
 
 |Norpipanone |piperidin-3-esanone | |
+
+\+-------------------------+--------------------------+--------------+
+
+| OCFENTANIL |(N-(2-fluorofenil)-2- | |
+
+| |metossi-N-\[1-(2-feniletil)| |
+
+| |-4-piperidil\]acetamide) | |
 
 \+-------------------------+--------------------------+--------------+
 
@@ -1480,6 +1752,12 @@
 
 \+-------------------------+--------------------------+--------------+
 
+| TABERNANTHE IBOGA | | |
+
+| pianta | | |
+
+\+-------------------------+--------------------------+--------------+
+
 | |1-\[1-(2-tienil)cicloesil\] | |
 
 |TCP (tenociclidina) |piperidina | |
@@ -1532,23 +1810,29 @@
 
 \+-------------------------+--------------------------+--------------+
 
+|UR-144 |\[(1-pentilidol-3-il)-(2,2,| |
+
+| |3,3-tetrametilciclopropil)| |
+
+| | metanone\] | |
+
+\+-------------------------+--------------------------+--------------+
+
+| W-18 | 4-Cloro-N-(1-\[2-(4-nitro-| |
+
+| |fenil)etil\]-piperidin-2- | MAB-CHMINACA |
+
+| |ilidene)benzenesulfona- | |
+
+| | mide | |
+
+\+-------------------------+--------------------------+--------------+
+
 |Zipeprolo | | |
 
 \+-------------------------------------------------------------------+
 
-|Qualsiasi forma stereoisomera delle sostanze iscritte nella|
-
-|presente tabella, in tutti i casi in cui possono esistere, salvo|
-
-|che ne sia fatta espressa eccezione. Gli esteri e gli eteri delle|
-
-|sostanze iscritte nella presente tabella, a meno che essi non|
-
-|figurino in altre tabelle, compresi i sali dei suddetti isomeri,|
-
-|esteri ed eteri in tutti i casi in cui questi possono esistere. |
-
-\+-------------------------------------------------------------------+
+|Qualsiasi forma stereoisomera delle sostanze iscritte nella| |presente tabella, in tutti i casi in cui possono esistere, salvo| |che ne sia fatta espressa eccezione. Gli esteri e gli eteri delle| |sostanze iscritte nella presente tabella, a meno che essi non| |figurino in altre tabelle, compresi i sali dei suddetti isomeri,| |esteri ed eteri in tutti i casi in cui questi possono esistere. |+-------------------------------------------------------------------+
 
 |Le preparazioni contenenti le sostanze di cui alla presente|
 
@@ -1737,6 +2021,8 @@ Etifossina
 Etil loflazepato
 
 Etinamato
+
+Fenazepam
 
 Fencamfamina
 
@@ -2185,6 +2471,18 @@ La sostanza Tramadolo e' stata esclusa dalla presente tabella ai sensi del DM 19
 | |etil\]-4-piperidil\] | |
 
 |Sufentanil |propioanilide | |
+
+\+-------------------+----------------------+-----------------------+
+
+|Sufentanil (\*\*) | | |
+
+| limitatamente alle| | |
+
+| composizioni per | | |
+
+|somministrazioni ad| | |
+
+|uso sublinguale | | |
 
 \+-------------------+----------------------+-----------------------+
 
@@ -2818,7 +3116,7 @@ Qualsiasi forma stereoisomera delle sostanze iscritte nella presente tabella, in
 
 | |1-cicloesil-2- | |
 
-|Propilesedrina |metilaminopropano | |
+|Propilesedrina\* |metilaminopropano | |
 
 \+--------------------+-----------------------+---------------------+
 
@@ -2930,6 +3228,8 @@ Qualsiasi forma stereoisomera delle sostanze iscritte nella presente tabella, in
 
 I sali delle sostanze iscritte nella presente tabella, in tutti i casi in cui questi possono esistere.
 
+\*Sono espressamente esclusi dalla presente tabella utilizzi della Propilesedrina diversi dalla fabbricazione di Barbesaclone.
+
 \---------------------------------------------------------------------
 
 \---------------------------------------------------------------------
@@ -2986,13 +3286,17 @@ somministrazione o in quantita' percentuale, espressa in base anidra, superiore 
 
 \---------------------------------------------------------------------
 
-COMPOSIZIONI per somministrazioni ad uso diverso da quello parenterale contenenti fentanil\*\*, idrocodone\*\*, idromorfone\*\*,
-
-morfina\*\*, ossicodone\*\*, ossimorfone\*\*, tapentadolo\*\*
+COMPOSIZIONI per somministrazioni ad uso diverso da quello parenterale contenenti fentanil\*\*, idrocodone\*\*, idromorfone\*\*, morfina\*\*, ossicodone\*\*, ossimorfone\*\*, tapentadolo\*\*
 
 \---------------------------------------------------------------------
 
 COMPOSIZIONI per somministrazioni ad uso transdermico contenenti buprenorfina\*\*;
+
+\---------------------------------------------------------------------
+
+COMPOSIZIONI per somministrazioni sublinguali contenenti
+
+Sufentanil (\*\*) .
 
 \---------------------------------------------------------------------
 
