@@ -14,6 +14,12 @@
 
 \+-------------------------+--------------------------+--------------+
 
+|2-Acriloilfentanil |N-(1-fenetilpiperidin-4- | Acrilfentanil|
+
+| |il)-N-fenilacrilamide | |
+
+\+-------------------------+--------------------------+--------------+
+
 | |4-bromo-2,5-dimetossi- | |
 
 |2C-B |feniletilamina | |
@@ -54,7 +60,7 @@
 
 \+-------------------------+--------------------------+--------------+
 
-|3,4-DMA NBOMe | 1-(3,4-Dimetossifenil)-N-|N-(orto-metos-|
+| 3,4-DMA NBOMe | 1-(3,4-Dimetossifenil)-N-|N-(orto-metos-|
 
 | |\[(2-metossifenil)metil\] |sibenzil)-3,4-|
 
@@ -70,7 +76,7 @@
 
 \+-------------------------+--------------------------+--------------+
 
-|3-METILTIOFENTANIL |N-\[3-metil-1-\[2-(2-tienil)| |
+| 3-METILTIOFENTANIL |N-\[3-metil-1-\[2-(2-tienil)| |
 
 | |etil\]4-piperidil\]propiona-| |
 
@@ -86,11 +92,11 @@
 
 \+-------------------------+--------------------------+--------------+
 
-|4,4-DIMETILAMINOREX |para-metil-4-metilaminorex| 4,4'-DMAR |
+| 4,4-DIMETILAMINOREX |para-metil-4-metilaminorex|4,4'-DMAR |
 
 \+-------------------------+--------------------------+--------------+
 
-|4-EA NBOMe | 1-(4-Etilfenil)-N-\[(2-me-|N-(orto-Metos-|
+| 4-EA NBOMe | 1-(4-Etilfenil)-N-\[(2-me-|N-(orto-Metos-|
 
 | |tossifenil)metil\]propan-2-|sibenzil)-4- |
 
@@ -140,7 +146,7 @@
 
 | |propan-2-amina |(2-aminopropil)|
 
-| | | benzofurano|
+| | | benzofurano |
 
 \+-------------------------+--------------------------+--------------+
 
@@ -150,7 +156,7 @@
 
 \+-------------------------+--------------------------+--------------+
 
-|5F-APP-PICA |N-(1-amino-1-ossi-3-fenil-| PX-1 |
+| 5F-APP-PICA |N-(1-amino-1-ossi-3-fenil-| PX-1 |
 
 | |propan-2-il)-1-(5-fluoro- | |
 
@@ -160,7 +166,7 @@
 
 \+-------------------------+--------------------------+--------------+
 
-|5F-APP-PINACA | N-(2-amino-1-benzil-2- | |
+| 5F-APP-PINACA | N-(2-amino-1-benzil-2- | |
 
 | |ossi-etil)-1-(5-fluoropen-| PX-2 |
 
@@ -170,7 +176,7 @@
 
 \+-------------------------+--------------------------+--------------+
 
-|5F-PB22 |Chinolin-8-il 1-(5-fluoro-| |
+| 5F-PB22 |Chinolin-8-il 1-(5-fluoro-| |
 
 | |pentil)-1H-indol-3-carbos-| |
 
@@ -178,7 +184,7 @@
 
 \+-------------------------+--------------------------+--------------+
 
-|5-MeO-EIPT | N-etil-N-(2-(5-metossi-1H| N-Etil-N- |
+| 5-MeO-EIPT | N-etil-N-(2-(5-metossi-1H| N-Etil-N- |
 
 | |-indol-3-il)etil)propan-2-|isopropil-5- |
 
@@ -208,7 +214,7 @@
 
 \+-------------------------+--------------------------+--------------+
 
-|AB-CHMINACA | N-\[(1S)-1-(aminocarbonil)| |
+| AB-CHMINACA | N-\[(1S)-1-(aminocarbonil)| |
 
 | |-2-metilpropil\]-1-(cicloe-| |
 
@@ -218,7 +224,7 @@
 
 \+-------------------------+--------------------------+--------------+
 
-|AB-FUBINACA |N-(1-amino-3-metil-1-ossi-| |
+| AB-FUBINACA |N-(1-amino-3-metil-1-ossi-| |
 
 | |butan-2-il)-1-\[(4-fluoro- | |
 
@@ -332,15 +338,15 @@
 
 | |N-\[1-(alfa- | |
 
-| |metilfeniletil)- | ... |
+| |metilfeniletil)- | |
 
-|Alfametilfentanil |4-piperidil\]propioanilide |
+|Alfametilfentanil |4-piperidil\]propioanilide | |
 
 \+-------------------------+--------------------------+--------------+
 
 | |N-(1-\[1-metil- | |
 
-| |2-(2-tienil)etil\]- | ... |
+| |2-(2-tienil)etil\]- | |
 
 |Alfametiltiofentanil |4-piperidil\]propioanilide | |
 
@@ -396,7 +402,7 @@
 
 \+-------------------------+--------------------------+--------------+
 
-Analoghi di struttura| | |
+|Analoghi di struttura | | |
 
 |derivanti da INDAZOL-| | |
 
@@ -404,7 +410,7 @@ Analoghi di struttura| | |
 
 \+-------------------------+--------------------------+--------------+
 
-|Analoghi di struttura | | |
+| Analoghi di struttura | | |
 
 |derivanti da INDOL-3-| | |
 
@@ -464,7 +470,7 @@ Analoghi di struttura| | |
 
 \+-------------------------+--------------------------+--------------+
 
-|APP-FUBINACA |N-(1-amino-3-fenil-1-ossi-| |
+| APP-FUBINACA |N-(1-amino-3-fenil-1-ossi-| |
 
 | |propan-2-il)-1-\[(4-fluoro-| |
 
@@ -478,7 +484,7 @@ Analoghi di struttura| | |
 
 \+-------------------------+--------------------------+--------------+
 
-|BB-22 | 1-(cicloesilmetil)-1H-in-| |
+| BB-22 | 1-(cicloesilmetil)-1H-in-| |
 
 | |dolo-3 acido carbossilico-| |
 
@@ -640,7 +646,7 @@ Analoghi di struttura| | |
 
 \+-------------------------+--------------------------+--------------+
 
-|CUMIL-5F-PINACA | 1-(5-Fluoropentil)-N-(1- | |
+| CUMIL-5F-PINACA | 1-(5-Fluoropentil)-N-(1- | |
 
 | |metil-1-feniletil)-1H- | |
 
@@ -652,7 +658,7 @@ Analoghi di struttura| | |
 
 | |-N-prop-2-enilprop-2-en-1-| triptamina |
 
-| |amina
+| |amina | |
 
 \+-------------------------+--------------------------+--------------+
 
@@ -822,6 +828,12 @@ Analoghi di struttura| | |
 
 \+-------------------------+--------------------------+--------------+
 
+|DOC |4-cloro-2,5-dimetossiamfe-| |
+
+| |tamina | |
+
+\+-------------------------+--------------------------+--------------+
+
 |DOET (4-etil-2,5- |(±)-4-etil-2,5-dimetossi- | |
 
 |dimetossiamfetamina) |alfa-feniletilamina | |
@@ -854,7 +866,7 @@ Analoghi di struttura| | |
 
 \+-------------------------+--------------------------+--------------+
 
-|ETILFENIDATO | etil-2-fenil-2-(piperidin| |
+| ETILFENIDATO | etil-2-fenil-2-(piperidin| |
 
 | |-2-il) acetato | |
 
@@ -924,7 +936,7 @@ Analoghi di struttura| | |
 
 \+-------------------------+--------------------------+--------------+
 
-|FENBUTRAZATO |2-(3-metil-2-fenilmorfo- | |
+| FENBUTRAZATO |2-(3-metil-2-fenilmorfo- | |
 
 | |lin-4-il)etil 2-fenilbuta-| |
 
@@ -1228,7 +1240,7 @@ Analoghi di struttura| | |
 
 | | |metil-valina, |
 
-| | |metil estere|
+| | |metil estere |
 
 \+-------------------------+--------------------------+--------------+
 
@@ -1422,7 +1434,7 @@ Analoghi di struttura| | |
 
 \+-------------------------+--------------------------+--------------+
 
-|MORFINA-N-OSSIDO | N-ossimorfina | genomorfina|
+|MORFINA-N-OSSIDO | N-ossimorfina | genomorfina |
 
 \+-------------------------+--------------------------+--------------+
 
@@ -1752,7 +1764,7 @@ Analoghi di struttura| | |
 
 \+-------------------------+--------------------------+--------------+
 
-| TABERNANTHE IBOGA | | |
+|TABERNANTHE IBOGA | | |
 
 | pianta | | |
 
@@ -2476,9 +2488,9 @@ La sostanza Tramadolo e' stata esclusa dalla presente tabella ai sensi del DM 19
 
 |Sufentanil (\*\*) | | |
 
-| limitatamente alle| | |
+|limitatamente alle | | |
 
-| composizioni per | | |
+|composizioni per | | |
 
 |somministrazioni ad| | |
 
@@ -3116,7 +3128,7 @@ Qualsiasi forma stereoisomera delle sostanze iscritte nella presente tabella, in
 
 | |1-cicloesil-2- | |
 
-|Propilesedrina\* |metilaminopropano | |
+|Propilesedrina \* |metilaminopropano | |
 
 \+--------------------+-----------------------+---------------------+
 
@@ -3228,7 +3240,9 @@ Qualsiasi forma stereoisomera delle sostanze iscritte nella presente tabella, in
 
 I sali delle sostanze iscritte nella presente tabella, in tutti i casi in cui questi possono esistere.
 
-\*Sono espressamente esclusi dalla presente tabella utilizzi della Propilesedrina diversi dalla fabbricazione di Barbesaclone.
+\* Sono espressamente esclusi dalla presente tabella utilizzi
+
+della Propilesedrina diversi dalla fabbricazione di Barbesaclone.
 
 \---------------------------------------------------------------------
 
@@ -3296,7 +3310,7 @@ COMPOSIZIONI per somministrazioni ad uso transdermico contenenti buprenorfina\*\
 
 COMPOSIZIONI per somministrazioni sublinguali contenenti
 
-Sufentanil (\*\*) .
+Sufentanil (\*\*).
 
 \---------------------------------------------------------------------
 
