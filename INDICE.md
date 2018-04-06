@@ -104,6 +104,7 @@
 - [Art. 83. · (Legge 22 dicembre 1975, n. 685, art. 77) Prescrizioni abusive](art-083.md)
 - [Art. 84. · (Legge 26 giugno 1990, n. 162, art. 21, comma 1) Divieto di propaganda pubblicitaria](art-084.md)
 - [Art. 85. · (Legge 26 giugno 1990, n. 162, art. 22, comma 1) Pene accessorie](art-085.md)
+- [Art. 85-bis. · (Ipotesi particolare di confisca).](art-085-bis.md)
 - [Art. 86. · (Legge 26 giugno 1990, n. 162, art. 23, comma 1) Espulsione dello straniero condannato](art-086.md)
 - [TITOLO VIII · DELLA REPRESSIONE DELLE ATTIVITA' ILLECITE Capo II DISPOSIZIONI PROCESSUALI E DI ESECUZIONE](altro/chp_XVIII.md)
 - [art. 87](art-087.md)
