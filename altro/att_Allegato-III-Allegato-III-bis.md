@@ -14,6 +14,8 @@ Idrocodone
 
 Idromorfone
 
+Medicinali a base di cannabis per il trattamento sintomatico di supporto ai trattamenti standard
+
 Metadone
 
 Morfina

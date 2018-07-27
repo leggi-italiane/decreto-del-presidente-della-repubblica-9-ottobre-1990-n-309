@@ -116,7 +116,7 @@
 
 \+-------------------------+--------------------------+--------------+
 
-| 25E-NBOMe |(2-(2,5-dimetossi-4- | |
+|25E-NBOMe |(2-(2,5-dimetossi-4- | |
 
 | |-etilfenil)-N-(2-metossi- | |
 
@@ -124,7 +124,7 @@
 
 \+-------------------------+--------------------------+--------------+
 
-| 25H-NBOMe |(2-(2,5-Dimetossifenil) | |
+|25H-NBOMe |(2-(2,5-Dimetossifenil) | |
 
 | |-N-\[(2metossifenil)me- | |
 
@@ -200,7 +200,21 @@
 
 \+-------------------------+--------------------------+--------------+
 
-| 4F-NEB |(2-(etilamino)-1-(4-fluo- |(4-Fluoro-N- |
+|4-MEC |(2-etilamino-1-p- |(2-Etilammino-|
+
+| |tolilpropan-1-one) |1-(4-metilfen-|
+
+| | |il)-1-propano-|
+
+| | |ne) |
+
+| | |4-metiletcati-|
+
+| | |none |
+
+\+-------------------------+--------------------------+--------------+
+
+|4F-NEB |(2-(etilamino)-1-(4-fluo- |(4-Fluoro-N- |
 
 | |rofenil)butan-1-one) |Etilbufedro- |
 
@@ -240,9 +254,9 @@
 
 | |\[(2-metossifenil)metil\] |sibenzil)-5- |
 
-| |propan-2-amina |(2-aminopropil)|
+| |propan-2-amina |(2-aminopropil|
 
-| | | benzofurano |
+| | |) benzofurano |
 
 \+-------------------------+--------------------------+--------------+
 
@@ -257,6 +271,20 @@
 | |etilpropan-2-amina) |minopropyl) |
 
 | | |benzofuran) |
+
+\+-------------------------|--------------------------|--------------+
+
+|5F-APINACA |(N-(adamantan-1-il)-1- |(N-(1-adamant-|
+
+| |(5-fluoropentil)-1H- |il)-1-(5-fluo-|
+
+| |indaziol-3-carbossamide |ropentil)-1H- |
+
+| | |indazolo-3- |
+
+| | |carbossammide)|
+
+| | |5F-AKB-48 |
 
 \+-------------------------+--------------------------+--------------+
 
@@ -522,6 +550,22 @@
 
 \+-------------------------+--------------------------+--------------+
 
+|ALFA - PVT |(2-(pirrolidin-1-il)-1- |(Alpha-pyrrol-|
+
+| |(tiofen-2-il)pentan-1-one)|idinopentioth-|
+
+| | |iophenone) |
+
+| | |(alfa-pirro |
+
+| | |lidinopentioti|
+
+| | |ofenone) |
+
+| | |(α-PVT) |
+
+\+-------------------------+--------------------------+--------------+
+
 |Alfentanil | | |
 
 \+-------------------------+--------------------------+--------------+
@@ -742,11 +786,27 @@
 
 \+-------------------------+--------------------------+--------------+
 
+|BUFEDRONE |(2-(metilamino)-1- |(α - methylam-|
+
+| |fenilbutan-1-one) |ino-butyrophe-|
+
+| | |none) |
+
+\+-------------------------+--------------------------+--------------+
+
 | |1-(1,3-benzodiossol-5- | |
 
 | |il)-2-(metilamino) | |
 
 |Butilone |butan-1-one |bk-MBDB |
+
+\+-------------------------|--------------------------|--------------|
+
+|BUTIRFENTANIL |(N-fenil-N-\[1-(2-feniletil| |
+
+| |)-4-piperidinil\]-butanami-| |
+
+| |de) | |
 
 \+-------------------------+--------------------------+--------------+
 
@@ -1079,6 +1139,18 @@
 |Etilmorfina |3-O-etilmorfina | |
 
 \+-------------------------+--------------------------+--------------+
+
+|ETILONE |(2-(etilamino)-1 -(3,4 |(2-etilamino-1|
+
+| |metilendiossifenil)- |-(3,4-metilen-|
+
+| |propan-1-one) |ediossifenil) |
+
+| | |propan-1-one) |
+
+| | |Bk-MDEA |
+
+\--------------------------+--------------------------+--------------+
 
 | |1-dietilaminoetil- | |
 
@@ -1662,6 +1734,14 @@
 
 \+-------------------------+--------------------------+--------------+
 
+|MPA |(N-Metil-1-(tiofen-2il) |Metiopropamina|
+
+| |propan-2-ammina) |Metiltienprop-|
+
+| | |amina |
+
+\+-------------------------+--------------------------+--------------+
+
 | |estere propionico | |
 
 | |dell'1-metil-4-fenil- | |
@@ -1816,6 +1896,18 @@
 
 \+-------------------------+--------------------------+--------------+
 
+|PENTEDRONE |(2-(metilamino)-1- |(α-Methylamin-|
+
+| |fenilpentan-1-one) |o-valeropheno-|
+
+| | |ne |
+
+| | |(α-etil-metca-|
+
+| | |tinone) |
+
+\+-------------------------+--------------------------+--------------+
+
 | |estere acetico | |
 
 | |dell'1-feniletil- | |
@@ -1908,7 +2000,7 @@
 
 \+-------------------------+--------------------------+--------------+
 
-| PRE-084 |(2-(morfolin-4-il)etil 1- | |
+|PRE-084 |(2-(morfolin-4-il)etil 1- | |
 
 | |fenilcicloesano-1- | |
 
@@ -3251,6 +3343,8 @@ Qualsiasi forma stereoisomera delle sostanze iscritte nella presente tabella, in
 |origine vegetale a | | |
 
 |base di Cannabis | | |
+
+| (\*\*) | | |
 
 |(sostanze e | | |
 
