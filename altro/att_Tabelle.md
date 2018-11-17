@@ -142,6 +142,18 @@
 
 \+-------------------------+--------------------------+--------------+
 
+|3-Fenilpropanoilfen- |N-phenyl-N-\[1-(2-phenylet-|N-fenil-N-\[1- |
+
+|tanil |hyl)-4-piperidinyl\]-ben- |(2-feniletil) |
+
+| |zenepropanamide |piperidin-4- |
+
+| | |il\]-3-fenil- |
+
+| | |propanamide |
+
+\+-------------------------+--------------------------+--------------+
+
 |3-METILFENTANIL |N-(3-metil-1-fenetil-4- | |
 
 | |piperidil)propioanilide | |
@@ -189,6 +201,36 @@
 | |( (RS)-1-(4-fluorofenil) | |
 
 |4 Fluoroamfetamina |propan-2-amina) |4-FA |
+
+\+-------------------------+--------------------------+--------------+
+
+|4-Fluoroisobutirfenta- |N-(4-fluorophenyl)-N-(1- |N-(4-fluoro |
+
+|nil (4F-iBF) |phenethylpiperidin-4-yl) |phenyl)-2- |
+
+| |isobutyramide |methyl-N-\[1- |
+
+| | |(2-phenyle- |
+
+| | |thyl)piperi- |
+
+| | |din-4-yl\] pro-|
+
+| | |pamide |
+
+| | | |
+
+| | |N-(4-fluorofe-|
+
+| | |nil)-2-metil- |
+
+| | |N-\[1-(2-feni- |
+
+| | |letil)piperi- |
+
+| | |din-4-il\]pro- |
+
+| | |panamide |
 
 \+-------------------------+--------------------------+--------------+
 
@@ -710,6 +752,16 @@
 
 \+-------------------------+--------------------------+--------------+
 
+|Benzilfentanil |N-(1-benzylpiperidin-4-yl)|N-fenil-N-\[1- |
+
+| |-N-phenylpropanamide |(fenilmetil)-4|
+
+| | |-piperidinil\]-|
+
+| | |propanamide |
+
+\+-------------------------+--------------------------+--------------+
+
 |Benzilmorfina |3-O-benzilmorfina |ipesandrina |
 
 \+-------------------------+--------------------------+--------------+
@@ -727,6 +779,38 @@
 | |3-propionil-1-benzi- | |
 
 |Benzitramide |midazolinil)-piperidine | |
+
+\+-------------------------+--------------------------+--------------+
+
+|Benzodiossolfentanil |N-phenyl-N-\[1-(2-phenyle- |N-fenil-N-\[1- |
+
+| |thyl)piperidin-4-yl\]-2H- |(2-feniletil) |
+
+| |1,3-benzodioxole-5-carbo- |piperidin-4- |
+
+| |xamide |il\]-2H-1,3- |
+
+| | |benzodiossol- |
+
+| | |5-carbos |
+
+| | |samide |
+
+\+-------------------------+--------------------------+--------------+
+
+|Benzoilfentanil |N-(1-phenetylpiperidin-4- |N-fenil-N-\[1- |
+
+| |yl)-N-phenylbenzamide |(2-feniletil) |
+
+| | |piperidin-4- |
+
+| | |il\]benzamide |
+
+| | | |
+
+| | |Fenilfenta- |
+
+| | |nil |
 
 \+-------------------------+--------------------------+--------------+
 
@@ -816,6 +900,38 @@
 
 \+-------------------------+--------------------------+--------------+
 
+|Carfentanil |methyl 1-(2-phenylethyl)-4|acido 4-\[(1- |
+
+| |-(N-propanoylanilino)pipe-|ossopropil)- |
+
+| |ridine-4-carboxylate |fenilammino\]-1|
+
+| | |-(2-feniletil)|
+
+| | |-4-piperidin- |
+
+| | |carbossilico |
+
+| | |metil estere |
+
+| | | |
+
+| | |acido 4-\[(1- |
+
+| | |ossopropril)- |
+
+| | |fenilammino)-1|
+
+| | |-(2-feniletil)|
+
+| | |-4-piperidi- |
+
+| | |noico metil |
+
+| | |estere |
+
+\+-------------------------+--------------------------+--------------+
+
 |Catha edulis pianta | | |
 
 \+-------------------------+--------------------------+--------------+
@@ -835,6 +951,44 @@
 | |1-metil-4- | |
 
 |Chetobemidone |propionilpiperidina | |
+
+\+-------------------------+--------------------------+--------------+
+
+|Ciclopentilfentanil |N-(1-phenylethylpiperidin-|N-(1-fenile- |
+
+| |4-yl)-N-phenylcyclopenta- |tilpiperidin-4|
+
+| |necarboxamide |-il)-N-fenil- |
+
+| | |ciclopentane |
+
+| | |carbossamide |
+
+| | | |
+
+| | |N-fenil-N-\[1- |
+
+| | |(2-feniletil)-|
+
+| | |4-piperidil\] |
+
+| | |ciclopentane- |
+
+| | |carbossamide|
+
+\+-------------------------+--------------------------+--------------+
+
+|Ciclopropilfentanil |N-phenyl-N-\[1-(2-pheyle- |N-fenil-N-\[1- |
+
+| |thyl)piperidin-4-yl\]cyclo-|(2-feniletil) |
+
+| |propanecarboxamide |piperidin-4- |
+
+| | |il\]ciclopropa-|
+
+| | |nocarbossa- |
+
+| | |mide |
 
 \+-------------------------+--------------------------+--------------+
 
@@ -1632,6 +1786,18 @@
 
 \+-------------------------+--------------------------+--------------+
 
+|Metossiacetilfentanil |2-methoxy-N-phenyl-N-\[1-(2|2-metossi-N- |
+
+| |-phenylethyl)-piperidin-4-|fenil-N-\[1-(2-|
+
+| |yl\]acetamide |feniletil)pi- |
+
+| | |peridin-4-il\] |
+
+| | |acetamide |
+
+\+-------------------------+--------------------------+--------------+
+
 | |2-(etilamino)- | |
 
 | |2-(3-metossifenil) | |
@@ -2120,6 +2286,36 @@
 
 \+-------------------------+--------------------------+--------------+
 
+|Tetraidrofuranilfenta- |N-phenyl-N-\[1-(2-phenyle- |N-fenil-N-\[1- |
+
+|nil (THF-F) |thyl)piperidin-4-yl\]tetra-|(2-feniletil) |
+
+| |hydrofuran-2-carboxamide |piperidin-4- |
+
+| | |il\]tetraidro- |
+
+| | |furan-2-car- |
+
+| | |bossamide |
+
+\+-------------------------+--------------------------+--------------+
+
+|Tetrametilciclopropan- |N-phenyl-N-\[1-(2-phenyle- |N-fenil-N-\[1- |
+
+|fentanil |thyl)piperidin-4-yl\]-2,2, |(2-feniletil) |
+
+| |3,3-tetramethylcyclopropa-|piperidin-4- |
+
+| |ne-1-carboxamide |il\]-2,2,3,3- |
+
+| | |tetrametilci- |
+
+| | |clopropan-1- |
+
+| | |carbossamide|
+
+\+-------------------------+--------------------------+--------------+
+
 | |(±)-etil-trans-2- | |
 
 | |(dimetilamino)-1-fenil- | |
@@ -2127,6 +2323,18 @@
 | |3-cicloesene-1- | |
 
 |Tilidina |carbossilato | |
+
+\+-------------------------+--------------------------+--------------+
+
+|Tiofenefentanil |N-(1-phenethylipiperidin- |N-(1-fenetil- |
+
+| |4-yl)-N-phenylthiophene-2-|piperidin-4- |
+
+| |carboxamide |il)-N-fenil- |
+
+| | |tiofene-2-car-|
+
+| | |bossamide |
 
 \+-------------------------+--------------------------+--------------+
 
