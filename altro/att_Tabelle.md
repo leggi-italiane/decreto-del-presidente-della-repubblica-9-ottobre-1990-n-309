@@ -14,7 +14,7 @@
 
 \+-------------------------+--------------------------+--------------+
 
-|1-(1,3-difenilpropan-2 |1-(1,3-difenilpropan-2-il)|1-\[2-fenil-1- |
+| 1-(1,3-difenilpropan-2 |1-(1,3-difenilpropan-2-il)|1-\[2-fenil-1- |
 
 | -il)pirrolidina | pirrolidina |(fenilmetil) |
 
@@ -94,13 +94,13 @@
 
 \+-------------------------+--------------------------+--------------+
 
-|2-FEA |N-etil-1-(2-fluorofenil) |2-fluoroetam- |
+| 2-FEA |N-etil-1-(2-fluorofenil) |2-fluoroetam- |
 
 | |propan-2-amina |fetamina |
 
 \+-------------------------+-----------------------------------------+
 
-|2F-fenmetrazina |2- (2-fluorofenil)-3- |2-FPM |
+| 2F-fenmetrazina |2- (2-fluorofenil)-3- |2-FPM |
 
 | |metilmorfolina | |
 
@@ -190,7 +190,7 @@
 
 \+-------------------------+--------------------------+--------------+
 
-|3-FEA |N-etil-1- (3-fluorofenil) |3-fluoroetam- |
+| 3-FEA |N-etil-1- (3-fluorofenil) |3-fluoroetam- |
 
 | |propan-2-amina |fetamina |
 
@@ -214,13 +214,13 @@
 
 \+-------------------------------------------------------------------+
 
-|3-HO-PCP |3-\[1-(piperidin-1-il) |3-idrossi- |
+| 3-HO-PCP |3-\[1-(piperidin-1-il) |3-idrossi- |
 
-| |cicloesil\] fenolo |fenciclidina|
+| |cicloesil\] fenolo |fenciclidina |
 
 \+-------------------------+--------------------------+--------------+
 
-|3-metilcrotonilfentanil|N-fenil-N-\[1-(2-feniletil)| |
+| 3-metilcrotonilfentanil|N-fenil-N-\[1-(2-feniletil)| |
 
 | |-4-piperidil\]- | |
 
@@ -250,7 +250,7 @@
 
 \+-------------------------+--------------------------+--------------+
 
-|3,4-metilendiossi-U |N-(2-(dimetilamino) | |
+| 3,4-metilendiossi-U |N-(2-(dimetilamino) | |
 
 | -47700 |cicloesil)-N-metilbenzo\[d\]| |
 
@@ -288,7 +288,7 @@
 
 \+-------------------------------------------------------------------+
 
-|4-FEA |N-etil-1-(4-fluorofenil) |4-fluoroetam- |
+| 4-FEA |N-etil-1-(4-fluorofenil) |4-fluoroetam- |
 
 | |propan-2-amina |fetamina |
 
@@ -296,11 +296,11 @@
 
 | |( (RS)-1-(4-fluorofenil) | | |4 Fluoroamfetamina |propan-2-amina) |4-FA |+-------------------------+--------------------------+--------------+
 
-|4-fluoro- |N-(1-benzilpiperidin-4-il)| |
+| 4-fluoro- |N-(1-benzilpiperidin-4-il)| |
 
 |ciclopropilbenzilfentanil|-N-(4-fluorofenil) | |
 
-| |ciclopropanocarbossamide| |
+| |ciclopropanocarbossamide | |
 
 \+-------------------------+--------------------------+--------------+
 
@@ -372,7 +372,7 @@
 
 \+-------------------------+--------------------------+--------------+
 
-|4-HO-BF |N-(4-idrossifenil)-N- |4-idrossibu- |
+| 4-HO-BF |N-(4-idrossifenil)-N- |4-idrossibu- |
 
 | |\[1-(2-feniletil) |tirfentanil |
 
@@ -426,7 +426,7 @@
 
 \+-------------------------------------------------------------------+
 
-|5Cl-bk-MPA |1-(5-clorotiofen-2-il) | |
+| 5Cl-bk-MPA |1-(5-clorotiofen-2-il) | |
 
 | |-2-(metilamino) | |
 
@@ -484,7 +484,7 @@
 
 \+-------------------------------------------------------------------+
 
-|5F-Cumyl-PeGaClone |5- (5-fluoropentil)-2 | |
+| 5F-Cumyl-PeGaClone |5- (5-fluoropentil)-2 | |
 
 | |-(1-metil-1-feniletil) | |
 
@@ -494,7 +494,7 @@
 
 \+-------------------------+--------------------------+--------------+
 
-|5F-MDMB-P7AICA |Metil 2-{\[1- | |
+| 5F-MDMB-P7AICA |Metil 2-{\[1- | |
 
 | |(5-fluoropentil)-1H- | |
 
@@ -600,7 +600,7 @@
 
 \+-------------------------+--------------------------+--------------+
 
-|7-\[2-(\[1-(4-cloro-2,5 |7-\[2-(\[1-(4-cloro-2,5- | |
+| 7-\[2-(\[1-(4-cloro-2,5 |7-\[2-(\[1-(4-cloro-2,5- | |
 
 |-dimetossifenil) |dimetossifenil) | |
 
@@ -614,11 +614,11 @@
 
 \+-------------------------+--------------------------+--------------+
 
-|25E-NBOH |2-\[\[2-(4-etil-2,5 | |
+| 25E-NBOH |2-\[\[2-(4-etil-2,5 | |
 
 | |-dimetossi-fenil) | |
 
-| |etilamino\] metil\] fenolo| |
+| |etilamino\] metil\] fenolo | |
 
 \+-------------------------+--------------------------+--------------+
 
@@ -660,7 +660,7 @@
 
 \+-------------------------+--------------------------+--------------+
 
-|Acetilbenzilfentanil |N-(1-benzil-4-piperidil) | |
+| Acetilbenzilfentanil |N-(1-benzil-4-piperidil) | |
 
 | |-N-fenil-acetamide | |
 
@@ -876,7 +876,7 @@
 
 \+-------------------------+--------------------------+--------------+
 
-|AMT |2-(1H-indol-3-yl)-1 |Alpha- |
+| AMT |2-(1H-indol-3-yl)-1 |Alpha- |
 
 | |-methyl-ethylamine |metiltripta- |
 
@@ -939,6 +939,16 @@
 |derivanti dal | | |
 
 |3-(1-naftoil)indolo | | |
+
+\+-------------------------+--------------------------+--------------+
+
+| Analoghi di struttura | | |
+
+| e derivati del fentanil | | |
+
+|(vedi nota descrittiva in| | |
+
+|calce alla Tabella) | | |
 
 \+-------------------------+--------------------------+--------------+
 
@@ -1046,7 +1056,7 @@
 
 \+-------------------------+--------------------------+--------------+
 
-|Benzoiloilbenzil- |N-(1-benzil-4-piperidil) | |
+| Benzoiloilbenzil- |N-(1-benzil-4-piperidil) | |
 
 | fentanil |-N-fenil-benzamide | |
 
@@ -1108,7 +1118,7 @@
 
 \+-------------------------+--------------------------+--------------+
 
-|Bromadolina/U4793e |4-bromo-N-(2- | |
+| Bromadolina/U4793e |4-bromo-N-(2- | |
 
 | |(dimetilamino) cicloesil) | |
 
@@ -1116,7 +1126,9 @@
 
 \+-------------------------+--------------------------+--------------+
 
-|BUFEDRONE |(2-(metilamino)-1- |(α - methylam-|
+|BUFEDRONE |(2-(metilamino)-1- |(α - methy|
+
+| | | lam-|
 
 | |fenilbutan-1-one) |ino-butyrophe-|
 
@@ -1342,7 +1354,7 @@
 
 \+-------------------------+--------------------------+--------------+
 
-|Descloroketamina |2-(metilamino) | |
+| Descloroketamina |2-(metilamino) | |
 
 | |-2-fenil-cicloesanone | |
 
@@ -1562,13 +1574,13 @@
 
 \+-------------------------+--------------------------+--------------+
 
-|Estere metilico |Metil 7-metil | |
+| Estere metilico |Metil 7-metil | |
 
 |dell'acido lisergico |-6,6a, 8,9-tetraidro-4H- | |
 
 | |indolo \[4,3-fg\] | |
 
-| |chinolina-9-carbossilato| |
+| |chinolina-9-carbossilato | |
 
 \+-------------------------+--------------------------+--------------+
 
@@ -1724,7 +1736,7 @@
 
 \+-------------------------+--------------------------+--------------+
 
-|Fluoroketamina |2-(2-fluorofenil) |2-fluoro- |
+| Fluoroketamina |2-(2-fluorofenil) |2-fluoro- |
 
 | |-2-metilamino-cicloesanone|descloroke- |
 
@@ -1754,7 +1766,7 @@
 
 \+-------------------------+--------------------------+--------------+
 
-|Furanilbenzilfentanil |N-(1-benzilpiperidin | |
+| Furanilbenzilfentanil |N-(1-benzilpiperidin | |
 
 | |-4-il)-N-fenilfuran-2- | |
 
@@ -1858,7 +1870,7 @@
 
 \+-------------------------+--------------------------+--------------+
 
-|Isopropil-U-47700 |3,4-dicloro-N- | |
+| Isopropil-U-47700 |3,4-dicloro-N- | |
 
 | |\[2-(dimetilamino) | |
 
@@ -1996,7 +2008,7 @@
 
 \+-------------------------+--------------------------+--------------+
 
-|mCPP |1-(3-clorofenil)piperazina|Meta- |
+| mCPP |1-(3-clorofenil)piperazina|Meta- |
 
 | | |clorofenil- |
 
@@ -2360,7 +2372,7 @@
 
 \+-------------------------+--------------------------+--------------+
 
-|N-metil-ciclazodone |2-\[ciclopropil(metil) | |
+| N-metil-ciclazodone |2-\[ciclopropil(metil) | |
 
 | |ammino\]-5-fenil- | |
 
@@ -2458,7 +2470,7 @@
 
 \+-------------------------+--------------------------+--------------+
 
-|Para-fluoro-4- |5-(4-fluorofenil)-4 |4-FPO |
+| Para-fluoro-4- |5-(4-fluorofenil)-4 |4-FPO |
 
 |metilaminorex |-metil-4,5-diidro-1,3- | |
 
@@ -2590,7 +2602,7 @@
 
 \+-------------------------+--------------------------+--------------+
 
-|PPAP |1-fenil-N-propilpentan | |
+| PPAP |1-fenil-N-propilpentan | |
 
 | |-2-amina | |
 
@@ -2754,7 +2766,7 @@
 
 \+-------------------------+--------------------------+--------------+
 
-|Tianeptina |Acido 7-\[(3-cloro | |
+| Tianeptina |Acido 7-\[(3-cloro | |
 
 | |-6-metil-5,5- | |
 
@@ -2814,7 +2826,7 @@
 
 \+-------------------------+--------------------------+--------------+
 
-|Troparil |metil 8-metil-3-fenil | |
+| Troparil |metil 8-metil-3-fenil | |
 
 | |-8-azabiciclo \[3.2.1\] | |
 
@@ -2919,6 +2931,18 @@
 |Destrometortano, Destrorfano. |
 
 \+-------------------------------------------------------------------+
+
+|Le sostanze correlate al fentanil comprendono qualsiasi sostanza |
+
+|non altrimenti controllata in una tabella che e' strutturalmente |
+
+|correlata al fentanil mediante una o piu' delle seguenti modifiche:|
+
+| 1. sostituzione della porzione fenilica del gruppo fenetilico con|
+
+qualsiasi monociclo, sostituito o meno nel monociclo;
+
+| 2. sostituzione nel o sul gruppo fenetilico con gruppi alchilici,| |alchenilici, alcossilici, idrossilici, alogeni, aloalchilici,| |amminici o nitrici; | | 3. sostituzione in o sull'anello di piperidina con gruppi| |alchilici, alchenilici, alcossilici, esteri, eterei, idrossilici,| |alogeni, aloalchilici, amminici o nitrici; | | 4. sostituzione dell'anello di anilina con qualsiasi monociclo| |aromatico, sostituito o meno nel o sul monociclo aromatico; | | 5. sostituzione del gruppo N-propionile con un altro gruppo| |acile. |+-------------------------------------------------------------------+
 
 \---------------------------------------------------------------------
 
