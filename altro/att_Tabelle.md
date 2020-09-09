@@ -24,7 +24,7 @@
 
 \+-------------------------+--------------------------+--------------+
 
-|1B-LSD |4-butil-N,N-dietil-7-metil| |
+| 1B-LSD |4-butil-N,N-dietil-7-metil| |
 
 | |-4,6,6,6a,7,8,8,9-esaidro-| |
 
@@ -116,7 +116,7 @@
 
 |-------------------------|--------------------------|--------------+
 
-|2F-QMPSB |chinolin-8-il-3-( (4,4-di-| SGT-13 |
+| 2F-QMPSB |chinolin-8-il-3-( (4,4-di-| SGT-13 |
 
 | |fluoropiperidin-1-il) | |
 
@@ -154,7 +154,7 @@
 
 \+-------------------------+--------------------------+--------------+
 
-|2-metil-AP-237 |1-\[2-metil-4-(3-fenilprop | |
+| 2-metil-AP-237 |1-\[2-metil-4-(3-fenilprop | |
 
 | |-2-en-1-il) piperazina-1- | |
 
@@ -246,7 +246,7 @@
 
 \+-------------------------+--------------------------+--------------+
 
-|3-MeO-PCE |N-ethyl-1-(3-metossifenil)| |
+| 3-MeO-PCE |N-ethyl-1-(3-metossifenil)| |
 
 | |cicloesanamina | |
 
@@ -396,7 +396,7 @@
 
 \+-------------------------+--------------------------+--------------+
 
-|4F-MDMB-BINACA |metil2-(1-(4-fluorobutil)-| |
+| 4F-MDMB-BINACA |metil2-(1-(4-fluorobutil)-| |
 
 | |1H-indazol-3-carbossamide)| |
 
@@ -438,7 +438,7 @@
 
 \+-------------------------+--------------------------+--------------+
 
-|4OH-MIPT |4-idrossi-N-metil-N- | |
+| 4OH-MIPT |4-idrossi-N-metil-N- | |
 
 | |isopropiltriptamina | |
 
@@ -496,7 +496,7 @@
 
 \+-------------------------|--------------------------|--------------+
 
-|5F-AKB57 |adamantan-1-il1-(5-fluoro-| |
+| 5F-AKB57 |adamantan-1-il1-(5-fluoro-| |
 
 | |pentil)-1H-indazolo-3-car-| |
 
@@ -504,7 +504,7 @@
 
 \+-------------------------|--------------------------|--------------+
 
-|5F-A-P7AICA |N-(adamantan-1-il)-1-(5- | |
+| 5F-A-P7AICA |N-(adamantan-1-il)-1-(5- | |
 
 | |fluoropentil)-1H-pirrolo\[2| |
 
@@ -548,7 +548,7 @@
 
 \+-------------------------+--------------------------+--------------+
 
-|5F-CUMIL-P7AICA |1-(5-fluoropentil)-N-(2- |CUMIL-5F- |
+| 5F-CUMIL-P7AICA |1-(5-fluoropentil)-N-(2- |CUMIL-5F- |
 
 | |fenilpropan-2-il)-7-azain-|P7AICA |
 
@@ -1500,7 +1500,7 @@
 
 \+-------------------------+--------------------------+--------------+
 
-|difenidina |1-(1,2-difeniletil) | |
+| difenidina |1-(1,2-difeniletil) | |
 
 | |piperidina | |
 
@@ -1648,7 +1648,7 @@
 
 \+-------------------------+--------------------------+--------------+
 
-|EPT |N-(2-(1H-indol-3-il) etil)| |
+| EPT |N-(2-(1H-indol-3-il) etil)| |
 
 | |-N-etilpropan-1-ammina | |
 
@@ -2464,7 +2464,7 @@
 
 \+-------------------------+--------------------------+--------------+
 
-|N-metil U-47931E |4-bromo-N-(2-(dimetilami- | |
+| N-metil U-47931E |4-bromo-N-(2-(dimetilami- | |
 
 | |no) cicloesil)-N-metilben-| |
 
@@ -2549,6 +2549,12 @@
 \+-------------------------+--------------------------+--------------+
 
 |Paglia di papavero | | |
+
+\+-------------------------+--------------------------+--------------+
+
+|Papaver somniferum | | |
+
+| L. pianta | | |
 
 \+-------------------------+--------------------------+--------------+
 
@@ -2648,7 +2654,7 @@
 
 \+-------------------------+--------------------------+--------------+
 
-|phenibut |Acido 4-amino-3-fenilbu- | |
+| phenibut |Acido 4-amino-3-fenilbu- | |
 
 | |tanoico | |
 
@@ -2670,7 +2676,7 @@
 
 \+-------------------------+--------------------------+--------------+
 
-|piperidiltiambutene |1-(4,4-di(tiofen-2-il) but| |
+| piperidiltiambutene |1-(4,4-di(tiofen-2-il) but| |
 
 | |-3-en-2-il) piperidina | |
 
@@ -3650,6 +3656,14 @@ La sostanza Tramadolo e' stata esclusa dalla presente tabella ai sensi del DM 19
 
 \+-------------------+----------------------+-----------------------+
 
+| Papaver | | |
+
+| somniferum L. | | |
+
+| tintura | | |
+
+\+-------------------+----------------------+-----------------------+
+
 | |acido 5-etil-5-(1- | |
 
 | |metilbutil) | |
@@ -3668,7 +3682,7 @@ La sostanza Tramadolo e' stata esclusa dalla presente tabella ai sensi del DM 19
 
 \+-------------------+----------------------+-----------------------+
 
-|phenibut |Acido | |
+| phenibut |Acido | |
 
 | |4-amino-3-fenilbuta- | |
 
