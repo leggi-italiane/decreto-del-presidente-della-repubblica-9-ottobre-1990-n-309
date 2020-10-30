@@ -1966,6 +1966,16 @@
 
 \+-------------------------+--------------------------+--------------+
 
+|isotonitazene |N,N-dietil-2-\[\[4-(1-meti| |
+
+| |letossi)fenil\]metil\]-5-ni | |
+
+| |tro-1H-benzimidazol-1-eta | |
+
+| |namina | |
+
+\+-------------------------+--------------------------+--------------+
+
 | |(naftalen-1-il) | |
 
 | |(1-pentil-1H-indol-3-il) | |
@@ -3298,6 +3308,8 @@ Metiprilone
 
 Midazolam
 
+nalbufina
+
 Nimetazepam
 
 Nitrazepam
@@ -4281,6 +4293,10 @@ Qualsiasi forma stereoisomera delle sostanze iscritte nella presente tabella, in
 | |dibenzo\[b,d\]piran-9- | |
 
 |Nabilone |one 9 | |
+
+\+--------------------+-----------------------+---------------------+
+
+|nalbufina | | |
 
 \+--------------------+-----------------------+---------------------+
 
