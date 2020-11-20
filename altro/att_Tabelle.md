@@ -114,14 +114,6 @@
 
 | |metilmorfolina | |
 
-|-------------------------|--------------------------|--------------+
-
-| 2F-QMPSB |chinolin-8-il-3-( (4,4-di-| SGT-13 |
-
-| |fluoropiperidin-1-il) | |
-
-| | solfonil)-4-metilbenzoato| |
-
 \+-------------------------+--------------------------+--------------+
 
 |2-fluorofentanil |(N-(2-fluorofenil)-N-\[1- | |
@@ -129,6 +121,14 @@
 | |(2-feniletil)-4-piperidi- | (orto-fluoro-|
 
 | |nil\]-propanamide) | fentanil) |
+
+\+-------------------------+--------------------------+--------------+
+
+| 2F-QMPSB |chinolin-8-il-3-( (4,4-di-| SGT-13 |
+
+| |fluoropiperidin-1-il) | |
+
+| | solfonil)-4-metilbenzoato| |
 
 \+-------------------------+--------------------------+--------------+
 
@@ -297,6 +297,14 @@
 | |N-\[1-(2-feniletil)-4-pi- |butyrfenta- |
 
 | |peridil\]propanamide |nyl) |
+
+\+-------------------------+--------------------------+--------------+
+
+|4-CMC |1-(4-clorofenil)-2- |4-clorometca- |
+
+| |(metilamino)propan-1-one | tinone |
+
+| | | clefedrone |
 
 \+-------------------------+--------------------------+--------------+
 
@@ -504,6 +512,16 @@
 
 \+-------------------------|--------------------------|--------------+
 
+|5F-AMB-PINACA | Metil | 5F-AMB |
+
+| |2-(«\[1-(5-fluoropentil)- | 5F-MMB-PINACA|
+
+| |1H-indazol-3-il\]carbonil» | |
+
+| |amino)-3-metilbutano ato| |
+
+\+-------------------------+--------------------------+--------------+
+
 | 5F-A-P7AICA |N-(adamantan-1-il)-1-(5- | |
 
 | |fluoropentil)-1H-pirrolo\[2| |
@@ -577,6 +595,16 @@
 | |formamido}-3,3 | |
 
 | |-dimetilbutanoato | |
+
+\+-------------------------+--------------------------+--------------+
+
+|5F-MDMB-PICA |Metil 2-\[\[1- | 5F-MDMB-2201 |
+
+| |(5-fluoropentil)indol-3- | |
+
+| |carbonil\]amino\]-3, | |
+
+| |3-dimetil-butanoato | |
 
 \+-------------------------+--------------------------+--------------+
 
@@ -1198,7 +1226,7 @@
 
 \+-------------------------+--------------------------+--------------+
 
-|BUFEDRONE |(2-(metilamino)-1- |(α - methy|
+|BUFEDRONE |(2-(metilamino)-1- |(α - methy |
 
 | | | lam-|
 
@@ -1365,6 +1393,16 @@
 |CP47,497-omologo C8 |metilnonan-2-il)fenolo | |
 
 \+-------------------------+--------------------------+--------------+
+
+| Crotonilfentanil |N-fenil-N-\[1- | |
+
+| |(2-feniletil)- | |
+
+| |4-piperidinil\]- | |
+
+| |2-butenamide | |
+
+\+-------------------------|--------------------------+--------------|
 
 | CUMIL-4CN-B7AICA |1-(4-cianobutil)-N- | |
 
@@ -1966,7 +2004,7 @@
 
 \+-------------------------+--------------------------+--------------+
 
-|isotonitazene |N,N-dietil-2-\[\[4-(1-meti| |
+| isotonitazene |N,N-dietil-2-\[\[4-(1-meti | |
 
 | |letossi)fenil\]metil\]-5-ni | |
 
@@ -2443,6 +2481,12 @@
 | |N-etil-alfa- | |
 
 |N-etilamfetamina |metilfeniletilamina | |
+
+\+-------------------------+--------------------------+--------------+
+
+| N-etilesedrone |2-(etilamino)-1-fenilesan-| |
+
+| |1-one | |
 
 \+-------------------------+--------------------------+--------------+
 
@@ -2991,6 +3035,16 @@
 | |3,3-tetrametilciclopropil)| |
 
 | | metanone\] | |
+
+\+-------------------------+--------------------------+--------------+
+
+| Valerilfentanil | N-fenil-N-\[1- | |
+
+| | (2-feniletil)- | |
+
+| | 4-piperidinil\] | |
+
+| | pentanamide | |
 
 \+-------------------------+--------------------------+--------------+
 
@@ -4296,7 +4350,7 @@ Qualsiasi forma stereoisomera delle sostanze iscritte nella presente tabella, in
 
 \+--------------------+-----------------------+---------------------+
 
-|nalbufina | | |
+| nalbufina | | |
 
 \+--------------------+-----------------------+---------------------+
 
