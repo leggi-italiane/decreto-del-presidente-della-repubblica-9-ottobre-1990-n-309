@@ -34,7 +34,7 @@
 
 \+-------------------------+--------------------------+--------------+
 
-|1cP-LSD | 4-(ciclopropanecarbonil)-| |
+| 1cP-LSD | 4-(ciclopropanecarbonil)-| |
 
 | |N,N-dietil-7-metil-4,6,6a,| |
 
@@ -72,7 +72,7 @@
 
 \+-------------------------+--------------------------+--------------+
 
-|2C-B aminorex | 5-(4-bromo-2,5-dimetossi-| |
+| 2C-B aminorex | 5-(4-bromo-2,5-dimetossi-| |
 
 | |fenile)-4,5-diidroossazol-| |
 
@@ -130,7 +130,7 @@
 
 \+-------------------------+-----------------------------------------+
 
-|2-fenil-2-(pirrolidin- |2-fenil-2-(pirrolidin-1- | |
+| 2-fenil-2-(pirrolidin- |2-fenil-2-(pirrolidin-1- | |
 
 |1-ile)acetato di metile |ile)acetato di metile | |
 
@@ -158,7 +158,7 @@
 
 \+-------------------------+--------------------------+--------------+
 
-|2F-viminolo | 2-\[di(butan-2-il)amino\]-1| |
+| 2F-viminolo | 2-\[di(butan-2-il)amino\]-1| |
 
 | |-\[1-(2-fluorobenzil)-1H- | |
 
@@ -240,7 +240,7 @@
 
 \+-------------------------+--------------------------+--------------+
 
-|3,4-CFP |1-(3-cloro-4-fluorofenil) | |
+| 3,4-CFP |1-(3-cloro-4-fluorofenil) | |
 
 | | piperazina | |
 
@@ -314,7 +314,7 @@
 
 \+-------------------------+--------------------------+--------------+
 
-|3-MMC |2-(metilamino)-1-(3-metil-|3-metilmetca- |
+| 3-MMC |2-(metilamino)-1-(3-metil-|3-metilmetca- |
 
 | |fenil)propan-1-one |tinone |
 
@@ -338,7 +338,7 @@
 
 \+-------------------------+--------------------------+--------------+
 
-|4-AcO-MALT |\[3-\[2-\[allil(metil)ammino\]| |
+| 4-AcO-MALT |\[3-\[2-\[allil(metil)ammino\]| |
 
 | |etil\]-1H-indol-4-il\] ace- | |
 
@@ -346,7 +346,7 @@
 
 \+-------------------------+--------------------------+--------------+
 
-|4-AcO-MPT |3-(2-\[metil(propil)ammino\]| |
+| 4-AcO-MPT |3-(2-\[metil(propil)ammino\]| |
 
 | |etil)-1H-indol-4-il ace- | |
 
@@ -354,7 +354,7 @@
 
 \+-------------------------+--------------------------+--------------+
 
-|4C-D |1-(2,5-dimetossi-4-metil- | |
+| 4C-D |1-(2,5-dimetossi-4-metil- | |
 
 | |fenil)butan-2-ammina | |
 
@@ -442,9 +442,9 @@
 
 \+-------------------------+--------------------------+--------------+
 
-|4-fluorophenibut | Acido 4-ammino-3- | |
+| 4-fluorophenibut | Acido 4-ammino-3- | |
 
-|(4-fluorofenibut) |(4-fluorofenil)butanoico| |
+|(4-fluorofenibut) |(4-fluorofenil)butanoico | |
 
 \+-------------------------+--------------------------+--------------+
 
@@ -470,7 +470,7 @@
 
 \+-------------------------+--------------------------+--------------+
 
-|4-MeO-MiPT | N-\[2-(4-metossi-1H-indol-| |
+| 4-MeO-MiPT | N-\[2-(4-metossi-1H-indol-| |
 
 | |3-il)etil\]-N-metilpropan- | |
 
@@ -534,7 +534,7 @@
 
 \+-------------------------+--------------------------+--------------+
 
-|4-PrO-DMT |3-\[2-\[2-(dimetilammino) | |
+| 4-PrO-DMT |3-\[2-\[2-(dimetilammino) | |
 
 | |etil\]-1H-indol-4-il | |
 
@@ -766,7 +766,7 @@
 
 \+-------------------------+--------------------------+--------------+
 
-|6-BR-DMPEA | 2-bromo-4,5-dimetossife- | |
+| 6-BR-DMPEA | 2-bromo-4,5-dimetossife- | |
 
 | |niletilammina | |
 
@@ -1158,7 +1158,7 @@
 
 \+-------------------------+--------------------------+--------------+
 
-|AP-237 |1-\[4-(3-fenilprop-2-en-1- |Bucinnazina |
+| AP-237 |1-\[4-(3-fenilprop-2-en-1- |Bucinnazina |
 
 | |il)piperazin-1-il\]butan-1-| |
 
@@ -1322,7 +1322,7 @@
 
 \+-------------------------+--------------------------+--------------+
 
-|BOD | 2-(2,5-dimetossi-4-metil-| |
+| BOD | 2-(2,5-dimetossi-4-metil-| |
 
 | |fenil)-2-metossietan-1- | |
 
@@ -1890,7 +1890,7 @@
 
 \+-------------------------+--------------------------+--------------+
 
-|Eutilone | 1-(1,3-benzodiossol-5-il)|N-Etilbutilone|
+| Eutilone | 1-(1,3-benzodiossol-5-il)|N-Etilbutilone|
 
 | |-2-(etilamino)butan- |bk-EBDB |
 
@@ -2026,7 +2026,7 @@
 
 \+-------------------------+--------------------------+--------------+
 
-|furanil UF-17 | N-\[2-(dimetilammino) | |
+| furanil UF-17 | N-\[2-(dimetilammino) | |
 
 | |cicloesil\]-N-fenil-furan- | |
 
@@ -2314,6 +2314,10 @@
 
 \+-------------------------+--------------------------+--------------+
 
+| MDMB-4EN-PINACA | | |
+
+\+-------------------------+--------------------------+--------------+
+
 | MDMB-CHMICA | Metil-3,3-dimetil-2-«\[(1-|N-«\[1-(cicloe-|
 
 | |(cicloesilmetil)-1H-indol-|silmetil)-1H- |
@@ -2336,9 +2340,9 @@
 
 \+-------------------------------------------------------------------+
 
-|MDPHP |1-(1,3-benzodiossol-5-il)-|metilendiossi-|
+| MDPHP |1-(1,3-benzodiossol-5-il)-|metilendiossi-|
 
-| |2-(pirrolidin-1-il)esan- |α-pirroli- |
+| |2-(pirrolidin-1-il)esan- |α-pirroli-|
 
 | |1-one |dinoesiofeno- |
 
@@ -2630,7 +2634,7 @@
 
 \+-------------------------+--------------------------+--------------+
 
-|N-etilpentedrone |2-(etilamino)-1-fenilpen- |N-etilnorpen- |
+| N-etilpentedrone |2-(etilamino)-1-fenilpen- |N-etilnorpen- |
 
 | |tan-1-one |tedrone |
 
@@ -2642,7 +2646,7 @@
 
 \+-------------------------+--------------------------+--------------+
 
-|N-etilpentilone | 1-(1,3-benzodiossol-5-il)|N-etilnorpen- |
+| N-etilpentilone | 1-(1,3-benzodiossol-5-il)|N-etilnorpen- |
 
 |(efilone) |-2-(etilamino)pentan-1-one|tilone |
 
@@ -2800,7 +2804,7 @@
 
 \+-------------------------+--------------------------+--------------+
 
-|pBPP |1-(4-bromofenil)piperazi- | |
+| pBPP |1-(4-bromofenil)piperazi- | |
 
 | |na | |
 
@@ -3034,7 +3038,7 @@
 
 \+-------------------------+--------------------------+--------------+
 
-|SL-164 |5-cloro-3-(4-cloro-2-me- | |
+| SL-164 |5-cloro-3-(4-cloro-2-me- | |
 
 | |tilfenil)-2-metil-4(3H)- | |
 
@@ -3388,7 +3392,7 @@ Acido 5-etil-5-crotilbarbiturico
 
 Acido gamma-idrossibutirrico
 
-GHB
+GHB oxibato
 
 Alazepam
 
@@ -4070,7 +4074,7 @@ Qualsiasi forma stereoisomera delle sostanze iscritte nella presente tabella, in
 
 |Acido gamma- | | |
 
-|idrossibutirrico |acido 4- | |
+|idrossibutirrico |acido 4- | oxibato |
 
 |(GHB) |idrossibutirrico | |
 
