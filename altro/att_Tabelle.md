@@ -80,6 +80,16 @@
 
 \+-------------------------+--------------------------+--------------+
 
+| 2C-B-Fly |2-(8-bromo-2,3,6,7 | |
+
+| |-tetraidrofuro\[2,3-f\]\[1\] | |
+
+| |benzofuran-4-il) | |
+
+| |etanamina | |
+
+\+-------------------------+--------------------------+--------------+
+
 | 2C-D |2,5-dimetossi-4- |2C-M |
 
 | |metilfenetilammina | |
@@ -256,6 +266,14 @@
 
 \+-------------------------+--------------------------+--------------+
 
+|3-CMC |1-(3-clorofenil)-2- |clofedrone, |
+
+| |(metilamino)propan-1-one|3-cloromet- |
+
+| | |catinone |
+
+\+-------------------------+--------------------------+--------------+
+
 | 3-FEA |N-etil-1- (3-fluorofenil) |3-fluoroetam- |
 
 | |propan-2-amina |fetamina |
@@ -338,11 +356,25 @@
 
 \+-------------------------+--------------------------+--------------+
 
+|4-AcO-DMT |3\[2-(dimetilamino)etil\] |O-Acetilpsi-|
+
+| |-1H-indol-4-il acetato|locina |
+
+\+-------------------------+--------------------------+--------------+
+
 | 4-AcO-MALT |\[3-\[2-\[allil(metil)ammino\]| |
 
 | |etil\]-1H-indol-4-il\] ace- | |
 
 | |tato | |
+
+\+-------------------------+--------------------------+--------------+
+
+|4-AcO-MET |3-«2-\[etil(metil)amino\] | |
+
+| |etil»-1H-indol-4-il | |
+
+| |acetato | |
 
 \+-------------------------+--------------------------+--------------+
 
@@ -357,6 +389,18 @@
 | 4C-D |1-(2,5-dimetossi-4-metil- | |
 
 | |fenil)butan-2-ammina | |
+
+\+-------------------------+--------------------------+--------------+
+
+|4-Cl-alfa-PVP |4-cloro-alfa-pirrolidi- |4-cloro-alfa|
+
+| |novalerofenone |-pirrolidino- |
+
+| | |valerofenone|
+
+| | |4-cloro |
+
+| | |-alpha-PVP |
 
 \+-------------------------+--------------------------+--------------+
 
@@ -509,6 +553,18 @@
 | |piperidin-4-il\] | |
 
 | |-butanamide | |
+
+\+-------------------------+--------------------------+--------------+
+
+|4-HO-DET |3\[2-(dietilamino)etil\] |CZ-74, |
+
+| |-1H-indol-4-olo |etocina |
+
+\+-------------------------+--------------------------+--------------+
+
+|4-HO-MET |3-«2-\[etil(metil)amino\] | |
+
+| |etil»-1H-indol-4-olo | |
 
 \+-------------------------+--------------------------+--------------+
 
@@ -734,11 +790,19 @@
 
 \+-------------------------+--------------------------+--------------+
 
-|5-MeO-AI |5-metossi-2,3-diidro-1H-|MEAI |
+|5-MeO-AI |5-metossi-2,3-diidro-1H- |MEAI |
 
 | |inden-2-ammina | |
 
 \+-------------------------+--------------------------+---------------
+
+|5-MeO-DALT |N-\[2-(5-metossi-1H-indol| |
+
+| |-3-il)etil\]-N-prop-2- | |
+
+| |enilprop-2-en-1-amina | |
+
+\+-------------------------+--------------------------+--------------+
 
 |5-MeO-EIPT | N-etil-N-(2-(5-metossi-1H| N-Etil-N- |
 
@@ -824,7 +888,35 @@
 
 \+-------------------------+--------------------------+--------------+
 
-| AB-CHMINACA | N-\[(1S)-1-(aminocarbonil)| | | |-2-metilpropil\]-1-(cicloe-| | | |silmetil)-1H- | | | |indazol-3-carbossamide | |+-------------------------+--------------------------+--------------+
+|α-FHiP |4-mitil-1-fenil-2 |Alfa-PHiP |
+
+| |-pirrolidin-1-il-pentan |α-pirro- |
+
+| |-1-one |lidinoisoesio-|
+
+| | |fenone |
+
+| | |α-pirrolidi-|
+
+| | |noisoesa- |
+
+| | |fenone |
+
+| | |α-PiHP |
+
+| | |alfa-PiHP |
+
+\+-------------------------+--------------------------+--------------+
+
+| AB-CHMINACA | N-\[(1S)-1-(aminocarbonil)| |
+
+| |-2-metilpropil\]-1-(cicloe-| |
+
+| |silmetil)-1H- | |
+
+| |indazol-3-carbossamide | |
+
+\+-------------------------+--------------------------+--------------+
 
 | AB-FUBINACA |N-(1-amino-3-metil-1-ossi-| |
 
@@ -1336,13 +1428,13 @@
 
 \+-------------------------+--------------------------+--------------+
 
-|BOH-2C-B | 2-ammino-1-(4-bromo-2,5-| ß-idrossi- |
+| BOH-2C-B | 2-ammino-1-(4-bromo-2,5-| ß-idrossi- |
 
 | |dimetossifenil)etanolo |2C-B |
 
 \+-------------------------+--------------------------+--------------+
 
-|BOH-PHP |1-fenil-2-(pirrolidin-1-|α-PHP M1 |
+| BOH-PHP | 1-fenil-2-(pirrolidin-1- |α-PHP M1 |
 
 | |il)esan-1-olo | |
 
@@ -1356,7 +1448,7 @@
 
 \+-------------------------+--------------------------+--------------+
 
-|Brorfina |1-\[1-\[1-(4-bromofenil) | |
+| Brorfina |1-\[1-\[1-(4-bromofenil) | |
 
 | |etil\]-4-piperidinil\]-1,3- | |
 
@@ -1846,7 +1938,7 @@
 
 \+-------------------------+--------------------------+--------------+
 
-|Etazene |2-\[(4-etossifenil)metil\]- | |
+| Etazene |2-\[(4-etossifenil)metil\]- | |
 
 | |N,N-dietil-1H- | |
 
@@ -2172,6 +2264,12 @@
 
 \+-------------------------+--------------------------+--------------+
 
+|Isopropilfenidato |propan-2-il fenil | |
+
+| |(piperidin-2-il)acetato | |
+
+\+-------------------------+--------------------------+--------------+
+
 | isotonitazene |N,N-dietil-2-\[\[4-(1-meti | |
 
 | |letossi)fenil\]metil\]-5-ni | |
@@ -2205,6 +2303,14 @@
 | |1-pentil-3-(4-metil- |pentilindol- |
 
 |JWH-122 |1-naftoil)indolo |3-il)metanone |
+
+\+-------------------------+--------------------------+--------------+
+
+|JWH-210 | (4-etil-1-naftil)- | |
+
+| |(1-pentilindol-3-il) | |
+
+| |metanone | |
 
 \+-------------------------+--------------------------+--------------+
 
@@ -2436,6 +2542,14 @@
 
 \+-------------------------+--------------------------+--------------+
 
+|Metallilescalina |2-«3,5-dimetossi-4- |MAL |
+
+| |\[(2-metilprop-2-en-1-il) | |
+
+| |ossi\]fenil»etanamina | |
+
+\+-------------------------+--------------------------+--------------+
+
 | | |desossi- |
 
 | | |efedrina; |
@@ -2492,7 +2606,7 @@
 
 \+-------------------------+--------------------------+--------------+
 
-|metodesnitazene |N,N-dietil-2-\[2-\[ | |
+| metodesnitazene |N,N-dietil-2-\[2-\[ | |
 
 | |(4-metossifenil)metil\] | |
 
@@ -2526,7 +2640,7 @@
 
 \+-------------------------+--------------------------+--------------+
 
-|Metossipropamina |2-(3-metossifenile)-2- |MXPr |
+| Metossipropamina | 2-(3-metossifenile)-2- | MXPr |
 
 | |(propilammino)cicloesan- | |
 
@@ -2736,7 +2850,7 @@
 
 \+-------------------------+--------------------------+--------------+
 
-|N-metil-triptamina |2-(1H-indol-3-il)-N-metil-| |
+| N-metil-triptamina |2-(1H-indol-3-il)-N-metil-| |
 
 | |etanammina | |
 
@@ -3048,7 +3162,7 @@
 
 \+-------------------------+--------------------------+--------------+
 
-|PTI-3 |N-(«2-\[1-(5-fluropentil)- | |
+| PTI-3 |N-(«2-\[1-(5-fluropentil)- | |
 
 | |1H-indol-3-il\]-1,3-tiazol-| |
 
@@ -3488,6 +3602,10 @@ Brallobarbital
 
 Bromazepam
 
+Bromazolam
+
+8-bromo-1-metil-6 -fenil-4H-\[1,2,4\] triazolo\[4,3-a\]\[1,4\] benzodiazepina
+
 Brotizolam
 
 Buprenorfina
@@ -3515,6 +3633,12 @@ Clobromazolam
 8-bromo-6- (2-clorofenil) -1-metil-4H- \[1,2,4\]triazolo \[4,3-a\]\[1,4\] benzodiazepina
 
 Clonazepam
+
+Clonazolam
+
+6-(2-clorofenil) -1-metil-8-nitro-4H \[1,2,4\]triazolo \[4,3-a\]\[1,4\]benzodia zepina
+
+Clonitra- zolam
 
 Clorazepato
 
@@ -3565,6 +3689,10 @@ Fluclotizolam
 Fludiazepam
 
 Flunitrazepam
+
+Flunitrazolam
+
+6-(2-fluorofenil) -1-metil-8-nitro-4H- \[1,2,4\]triazolo \[4,3-a\]\[1,4\] benzodiazepina
 
 Flurazepam
 
