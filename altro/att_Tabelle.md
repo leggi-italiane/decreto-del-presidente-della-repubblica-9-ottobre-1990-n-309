@@ -80,7 +80,7 @@
 
 \+-------------------------+--------------------------+--------------+
 
-| 2C-B-Fly |2-(8-bromo-2,3,6,7 | |
+| 2C-B-Fly | 2-(8-bromo-2,3,6,7 | |
 
 | |-tetraidrofuro\[2,3-f\]\[1\] | |
 
@@ -266,9 +266,9 @@
 
 \+-------------------------+--------------------------+--------------+
 
-|3-CMC |1-(3-clorofenil)-2- |clofedrone, |
+| 3-CMC | 1-(3-clorofenil)-2- | clofedrone, |
 
-| |(metilamino)propan-1-one|3-cloromet- |
+| |(metilamino)propan-1-one |3-cloromet- |
 
 | | |catinone |
 
@@ -356,9 +356,9 @@
 
 \+-------------------------+--------------------------+--------------+
 
-|4-AcO-DMT |3\[2-(dimetilamino)etil\] |O-Acetilpsi-|
+| 4-AcO-DMT | 3\[2-(dimetilamino)etil\] | O-Acetilpsi-|
 
-| |-1H-indol-4-il acetato|locina |
+| |-1H-indol-4-il acetato |locina |
 
 \+-------------------------+--------------------------+--------------+
 
@@ -370,7 +370,7 @@
 
 \+-------------------------+--------------------------+--------------+
 
-|4-AcO-MET |3-«2-\[etil(metil)amino\] | |
+| 4-AcO-MET | 3-«2-\[etil(metil)amino\] | |
 
 | |etil»-1H-indol-4-il | |
 
@@ -392,13 +392,13 @@
 
 \+-------------------------+--------------------------+--------------+
 
-|4-Cl-alfa-PVP |4-cloro-alfa-pirrolidi- |4-cloro-alfa|
+| 4-Cl-alfa-PVP | 4-cloro-alfa-pirrolidi- | 4-cloro-alfa|
 
 | |novalerofenone |-pirrolidino- |
 
-| | |valerofenone|
+| | |valerofenone |
 
-| | |4-cloro |
+| | | 4-cloro |
 
 | | |-alpha-PVP |
 
@@ -556,13 +556,13 @@
 
 \+-------------------------+--------------------------+--------------+
 
-|4-HO-DET |3\[2-(dietilamino)etil\] |CZ-74, |
+| 4-HO-DET | 3\[2-(dietilamino)etil\] | CZ-74, |
 
 | |-1H-indol-4-olo |etocina |
 
 \+-------------------------+--------------------------+--------------+
 
-|4-HO-MET |3-«2-\[etil(metil)amino\] | |
+| 4-HO-MET | 3-«2-\[etil(metil)amino\] | |
 
 | |etil»-1H-indol-4-olo | |
 
@@ -796,7 +796,7 @@
 
 \+-------------------------+--------------------------+---------------
 
-|5-MeO-DALT |N-\[2-(5-metossi-1H-indol| |
+| 5-MeO-DALT | N-\[2-(5-metossi-1H-indol| |
 
 | |-3-il)etil\]-N-prop-2- | |
 
@@ -888,7 +888,7 @@
 
 \+-------------------------+--------------------------+--------------+
 
-|α-FHiP |4-mitil-1-fenil-2 |Alfa-PHiP |
+| α-FHiP | 4-mitil-1-fenil-2 | Alfa-PHiP |
 
 | |-pirrolidin-1-il-pentan |α-pirro- |
 
@@ -1133,6 +1133,14 @@
 | |3-allil-1-metil-4-fenil- | |
 
 |Allilprodina |4-propionossipiperidina | |
+
+\+-------------------------+--------------------------+--------------+
+
+|AM-2201 | \[1-(5-fluoropentil)-1H- | |
+
+| |indol-3-il\](naftalen-1-il)| |
+
+| |metanone | |
 
 \+-------------------------+--------------------------+--------------+
 
@@ -2264,7 +2272,7 @@
 
 \+-------------------------+--------------------------+--------------+
 
-|Isopropilfenidato |propan-2-il fenil | |
+| Isopropilfenidato | propan-2-il fenil | |
 
 | |(piperidin-2-il)acetato | |
 
@@ -2306,7 +2314,7 @@
 
 \+-------------------------+--------------------------+--------------+
 
-|JWH-210 | (4-etil-1-naftil)- | |
+| JWH-210 | (4-etil-1-naftil)- | |
 
 | |(1-pentilindol-3-il) | |
 
@@ -2542,7 +2550,7 @@
 
 \+-------------------------+--------------------------+--------------+
 
-|Metallilescalina |2-«3,5-dimetossi-4- |MAL |
+| Metallilescalina |2-«3,5-dimetossi-4- | MAL |
 
 | |\[(2-metilprop-2-en-1-il) | |
 
