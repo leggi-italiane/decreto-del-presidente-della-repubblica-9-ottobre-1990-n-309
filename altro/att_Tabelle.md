@@ -58,6 +58,16 @@
 
 | |carbossamide | |
 
+\+-------------------------+--------------------------+--------------+
+
+|1P-LSD |N,N-dietil-7-metil-4- | |
+
+| |propanoil-6,6a,8,9- | |
+
+| |tetraidroindolo\[4,3-fg\] | |
+
+| |chinolina-9-carbossamide| |
+
 \+-------------------------------------------------------------------+
 
 | 2-Acriloilfentanil |N-(1-fenetilpiperidin-4- | Acrilfentanil|
@@ -157,6 +167,12 @@
 | |(2-feniletil)-4-piperidi- | (orto-fluoro-|
 
 | |nil\]-propanamide) | fentanil) |
+
+\+-------------------------+--------------------------+--------------+
+
+|2-FMA |1-(2-fluorofenil)-N- | |
+
+| |metilpropan-2-amina | |
 
 \+-------------------------|--------------------------|--------------+
 
@@ -292,6 +308,16 @@
 
 \+-------------------------+--------------------------+--------------+
 
+|3-FPM |2-(3-fluorofenil)-3- | 3 fluoro- |
+
+| |metilmorfolina |fenmetrazina |
+
+| | |3F-fenmetrazi-|
+
+| | |na |
+
+\+-------------------------+--------------------------+--------------+
+
 | 3-HO-PCE |3-(1-(etilamino)cicloesil)|3-idrossieti- |
 
 | |fenolo |ciclidina |
@@ -307,6 +333,12 @@
 | 3-MeO-PCE |N-ethyl-1-(3-metossifenil)| |
 
 | |cicloesanamina | |
+
+\+-------------------------+--------------------------+--------------+
+
+|3-MeO-PCP | 1-\[1-(3-metossifenil) | |
+
+| |cicloesil\]piperidina | |
 
 \+-------------------------+--------------------------+--------------+
 
@@ -329,6 +361,34 @@
 | |etil\]4-piperidil\]propiona-| |
 
 | |nilide | |
+
+\+-------------------------+--------------------------+--------------+
+
+|3-metossifenmetrazina | 2-(3-metossifenil)-3- | 2-(3-metossi-|
+
+| |metilmorfolina |fenil)-3-metil|
+
+| | |-morfolina |
+
+| | |2-(3-metos- |
+
+| | |sifenil)-3- |
+
+| | |metil- |
+
+| | |morfolina |
+
+| | |3-metossifen- |
+
+| | |metrazine |
+
+| | | |
+
+| | |PAL 823 |
+
+| | | |
+
+| | |3-MeO-PM |
 
 \+-------------------------+--------------------------+--------------+
 
@@ -420,6 +480,14 @@
 
 \+-------------------------+--------------------------+--------------+
 
+|4,4-dimetil-1-fenil-1- | 4,4-dimetil-1-fenil-1- | |
+
+|pirrolidin-1-il-pentan- |pirrolidin-1-il-pentan- | |
+
+|3-one |3-one | |
+
+\+-------------------------+--------------------------+--------------+
+
 | 4,4-DIMETILAMINOREX |para-metil-4-metilaminorex|4,4'-DMAR |
 
 \+-------------------------+--------------------------+--------------+
@@ -497,6 +565,74 @@
 | |metilpropan-2-ammina) |thamphetami- |
 
 | | | ne) |
+
+\+-------------------------+--------------------------+--------------+
+
+|4F-MDMB-BICA |Metil 2-(«\[1- | Metil N-\[1- |
+
+| |(4-fluorobutil)-1H- |(4-fluoro- |
+
+| |indol-3-il\] |butil)-1H- |
+
+| |carbonil»ammino)-3,3- |indol-3- |
+
+| |dimetilbutanoato |carbonil\]-3 |
+
+| | |-metilvalinato|
+
+| | | |
+
+| | |Metil |
+
+| | |2-\[\[1-(4- |
+
+| | |fluorobutil) |
+
+| | |indol-3-carbo-|
+
+| | |nil\]ammino\]- |
+
+| | |3,3-dimetil- |
+
+| | |butanoato |
+
+| | | |
+
+| | |4F-MDMB-BICA |
+
+| | | |
+
+| | |MDMB-4F-BICA |
+
+| | | |
+
+| | |4F-MDMB-BUTICA|
+
+| | | |
+
+| | |MDMB-4F-BUTICA|
+
+| | | |
+
+| | |4-fluoro MDMB-|
+
+| | |BICA |
+
+| | | |
+
+| | |4FBC/4FBCA |
+
+| | | |
+
+| | |4-fluoro MDMB-|
+
+| | |BUTICA |
+
+\+-------------------------+--------------------------+--------------+
+
+|4F-MPH |metil(4-fluorofenil) |4-fluorometil-|
+
+| |(piperidin-2-il)acetato |fenidato |
 
 \+-------------------------+--------------------------+--------------+
 
@@ -626,11 +762,93 @@
 
 \+-------------------------------------------------------------------+
 
+|5-Br-DMT |2-(5-bromo-1H-indol-3-il)-|\[2-(5-bromo- |
+
+| |N,N-dimetiletan-1-ammina |1H-indol-3-il)|
+
+| | |etil\]dimeti- |
+
+| | |lammina |
+
+| | | |
+
+| | |5-bromo-N,N- |
+
+| | |dimetil-1H- |
+
+| | |indol-3- |
+
+| | |etanamina |
+
+| | | |
+
+| | |5-bromo-N,N- |
+
+| | |dimetil-tri- |
+
+| | |ptamina |
+
+| | | |
+
+| | |5-Br-DMT |
+
+| | | |
+
+| | |5-bromo-DM |
+
+\+-------------------------+--------------------------+--------------+
+
 | 5Cl-bk-MPA |1-(5-clorotiofen-2-il) | |
 
 | |-2-(metilamino) | |
 
 | |propan-1-one | |
+
+\+-------------------------+--------------------------+--------------+
+
+|5-Cl-DMT |2-(5-cloro-1H-indol-3-il)-|2-(5-cloro-1H-|
+
+| |N,N-dimetiletan-1-ammina |indol-3-il)-N,|
+
+| | |N-dimetil- |
+
+| | |etanamina |
+
+| | | |
+
+| | |\[2-(5-cloro-1H|
+
+| | |-indol-3-il) |
+
+| | |etil\] |
+
+| | |dimetilammina |
+
+| | | |
+
+| | |5-cloro-N,N- |
+
+| | |dimetil-1H- |
+
+| | |indolo-3- |
+
+| | |etanamina |
+
+| | | |
+
+| | |5-cloro-N,N- |
+
+| | |dimetiltripta-|
+
+| | |mina |
+
+| | | |
+
+| | | 5-Cl-DMT |
+
+| | | |
+
+| | |5-cloro-DMT |
 
 \+-------------------------+--------------------------+--------------+
 
@@ -730,6 +948,88 @@
 
 \+-------------------------+--------------------------+--------------+
 
+|5F-EDMB-PICA | Etil |5-fluoro EDMB-|
+
+| |2-(1-(5-fluoropentil)- |PICA |
+
+| |1H-indol-3-carbossamide)- | |
+
+| |3,3-dimetilbutanoato |EDMB-5F-PICA |
+
+| | | |
+
+| | |5-fluoro EDMB-|
+
+| | |2201 |
+
+\+-------------------------+--------------------------+--------------+
+
+|5F-EMB-PICA |Etil |Etil |
+
+| |2-\[\[1-(5-fluoropentil) |N-\[1-(5- |
+
+| |indol-3-carbonil\]ammino\]- |fluoropentil)-|
+
+| |3-metil-butanoato |1H-indolo-3- |
+
+| | |carbonil\] |
+
+| | |valinato |
+
+| | | |
+
+| | |etil |
+
+| | |2-\[\[1-(5- |
+
+| | |fluoropentil) |
+
+| | |indolo-3- |
+
+| | |carbonil\] |
+
+| | |ammino\]-3- |
+
+| | |metilbutanoato|
+
+| | | |
+
+| | |etil |
+
+| | |2-«\[1-(5- |
+
+| | |fluoropentil)-|
+
+| | |1H-indol-3-il\]|
+
+| | |formammide»-3-|
+
+| | |metilbutanoato|
+
+| | | |
+
+| | |5F-EMB-PICA |
+
+| | | |
+
+| | |5-fluoro-EMB- |
+
+| | |PICA |
+
+| | | |
+
+| | |EMB-2201 |
+
+| | | |
+
+| | |5F-AEB-2201 |
+
+| | | |
+
+| | |5F-EMB-2201 |
+
+\+-------------------------+--------------------------+--------------+
+
 | 5F-MDMB-P7AICA |Metil 2-{\[1- | |
 
 | |(5-fluoropentil)-1H- | |
@@ -790,6 +1090,12 @@
 
 \+-------------------------+--------------------------+--------------+
 
+|5-MAPB |1-(1-benzofuran-5-il)- | |
+
+| |N-metilpropan-2-amina | |
+
+\+-------------------------+--------------------------+--------------+
+
 |5-MeO-AI |5-metossi-2,3-diidro-1H- |MEAI |
 
 | |inden-2-ammina | |
@@ -801,6 +1107,52 @@
 | |-3-il)etil\]-N-prop-2- | |
 
 | |enilprop-2-en-1-amina | |
+
+\+-------------------------+--------------------------+--------------+
+
+|5-MeO-DBT |N-butil-N-\[2-(5-metossi-1H| N,N-dibutil-5|
+
+| |-indol-3-il)etil\]butan-1- |-metossi-1H- |
+
+| |ammina |indol-3- |
+
+| | |etanammina |
+
+| | | |
+
+| | |N-butil-N-\[2- |
+
+| | |(5-metossi-1H-|
+
+| | |indol-3-il) |
+
+| | |etil\]-1- |
+
+| | |butanammina |
+
+| | | |
+
+| | |5-MeO-DiBT |
+
+| | | |
+
+| | |5-metossi-N,N-|
+
+| | |dibutiltripta-|
+
+| | |mina |
+
+| | | |
+
+| | |N,N-dibutil-5-|
+
+| | |metossitripta-|
+
+| | |mina |
+
+| | | |
+
+| | |5-MeO BET |
 
 \+-------------------------+--------------------------+--------------+
 
@@ -1136,7 +1488,7 @@
 
 \+-------------------------+--------------------------+--------------+
 
-|AM-2201 | \[1-(5-fluoropentil)-1H- | |
+| AM-2201 | \[1-(5-fluoropentil)-1H- | |
 
 | |indol-3-il\](naftalen-1-il)| |
 
@@ -1425,6 +1777,14 @@
 | | |ethan-1- |
 
 | | |one) |
+
+\+-------------------------+--------------------------+--------------+
+
+|BMDP |1-(1,3-benzodiossol-5-il)-| |
+
+| |2-(benzilamino)propan-1- | |
+
+| |one | |
 
 \+-------------------------+--------------------------+--------------+
 
@@ -1910,6 +2270,12 @@
 
 \+-------------------------------------------------------------------+
 
+|DPT |N-\[2-(1H-indol-3-il)etil\]-|Dipropiltri- |
+
+| |N-propilpropan-1-amina |ptamina |
+
+\+-------------------------+--------------------------+--------------+
+
 | |3,4-dimetossi-17-metil- | |
 
 |Drotebanolo |morfinan-6-beta,14-diolo |ossimetebanolo|
@@ -1923,6 +2289,12 @@
 | |tropan-2-beta- | |
 
 |Ecgonina |carbossilico | |
+
+\+-------------------------+--------------------------+--------------+
+
+|Efenidina |N-etil-1,2-difeniletanami-| NEDPA |
+
+| | na | |
 
 \+-------------------------+--------------------------+--------------+
 
@@ -2490,6 +2862,14 @@
 
 | |carbossamide)butanoato | |
 
+\+-------------------------+--------------------------+--------------+
+
+|MDPHiP | 1-(1,3-benzodiossol-5-il)|MDPHiP |
+
+| |-4-metil-2-pirrolidin-1-il| |
+
+| |-pentan-1-one | |
+
 \+-------------------------------------------------------------------+
 
 | MDPHP |1-(1,3-benzodiossol-5-il)-|metilendiossi-|
@@ -2507,6 +2887,12 @@
 | |etilico dell'acido | |
 
 |Meclofenossato |4-cloro-fenossiacetico | |
+
+\+-------------------------+--------------------------+--------------+
+
+|Mefedrene |N-metil-1-(5-metil-2- |5-MMPA |
+
+| |tienil)propan-2-ammina | |
 
 \+-------------------------+--------------------------+--------------+
 
@@ -2621,6 +3007,16 @@
 | |benzimidazol-1-il\] | |
 
 | |etanamina | |
+
+\+-------------------------+--------------------------+--------------+
+
+|Metonitazene |N,N-dietil-2-\[2-\[(4- | |
+
+| |metossifenil)metil\]-5- | |
+
+| |nitro-benzimidazol-1-il\]e | |
+
+| |tanammina | |
 
 \+-------------------------+--------------------------+--------------+
 
@@ -2872,6 +3268,52 @@
 
 \+-------------------------+--------------------------+--------------+
 
+|N,N-dietilpentilone |1-(1,3-benzodiossol-5-il)-|1-(2H-1,3- |
+
+| |2-(dietilammino)pentan-1- |benzodiossol-5|
+
+| |one |-il)-2- |
+
+| | |(dietilammino)|
+
+| | |pentan-1-one |
+
+| | | |
+
+| | |1-(1,3-benzo- |
+
+| | |diossol-5-il)-|
+
+| | |2-(dietilam- |
+
+| | |mino)- |
+
+| | |1-pentanone |
+
+| | | |
+
+| | |1-(3',4'- |
+
+| | |metilendiossi-|
+
+| | |fenil)-2-die- |
+
+| | |tilammino- |
+
+| | |pentanone(1) |
+
+| | | |
+
+| | |N,N-dietilpen-|
+
+| | |tilone |
+
+| | | |
+
+| | |MDDEVP |
+
+\+-------------------------+--------------------------+--------------+
+
 | |(±)-alfa-3-acetossi- | |
 
 | |6-metilamino- | |
@@ -2905,6 +3347,16 @@
 | |4,4-difenil-6- | |
 
 |Norpipanone |piperidin-3-esanone | |
+
+\+-------------------------+--------------------------+--------------+
+
+|Nortilidina | etil |NRT |
+
+| |2-metilammino-1- | |
+
+| |fenilcicloes-3-ene-1- | |
+
+| |carbossilato | |
 
 \+-------------------------+--------------------------+--------------+
 
