@@ -60,13 +60,13 @@
 
 \+-------------------------+--------------------------+--------------+
 
-|1P-LSD |N,N-dietil-7-metil-4- | |
+| 1P-LSD |N,N-dietil-7-metil-4- | |
 
 | |propanoil-6,6a,8,9- | |
 
 | |tetraidroindolo\[4,3-fg\] | |
 
-| |chinolina-9-carbossamide| |
+| |chinolina-9-carbossamide | |
 
 \+-------------------------------------------------------------------+
 
@@ -170,7 +170,7 @@
 
 \+-------------------------+--------------------------+--------------+
 
-|2-FMA |1-(2-fluorofenil)-N- | |
+| 2-FMA |1-(2-fluorofenil)-N- | |
 
 | |metilpropan-2-amina | |
 
@@ -282,6 +282,12 @@
 
 \+-------------------------+--------------------------+--------------+
 
+|3-clorocatinone |2-ammino-1-(3-clorofenil) | |
+
+| |propan-1-one |3-CC |
+
+\+-------------------------+--------------------------+--------------+
+
 | 3-CMC | 1-(3-clorofenil)-2- | clofedrone, |
 
 | |(metilamino)propan-1-one |3-cloromet- |
@@ -308,7 +314,7 @@
 
 \+-------------------------+--------------------------+--------------+
 
-|3-FPM |2-(3-fluorofenil)-3- | 3 fluoro- |
+| 3-FPM |2-(3-fluorofenil)-3- | 3 fluoro- |
 
 | |metilmorfolina |fenmetrazina |
 
@@ -336,7 +342,7 @@
 
 \+-------------------------+--------------------------+--------------+
 
-|3-MeO-PCP | 1-\[1-(3-metossifenil) | |
+| 3-MeO-PCP | 1-\[1-(3-metossifenil) | |
 
 | |cicloesil\]piperidina | |
 
@@ -364,7 +370,7 @@
 
 \+-------------------------+--------------------------+--------------+
 
-|3-metossifenmetrazina | 2-(3-metossifenil)-3- | 2-(3-metossi-|
+| 3-metossifenmetrazina | 2-(3-metossifenil)-3- | 2-(3-metossi-|
 
 | |metilmorfolina |fenil)-3-metil|
 
@@ -413,6 +419,18 @@
 | |\[1,3\]diossol-5- | |
 
 | |carbossamide | |
+
+\+-------------------------+--------------------------+--------------+
+
+|3F-N-etilesedrone |2-(etilammino)-1- | |
+
+| |(3-fluorofenil)esan-1-one | 3F-NEH |
+
+\+-------------------------+--------------------------+--------------+
+
+|3F-PCP | 1-\[1-(3-fluorofenil) | |
+
+| |cicloesil\]piperidina |3-fluoro-PCP|
 
 \+-------------------------+--------------------------+--------------+
 
@@ -480,7 +498,7 @@
 
 \+-------------------------+--------------------------+--------------+
 
-|4,4-dimetil-1-fenil-1- | 4,4-dimetil-1-fenil-1- | |
+| 4,4-dimetil-1-fenil-1- | 4,4-dimetil-1-fenil-1- | |
 
 |pirrolidin-1-il-pentan- |pirrolidin-1-il-pentan- | |
 
@@ -568,7 +586,15 @@
 
 \+-------------------------+--------------------------+--------------+
 
-|4F-MDMB-BICA |Metil 2-(«\[1- | Metil N-\[1- |
+|4F-ABINACA | N-(adamantan-1-il)-1- | |
+
+| |(4-fluorobutil)-1H-indazol| |
+
+| |-3-carbossamide |4F-AKB48 |
+
+\+-------------------------+--------------------------+--------------+
+
+| 4F-MDMB-BICA |Metil 2-(«\[1- | Metil N-\[1- |
 
 | |(4-fluorobutil)-1H- |(4-fluoro- |
 
@@ -630,7 +656,7 @@
 
 \+-------------------------+--------------------------+--------------+
 
-|4F-MPH |metil(4-fluorofenil) |4-fluorometil-|
+| 4F-MPH |metil(4-fluorofenil) |4-fluorometil-|
 
 | |(piperidin-2-il)acetato |fenidato |
 
@@ -762,7 +788,7 @@
 
 \+-------------------------------------------------------------------+
 
-|5-Br-DMT |2-(5-bromo-1H-indol-3-il)-|\[2-(5-bromo- |
+| 5-Br-DMT |2-(5-bromo-1H-indol-3-il)-|\[2-(5-bromo- |
 
 | |N,N-dimetiletan-1-ammina |1H-indol-3-il)|
 
@@ -806,7 +832,7 @@
 
 \+-------------------------+--------------------------+--------------+
 
-|5-Cl-DMT |2-(5-cloro-1H-indol-3-il)-|2-(5-cloro-1H-|
+| 5-Cl-DMT |2-(5-cloro-1H-indol-3-il)-|2-(5-cloro-1H-|
 
 | |N,N-dimetiletan-1-ammina |indol-3-il)-N,|
 
@@ -948,7 +974,7 @@
 
 \+-------------------------+--------------------------+--------------+
 
-|5F-EDMB-PICA | Etil |5-fluoro EDMB-|
+| 5F-EDMB-PICA | Etil |5-fluoro EDMB-|
 
 | |2-(1-(5-fluoropentil)- |PICA |
 
@@ -964,7 +990,7 @@
 
 \+-------------------------+--------------------------+--------------+
 
-|5F-EMB-PICA |Etil |Etil |
+| 5F-EMB-PICA |Etil |Etil |
 
 | |2-\[\[1-(5-fluoropentil) |N-\[1-(5- |
 
@@ -1028,6 +1054,12 @@
 
 | | |5F-EMB-2201 |
 
+\+-------------------------+--------------------------+ --------------+
+
+|5F-JWH-398 |1-(5-fluoropentil)-3- | |
+
+| |(4-cloro-1-naftoil)indolo |CL-2201 |
+
 \+-------------------------+--------------------------+--------------+
 
 | 5F-MDMB-P7AICA |Metil 2-{\[1- | |
@@ -1090,7 +1122,7 @@
 
 \+-------------------------+--------------------------+--------------+
 
-|5-MAPB |1-(1-benzofuran-5-il)- | |
+| 5-MAPB |1-(1-benzofuran-5-il)- | |
 
 | |N-metilpropan-2-amina | |
 
@@ -1110,7 +1142,7 @@
 
 \+-------------------------+--------------------------+--------------+
 
-|5-MeO-DBT |N-butil-N-\[2-(5-metossi-1H| N,N-dibutil-5|
+| 5-MeO-DBT |N-butil-N-\[2-(5-metossi-1H| N,N-dibutil-5|
 
 | |-indol-3-il)etil\]butan-1- |-metossi-1H- |
 
@@ -1297,6 +1329,14 @@
 | |metilbutanoato | |
 
 \+-------------------------------------------------------------------+
+
+|AP-238 |1-\[2,6-dimetil-4-(3- | |
+
+| |fenilprop-2-enil)piperazin| |
+
+| |-1-il\]propan-1-one | |
+
+\+-------------------------+--------------------------+--------------+
 
 | |N-\[1-(alfa- | |
 
@@ -1780,7 +1820,7 @@
 
 \+-------------------------+--------------------------+--------------+
 
-|BMDP |1-(1,3-benzodiossol-5-il)-| |
+| BMDP |1-(1,3-benzodiossol-5-il)-| |
 
 | |2-(benzilamino)propan-1- | |
 
@@ -1805,6 +1845,20 @@
 | BOH-PHP | 1-fenil-2-(pirrolidin-1- |α-PHP M1 |
 
 | |il)esan-1-olo | |
+
+\+-------------------------+--------------------------+--------------+
+
+|Bromadolina |4-bromo-N- (2- | Bromadolina |
+
+| |(dimetilamino) cicloesil) |/U4793e |
+
+| | benzamide | |
+
+| | |U4793e |
+
+| | | |
+
+| | |U47931E |
 
 \+-------------------------+--------------------------+--------------+
 
@@ -1855,6 +1909,16 @@
 | |4-morfolino-2,2- | |
 
 |Butirrato di diossafetile|difenilbutirrato di etile | |
+
+\+-------------------------+--------------------------+--------------+
+
+|Carbonil-bromadolo |(4-bromofenil)-(1- | |
+
+| |(dimetilammino)-4-idrossi-| |
+
+| |4-fenetilcicloesil) | |
+
+| |metanone | |
 
 \+-------------------------+--------------------------+--------------+
 
@@ -2002,7 +2066,17 @@
 
 | |2-butenamide | |
 
-\+-------------------------|--------------------------+--------------|
+\+-------------------------|--------------------------+--------------+
+
+|Cumil-BC-HpMeGaClone- |5-(biciclo\[2.2.1\]ept-2-il)| |
+
+| 221 |metil)-2-(2-fenilpropan-2-| |
+
+| |il)-2,5-diidro-1H-pirido |Cumil-NB- |
+
+| |\[4,3-b\]indol-1-one |MeGaClone |
+
+\+-------------------------+--------------------------+--------------+
 
 | CUMIL-4CN-B7AICA |1-(4-cianobutil)-N- | |
 
@@ -2270,7 +2344,7 @@
 
 \+-------------------------------------------------------------------+
 
-|DPT |N-\[2-(1H-indol-3-il)etil\]-|Dipropiltri- |
+| DPT |N-\[2-(1H-indol-3-il)etil\]-|Dipropiltri- |
 
 | |N-propilpropan-1-amina |ptamina |
 
@@ -2292,7 +2366,7 @@
 
 \+-------------------------+--------------------------+--------------+
 
-|Efenidina |N-etil-1,2-difeniletanami-| NEDPA |
+| Efenidina |N-etil-1,2-difeniletanami-| NEDPA |
 
 | | na | |
 
@@ -2864,7 +2938,7 @@
 
 \+-------------------------+--------------------------+--------------+
 
-|MDPHiP | 1-(1,3-benzodiossol-5-il)|MDPHiP |
+| MDPHiP | 1-(1,3-benzodiossol-5-il)|MDPHiP |
 
 | |-4-metil-2-pirrolidin-1-il| |
 
@@ -2890,7 +2964,7 @@
 
 \+-------------------------+--------------------------+--------------+
 
-|Mefedrene |N-metil-1-(5-metil-2- |5-MMPA |
+| Mefedrene |N-metil-1-(5-metil-2- |5-MMPA |
 
 | |tienil)propan-2-ammina | |
 
@@ -3010,7 +3084,7 @@
 
 \+-------------------------+--------------------------+--------------+
 
-|Metonitazene |N,N-dietil-2-\[2-\[(4- | |
+| Metonitazene |N,N-dietil-2-\[2-\[(4- | |
 
 | |metossifenil)metil\]-5- | |
 
@@ -3268,7 +3342,7 @@
 
 \+-------------------------+--------------------------+--------------+
 
-|N,N-dietilpentilone |1-(1,3-benzodiossol-5-il)-|1-(2H-1,3- |
+| N,N-dietilpentilone |1-(1,3-benzodiossol-5-il)-|1-(2H-1,3- |
 
 | |2-(dietilammino)pentan-1- |benzodiossol-5|
 
@@ -3350,13 +3424,21 @@
 
 \+-------------------------+--------------------------+--------------+
 
-|Nortilidina | etil |NRT |
+| Nortilidina | etil |NRT |
 
 | |2-metilammino-1- | |
 
 | |fenilcicloes-3-ene-1- | |
 
 | |carbossilato | |
+
+\+-------------------------+--------------------------+--------------+
+
+|O-AMKD | 3-(4-acetil-1- | |
+
+| |metilpiperidin-4-il)fenil | |
+
+| | acetato | |
 
 \+-------------------------+--------------------------+--------------+
 
