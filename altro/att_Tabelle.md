@@ -206,7 +206,7 @@
 
 | |-2-feniletil)piperidina | MXP |
 
-\+-------------------------------------------------------------------+
+\+-------------------------+--------------------------+--------------+
 
 | 2-Metilamfetamina |1-(2-metilfenil)propan-2- |2-MA |
 
@@ -282,7 +282,7 @@
 
 \+-------------------------+--------------------------+--------------+
 
-|3-clorocatinone |2-ammino-1-(3-clorofenil) | |
+| 3-clorocatinone |2-ammino-1-(3-clorofenil) | |
 
 | |propan-1-one |3-CC |
 
@@ -422,15 +422,15 @@
 
 \+-------------------------+--------------------------+--------------+
 
-|3F-N-etilesedrone |2-(etilammino)-1- | |
+| 3F-N-etilesedrone |2-(etilammino)-1- | |
 
 | |(3-fluorofenil)esan-1-one | 3F-NEH |
 
 \+-------------------------+--------------------------+--------------+
 
-|3F-PCP | 1-\[1-(3-fluorofenil) | |
+| 3F-PCP | 1-\[1-(3-fluorofenil) | |
 
-| |cicloesil\]piperidina |3-fluoro-PCP|
+| |cicloesil\]piperidina |3-fluoro-PCP |
 
 \+-------------------------+--------------------------+--------------+
 
@@ -586,7 +586,7 @@
 
 \+-------------------------+--------------------------+--------------+
 
-|4F-ABINACA | N-(adamantan-1-il)-1- | |
+| 4F-ABINACA | N-(adamantan-1-il)-1- | |
 
 | |(4-fluorobutil)-1H-indazol| |
 
@@ -1056,7 +1056,7 @@
 
 \+-------------------------+--------------------------+ --------------+
 
-|5F-JWH-398 |1-(5-fluoropentil)-3- | |
+| 5F-JWH-398 |1-(5-fluoropentil)-3- | |
 
 | |(4-cloro-1-naftoil)indolo |CL-2201 |
 
@@ -1188,6 +1188,14 @@
 
 \+-------------------------+--------------------------+--------------+
 
+|5-MeO-DMT |2-(5-metossi-1H-indol-| |
+
+| |3-il)- | |
+
+| |N,N-dimetiletanamina | |
+
+\+-------------------------+--------------------------+--------------+
+
 |5-MeO-EIPT | N-etil-N-(2-(5-metossi-1H| N-Etil-N- |
 
 | |-indol-3-il)etil)propan-2-|isopropil-5- |
@@ -1280,7 +1288,7 @@
 
 | | |fenone |
 
-| | |α-pirrolidi-|
+| | |α-pirrolidi- |
 
 | | |noisoesa- |
 
@@ -1330,7 +1338,7 @@
 
 \+-------------------------------------------------------------------+
 
-|AP-238 |1-\[2,6-dimetil-4-(3- | |
+| AP-238 |1-\[2,6-dimetil-4-(3- | |
 
 | |fenilprop-2-enil)piperazin| |
 
@@ -1848,7 +1856,7 @@
 
 \+-------------------------+--------------------------+--------------+
 
-|Bromadolina |4-bromo-N- (2- | Bromadolina |
+| Bromadolina |4-bromo-N- (2- | Bromadolina |
 
 | |(dimetilamino) cicloesil) |/U4793e |
 
@@ -1912,7 +1920,7 @@
 
 \+-------------------------+--------------------------+--------------+
 
-|Carbonil-bromadolo |(4-bromofenil)-(1- | |
+| Carbonil-bromadolo |(4-bromofenil)-(1- | |
 
 | |(dimetilammino)-4-idrossi-| |
 
@@ -2068,7 +2076,7 @@
 
 \+-------------------------|--------------------------+--------------+
 
-|Cumil-BC-HpMeGaClone- |5-(biciclo\[2.2.1\]ept-2-il)| |
+| Cumil-BC-HpMeGaClone- |5-(biciclo\[2.2.1\]ept-2-il)| |
 
 | 221 |metil)-2-(2-fenilpropan-2-| |
 
@@ -3434,7 +3442,7 @@
 
 \+-------------------------+--------------------------+--------------+
 
-|O-AMKD | 3-(4-acetil-1- | |
+| O-AMKD | 3-(4-acetil-1- | |
 
 | |metilpiperidin-4-il)fenil | |
 
@@ -4201,6 +4209,8 @@ Clotiazepam
 Destropropossifene
 
 Diazepam
+
+diclazepam
 
 Estazolam
 
