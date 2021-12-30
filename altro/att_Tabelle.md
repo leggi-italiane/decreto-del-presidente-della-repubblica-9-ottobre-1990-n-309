@@ -34,6 +34,26 @@
 
 \+-------------------------+--------------------------+--------------+
 
+| 1cP-AL-LAD |4-(ciclopro- | |
+
+| |panecarbonil) |1-(ciclo- |
+
+| |-N,N-dietil-7-(prop-2-|propane- |
+
+| |en-1-il)-4,6,6a,7,8 |carbonil |
+
+| |,9-esaidroindolo\[4, |-6-allil-6|
+
+| |3-fg\]chinolina-9- |-nor-acido|
+
+| |carbossamide |lisergico |
+
+| | | dietila- |
+
+| | | mmide) |
+
+\+-------------------------+--------------------------+--------------+
+
 | 1cP-LSD | 4-(ciclopropanecarbonil)-| |
 
 | |N,N-dietil-7-metil-4,6,6a,| |
@@ -141,6 +161,18 @@
 | |4-(n)-propiltio- | |
 
 | 2C-T-7 |fenetilamina | |
+
+\+-------------------------+--------------------------+--------------+
+
+|2C-T-21 |2-\[4-(2-fluoroe- |4-(2-fluo-|
+
+| |tilsulfanil)-2,5-dime-|roetil- |
+
+| |tossi-fenil\]etanammina|tio)-2,5- |
+
+| | |dimetossi-|
+
+| | |PEA |
 
 \+-------------------------+--------------------------+--------------+
 
@@ -492,6 +524,18 @@
 
 \+-------------------------+--------------------------+--------------+
 
+|4Br-MAR |5-(4-bromofenil)-4 | |
+
+| |-metil | |
+
+| |-4,5-diidro-1,3-os- |4-bromo- |
+
+| |sazol-2-ammina |metilami- |
+
+| | |norex |
+
+\+-------------------------+--------------------------+--------------+
+
 | 4C-D |1-(2,5-dimetossi-4-metil- | |
 
 | |fenil)butan-2-ammina | |
@@ -515,6 +559,14 @@
 | |N-\[1-(2-feniletil)-4-pi- |butyrfenta- |
 
 | |peridil\]propanamide |nyl) |
+
+\+-------------------------+--------------------------+--------------+
+
+|4Cl-MAR |5-(4-clorofenil)-4- |4-cloro- |
+
+| |metil-4,5-diidro-1, |metilami- |
+
+| |3-ossazol-2-ammina |norex |
 
 \+-------------------------+--------------------------+--------------+
 
@@ -557,6 +609,14 @@
 | 4-FEA |N-etil-1-(4-fluorofenil) |4-fluoroetam- |
 
 | |propan-2-amina |fetamina |
+
+\+-------------------------+--------------------------+--------------+
+
+|4F-3-metil-α-PHP |1-(4-fluoro-3-metil- |4F-3- |
+
+| |fenil)-2-pirrolidin-1-|metil- |
+
+| |il-esan-1-one |alfa-PHP |
 
 \+-------------------------+--------------------------+--------------+
 
@@ -628,7 +688,7 @@
 
 |4F-deprenyl | N-\[1-(4-fluorofenil) |4F- |
 
-| |propan-2-il\]-N- |selegilina|
+| |propan-2-il\]-N- |selegilina |
 
 | |metilprop-2-in-1 | |
 
@@ -766,6 +826,14 @@
 
 \+-------------------------+--------------------------+--------------+
 
+|4-HO-MALT |3-{2-\[metil(prop-2-en-|4-idrossi-|
+
+| |1-il)ammino\]etil}-1H- |MALT |
+
+| |indol-4-olo | |
+
+\+-------------------------+--------------------------+--------------+
+
 | 4-HO-MET | 3-«2-\[etil(metil)amino\] | |
 
 | |etil»-1H-indol-4-olo | |
@@ -802,9 +870,21 @@
 
 \+-------------------------+--------------------------+--------------+
 
-| |(1H-indol-5-yl) | |
+|4-(trifluorometil) |N-(2-(dimetilammino) |4-TFM U- |
 
-|5-(2-aminopropil)indolo |propan-2-amine) |5-IT; 5-API |
+| U- 47700 |cicloesil)-N-metil-4- | 47700 |
+
+| | (trifluorometil) | |
+
+| |benzammide | |
+
+| | | |
+
+\+-------------------------+--------------------------+--------------+
+
+|5-(2-aminopropil)indolo |(1H-indol-5-yl) | |
+
+| | propan-2-amine) |5-IT; 5-API |
 
 \+-------------------------+--------------------------+--------------+
 
@@ -830,11 +910,11 @@
 
 \+-------------------------+--------------------------+--------------+
 
-|5B-AKB48 |N-(1-adamantil)-1- |5B-APINACA|
+|5B-AKB48 |N-(1-adamantil)-1- |5B-APINACA |
 
 | | (5-bromopentil) | |
 
-| |indazol-3-carbossamide| |
+| |indazol-3-carbossamide | |
 
 \+-------------------------+--------------------------+--------------+
 
@@ -925,6 +1005,12 @@
 | | | |
 
 | | |5-cloro-DMT |
+
+\+-------------------------+--------------------------+--------------+
+
+| 5-cloro-alfa- |1-(5-cloro-1H-indol-3-|5Cl-AMT |
+
+|metiltriptamina |il)propan-2-ammina | |
 
 \+-------------------------+--------------------------+--------------+
 
@@ -1330,7 +1416,7 @@
 
 \+-------------------------+--------------------------+--------------+
 
-| α-D2PV |1,2-difenil-2- |A-D2PV |
+|α-D2PV |1,2-difenil-2- |A-D2PV |
 
 | |(pirrolidin-1-il)etan | |
 
@@ -1338,7 +1424,7 @@
 
 \+-------------------------+--------------------------+--------------+
 
-| α-FHiP | 4-mitil-1-fenil-2 | Alfa-PHiP |
+|α-FHiP | 4-mitil-1-fenil-2 | Alfa-PHiP |
 
 | |-pirrolidin-1-il-pentan |α-pirro- |
 
@@ -1346,7 +1432,7 @@
 
 | | |fenone |
 
-| | |α-pirrolidi-|
+| | |α-pirrolidi- |
 
 | | |noisoesa- |
 
@@ -1397,6 +1483,20 @@
 | |-3-carbossamide | |
 
 \+-------------------------+--------------------------+--------------+
+
+|ADB-BUTINACA |N-(1-ammino-3,3- | |
+
+| |dimetil- | |
+
+| |1-ossobutan-2-il)-1- | |
+
+| |butil-1H-indazolo-3-c | |
+
+| |arbossamide | |
+
+| | | |
+
+\+-------------------------------------------------------------------+
 
 | AMB-FUBINACA |Metil-2-(1-(4- | |
 
@@ -1984,7 +2084,7 @@
 
 \+-------------------------+--------------------------+--------------+
 
-|BUFEDRONE |(2-(metilamino)-1- |(α - methy|
+|BUFEDRONE |(2-(metilamino)-1- |(α - methy |
 
 | | | lam-|
 
@@ -2016,7 +2116,7 @@
 
 \+-------------------------+--------------------------+--------------+
 
-|butonitazene |2-\[(4-butossifenil) |Butossini-|
+|butonitazene |2-\[(4-butossifenil) |Butossini- |
 
 | |metil\]-N,N-dietil |tazene |
 
@@ -2089,6 +2189,18 @@
 | |1-metil-4- | |
 
 |Chetobemidone |propionilpiperidina | |
+
+\+-------------------------+--------------------------+--------------+
+
+|CHM-MDMB-CHMINACA |Cicloesilmetil |CH-MDMB- |
+
+| |2-(1-(cicloesilmetil)-|CHMINACA |
+
+| |1H-indazol-3-carbos- | |
+
+| |sammide)-3,3-dimetil- | |
+
+| |butanoato | |
 
 \+-------------------------+--------------------------+--------------+
 
@@ -2529,6 +2641,28 @@
 | |tropan-2-beta- | |
 
 |Ecgonina |carbossilico | |
+
+\+-------------------------+--------------------------+--------------+
+
+| | | |
+
+|EDMB-PINACA |etil 3,3-dimetil-2- |etil 3- |
+
+| |\[(1-pentilindazolo-3- |metil |
+
+| |carbonil)ammino\] |-N-(1- |
+
+| |butanoato |pentil |
+
+| | |-1H-inda- |
+
+| | |zolo-3 |
+
+| | |-carbo- |
+
+| | |nil) |
+
+| | |valinato |
 
 \+-------------------------+--------------------------+--------------+
 
@@ -3040,7 +3174,7 @@
 
 \+-------------------------+--------------------------+--------------+
 
-|M-ALFA-HCMA |3-(2H-1,3-benzodiossol| 3-(benzo |
+|M-ALFA-HCMA |3-(2H-1,3-benzodiossol | 3-(benzo |
 
 | |-5-il)-2-idrossi-N,2 |\[d\]\[1,3\] |
 
@@ -3052,7 +3186,7 @@
 
 | | |-N,2- |
 
-| | |dimetil-3-|
+| | |dimetil-3- |
 
 | | |(metilam- |
 
@@ -3064,7 +3198,7 @@
 
 \+-------------------------+--------------------------+--------------+
 
-|MALT | N-\[2-(1H-indol-3-il) |Metilalli-|
+|MALT | N-\[2-(1H-indol-3-il) |Metilalli- |
 
 | |etil\]-N-metilprop |ltrip- |
 
@@ -3170,7 +3304,7 @@
 
 | MDPHP |1-(1,3-benzodiossol-5-il)-|metilendiossi-|
 
-| |2-(pirrolidin-1-il)esan- |α-pirroli-|
+| |2-(pirrolidin-1-il)esan- |α-pirroli- |
 
 | |1-one |dinoesiofeno- |
 
@@ -3348,7 +3482,7 @@
 
 \+-------------------------+--------------------------+--------------+
 
-|Metossisopropamina |2-(isopropilammino)-2-|MXiPr |
+|Metossisopropamina |2-(isopropilammino)-2- |MXiPr |
 
 | | (3-metossifenil) | |
 
@@ -3503,6 +3637,32 @@
 | |N-etil-alfa- | |
 
 |N-etilamfetamina |metilfeniletilamina | |
+
+\+-------------------------+--------------------------+--------------+
+
+|N-etileptedrone |2-(etilammino)-1- |2-(etilam-|
+
+| | |mino) |
+
+| |fenileptan-1-one |-1-fenil- |
+
+| | |eptan-1- |
+
+| | |one |
+
+| | | |
+
+| | |N-etilno- |
+
+| | |rep- |
+
+| | |tedrone |
+
+| | | |
+
+| | |etilepte- |
+
+| | |drone |
 
 \+-------------------------+--------------------------+--------------+
 
@@ -3770,6 +3930,14 @@
 
 \+-------------------------+--------------------------+--------------+
 
+|PEAP |N-etil-1-fenilpentan- |fenileti- |
+
+| | 2-ammina |lammino- |
+
+| | |pentano |
+
+\+-------------------------+--------------------------+--------------+
+
 |PENTEDRONE |(2-(metilamino)-1- |(α-Methylamin-|
 
 | |fenilpentan-1-one) |o-valeropheno-|
@@ -3921,6 +4089,16 @@
 | |piperidinoetil)-N-2- | |
 
 |Propiram |piridil-propionamide | |
+
+\+-------------------------+--------------------------+--------------+
+
+|protonitazene |N,N-dietil-5-nitro-2 |proponita-|
+
+| |-\[(4-propossifenil) |zene |
+
+| |metil\]-1H-benzimida- | |
+
+| |zolo-1-etanammina | |
 
 \+-------------------------+--------------------------+--------------+
 
@@ -4216,79 +4394,15 @@
 
 \+-------------------------------------------------------------------+
 
-\+-------------------------------------------------------------------+
+Le preparazioni contenenti le sostanze di cui alla presente tabella, in conformita' alle modalita' di cui alla tabella dei medicinali.
 
-IQualsiasi forma stereoisomera delle sostanze iscritte nella|
+Sono espressamente escluse dalla presente tabella le sostanze: Bupropione, Pirovalerone.
 
-|presente tabella, in tutti i casi in cui possono esistere, salvo|
+Dalla presente tabella e' espressamente esclusa la norefedrina (fenilpropanolamina, Denominazione chimica: (±)-2-amino-1- fenilpropan-1-olo). Sono espressamente escluse dalla presente tabella le sostanze: Destrometortano, Destrorfano.
 
-|che ne sia fatta espressa eccezione. Gli esteri e gli eteri delle|
+qualsiasi monociclo, sostituito o meno nel monociclo;
 
-|sostanze iscritte nella presente tabella, a meno che essi non|
-
-|figurino in altre tabelle, compresi i sali dei suddetti isomeri,|
-
-|esteri ed eteri in tutti i casi in cui questi possono esistere. |
-
-\+-------------------------------------------------------------------+
-
-|Le preparazioni contenenti le sostanze di cui alla presente|
-
-|tabella, in conformita' alle modalita' di cui alla tabella dei|
-
-|medicinali. |
-
-\+-------------------------------------------------------------------+
-
-|Sono espressamente escluse dalla presente tabella le sostanze:|
-
-|Bupropione, Pirovalerone. |
-
-\+-------------------------------------------------------------------+
-
-|Dalla presente tabella e' espressamente esclusa la norefedrina|
-
-|(fenilpropanolamina, Denominazione chimica: (±)-2-amino-1-|
-
-|fenilpropan-1-olo). |
-
-|Sono espressamente escluse dalla presente tabella le sostanze:|
-
-|Destrometortano, Destrorfano. |
-
-\+-------------------------------------------------------------------+
-
-|Le sostanze correlate al fentanil comprendono qualsiasi sostanza |
-
-|non altrimenti controllata in una tabella che e' strutturalmente |
-
-|correlata al fentanil mediante una o piu' delle seguenti modifiche:|
-
-| 1. sostituzione della porzione fenilica del gruppo fenetilico con|
-
-| qualsiasi monociclo, sostituito o meno nel monociclo; |
-
-| 2. sostituzione nel o sul gruppo fenetilico con gruppi alchilici,|
-
-|alchenilici, alcossilici, idrossilici, alogeni, aloalchilici,|
-
-|amminici o nitrici; |
-
-| 3. sostituzione in o sull'anello di piperidina con gruppi|
-
-|alchilici, alchenilici, alcossilici, esteri, eterei, idrossilici,|
-
-|alogeni, aloalchilici, amminici o nitrici; |
-
-| 4. sostituzione dell'anello di anilina con qualsiasi monociclo|
-
-|aromatico, sostituito o meno nel o sul monociclo aromatico; |
-
-| 5. sostituzione del gruppo N-propionile con un altro gruppo|
-
-|acile. |
-
-\+-------------------------------------------------------------------+
+| 2. sostituzione nel o sul gruppo fenetilico con gruppi alchilici,| |alchenilici, alcossilici, idrossilici, alogeni, aloalchilici,| |amminici o nitrici; | | 3. sostituzione in o sull'anello di piperidina con gruppi| |alchilici, alchenilici, alcossilici, esteri, eterei, idrossilici,| |alogeni, aloalchilici, amminici o nitrici; | | 4. sostituzione dell'anello di anilina con qualsiasi monociclo| |aromatico, sostituito o meno nel o sul monociclo aromatico; | | 5. sostituzione del gruppo N-propionile con un altro gruppo| |acile. |+-------------------------------------------------------------------+
 
 \---------------------------------------------------------------------
 
@@ -4325,6 +4439,8 @@ IQualsiasi forma stereoisomera delle sostanze iscritte nella|
 \+-------------------------------------------------------------------+
 
 Le preparazioni contenenti le sostanze di cui alla presente tabella, in conformita' alle modalita' di cui alla tabella dei medicinali.
+
+\---------------------------------------------------------------------
 
 \---------------------------------------------------------------------
 
@@ -4492,6 +4608,16 @@ Flualprazolam
 
 8-cloro-6- (2-fluorofenil)-1 -metil-4H-\[1,2,4\] triazolo\[4,3-a\] \[1,4\] benzodiazepina
 
+Flubromazepam
+
+7-bromo-5-
+
+(2-fluorofenil) \-1,3-diidro-2H
+
+\-1,4-benzodia-
+
+zepin-2-one
+
 Fluclotizolam
 
 2-cloro-4- (2-fluorofenil) -9-metil-6H-tieno \[3,2-f\]\[1,2,4\] triazolo \[4,3-a\] \[1,4\] diazepina
@@ -4626,7 +4752,7 @@ Le preparazioni contenenti le sostanze di cui alla presente tabella, in conformi
 
 La sostanza Tramadolo e' stata esclusa dalla presente tabella ai sensi del DM 19/06/2006.
 
-\--------------------------------------------------------------------
+\---------------------------------------------------------------------
 
 \--------------------------------------------------------------------
 
@@ -5052,8 +5178,4 @@ La sostanza Tramadolo e' stata esclusa dalla presente tabella ai sensi del DM 19
 
 \+-------------------+----------------------+-----------------------+
 
-Qualsiasi forma stereoisomera delle sostanze iscritte nella presente tabella, in tutti i casi in cui possono esistere, salvo che ne sia fatta espressa eccezione. Gli esteri e gli eteri delle sostanze iscritte nella presente tabella, a meno che essi non figurino in altre tabelle, in tutti i casi in cui questi possono esistere. I sali delle sostanze iscritte nella presente tabella, compresi i sali dei suddetti isomeri, esteri ed eteri in tutti i casi in cui questi
-
-possono esistere.
-
-\---------------------------------------------------------------------
+Qualsiasi forma stereoisomera delle sostanze iscritte nella presente tabella, in tutti i casi in cui possono esistere, salvo che ne sia fatta espressa eccezione. Gli esteri e gli eteri delle sostanze iscritte nella presente tabella, a meno che essi non figurino in altre tabelle, in tutti i casi in cui questi possono esistere. I sali delle sostanze iscritte nella presente tabella, compresi i sali dei suddetti isomeri, esteri ed eteri in tutti i casi in cui questi possono esistere.

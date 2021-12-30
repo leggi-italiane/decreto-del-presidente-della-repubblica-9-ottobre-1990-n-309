@@ -163,4 +163,4 @@
 - [ALLEGATO III](altro/att_Allegato-III.md)
 - [Allegato III-bis](altro/att_Allegato-III-Allegato-III-bis.md)
 - [\---------------------------------------------------------------------](altro/att_Tabelle.md)
-- [\---------------------------------------------------------------------](altro/att_Tabelle~2.md)
+- [\--------------------------------------------------------------------](altro/att_Tabelle~2.md)
