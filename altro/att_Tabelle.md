@@ -1,4398 +1,2492 @@
-\---------------------------------------------------------------------
+## TABELLA I
 
-| TABELLA I |
+SOSTANZE
 
-\+-------------------------------------------------------------------+
+DENOMINAZIONE COMUNE
 
-|SOSTANZE |
+DENOMINAZIONE CHIMICA
 
-\+-------------------------------------------------------------------+
+ALTRA DENOMINAZIONE
 
-| | | ALTRA |
+1-(1,3-difenilpropan-2 -il)pirrolidina
 
-| DENOMINAZIONE COMUNE | DENOMINAZIONE CHIMICA |DENOMINAZIONE |
+1-(1,3-difenilpropan-2-il) pirrolidina
 
-\+-------------------------+--------------------------+--------------+
+1-\[2-fenil-1- (fenilmetil) etil\]- pirrolidina
 
-| 1-(1,3-difenilpropan-2 |1-(1,3-difenilpropan-2-il)|1-\[2-fenil-1- |
+1B-LSD
 
-| -il)pirrolidina | pirrolidina |(fenilmetil) |
+4-butil-N,N-dietil-7-metil -4,6,6,6a,7,8,8,9-esaidro- indolo\[4,3-fg\]chinolina-9- carbossamide
 
-| | |etil\]- |
+1cP-AL-LAD
 
-| | |pirrolidina |
+4-(ciclopro- panecarbonil) -N,N-dietil-7-(prop-2- en-1-il)-4,6,6a,7,8 ,9-esaidroindolo\[4, 3-fg\]chinolina-9- carbossamide
 
-\+-------------------------+--------------------------+--------------+
+1-(ciclopropa- necarbonil- -6-allil-6 -nor-acido lisergico dietila-mmide)
 
-| 1B-LSD |4-butil-N,N-dietil-7-metil| |
+1cP-LSD
 
-| |-4,6,6,6a,7,8,8,9-esaidro-| |
+4-(ciclopropanecarbonil)- N,N-dietil-7-metil-4,6,6a, 7,8,9-esaidroindolo\[4,3- fg\]chinolina-9-carbossami- de
 
-| |indolo\[4,3-fg\]chinolina-9-| |
+1,4-DMAA
 
-| |carbossamide | |
+5-metilesan-2-amina
 
-\+-------------------------+--------------------------+--------------+
+1P-ETH-LAD
 
-| 1cP-AL-LAD |4-(ciclopro- | |
+N,N,7-trietil-4-propionil -4,6,6a,7,8,9-esaidroindol \[4,3-fg\]chinolin-9- carbossamide
 
-| |panecarbonil) |1-(ciclo- |
+1P-LSD
 
-| |-N,N-dietil-7-(prop-2-|propane- |
+N,N-dietil-7-metil-4- propanoil-6,6a,8,9- tetraidroindolo\[4,3-fg\] chinolina-9-carbossamide
 
-| |en-1-il)-4,6,6a,7,8 |carbonil |
+2-Acriloilfentanil
 
-| |,9-esaidroindolo\[4, |-6-allil-6|
+N-(1-fenetilpiperidin-4- il)-N-fenilacrilamide
 
-| |3-fg\]chinolina-9- |-nor-acido|
+Acrilfentanil
 
-| |carbossamide |lisergico |
+2-APB
 
-| | | dietila- |
+1-(1-benzofuran-2-il)
 
-| | | mmide) |
+propan-2-amina
 
-\+-------------------------+--------------------------+--------------+
+2-(2-ami-
 
-| 1cP-LSD | 4-(ciclopropanecarbonil)-| |
+nopropil)
 
-| |N,N-dietil-7-metil-4,6,6a,| |
+benzofura-
 
-| |7,8,9-esaidroindolo\[4,3- | |
+no
 
-| |fg\]chinolina-9-carbossami-| |
+2C-B
 
-| |de | |
+4-bromo-2,5-dimetossi- feniletilamina
 
-\+-------------------------+--------------------------+--------------+
+2C-B aminorex
 
-| 1,4-DMAA |5-metilesan-2-amina | |
+5-(4-bromo-2,5-dimetossi- fenile)-4,5-diidroossazol- 2-ammina
 
-\+-------------------------+--------------------------+--------------+
+2C-B-Fly
 
-| 1P-ETH-LAD |N,N,7-trietil-4-propionil | |
+2-(8-bromo-2,3,6,7 -tetraidrofuro\[2,3-f\]\[1\] benzofuran-4-il) etanamina
 
-| |-4,6,6a,7,8,9-esaidroindol| |
+2C-D
 
-| |\[4,3-fg\]chinolin-9- | |
+2,5-dimetossi-4- metilfenetilammina
 
-| |carbossamide | |
+2C-M
 
-\+-------------------------+--------------------------+--------------+
+2C-E
 
-| 1P-LSD |N,N-dietil-7-metil-4- | |
+(2,5-Dimetossi-4- etilfenetilammina)
 
-| |propanoil-6,6a,8,9- | |
+(2,5-Dimetho- xy-4-ethylphe- nethylami- ne)
 
-| |tetraidroindolo\[4,3-fg\] | |
+2C-H
 
-| |chinolina-9-carbossamide | |
+(2,5-dimetossi- fenetilammina)
 
-\+-------------------------------------------------------------------+
+(2,5-dimetho- xyphenethy- lamine)
 
-| 2-Acriloilfentanil |N-(1-fenetilpiperidin-4- | Acrilfentanil|
+2C-I
 
-| |il)-N-fenilacrilamide | |
+2,5-dimetossi-4-iodo- fenetilamina
 
-\+-------------------------+--------------------------+--------------+
+2C-T-2
 
-| |4-bromo-2,5-dimetossi- | |
+2,5-dimetossi-4-etiltio- fenetilamina
 
-| 2C-B |feniletilamina | |
+2C-T-7
 
-\+-------------------------+--------------------------+--------------+
+2,5-dimetossi- 4-(n)-propiltio- fenetilamina
 
-| 2C-B aminorex | 5-(4-bromo-2,5-dimetossi-| |
+2C-T-21
 
-| |fenile)-4,5-diidroossazol-| |
+2-\[4-(2-fluoroe- tilsulfanil)-2,5-dime- tossi-fenil\]etanammina
 
-| |2-ammina | |
+4-(2-fluo- roetil- tio)-2,5- dimetossi- PEA
 
-\+-------------------------+--------------------------+--------------+
+2-FEA
 
-| 2C-B-Fly | 2-(8-bromo-2,3,6,7 | |
+N-etil-1-(2-fluorofenil) propan-2-amina
 
-| |-tetraidrofuro\[2,3-f\]\[1\] | |
+2-fluoroetam- fetamina
 
-| |benzofuran-4-il) | |
+2-fenil-2-(pirrolidin- 1-ile)acetato di metile
 
-| |etanamina | |
+2-fenil-2-(pirrolidin-1- ile)acetato di metile
 
-\+-------------------------+--------------------------+--------------+
+2F-fenmetrazina
 
-| 2C-D |2,5-dimetossi-4- |2C-M |
+2- (2-fluorofenil)-3- metilmorfolina
 
-| |metilfenetilammina | |
+2-FPM
 
-\+-------------------------------------------------------------------+
+2-fluorofentanil
 
-| 2C-E |(2,5-Dimetossi-4- |(2,5-Dimetho- |
+(N-(2-fluorofenil)-N-\[1- (2-feniletil)-4-piperidi- nil\]-propanamide)
 
-| |etilfenetilammina) |xy-4-ethylphe-|
+(orto-fluoro- fentanil)
 
-| | |nethylami- |
+2-FMA
 
-| | |ne) |
+1-(2-fluorofenil)-N- metilpropan-2-amina
 
-\+-------------------------+--------------------------+--------------+
+2F-QMPSB
 
-| 2C-H |(2,5-dimetossi- |(2,5-dimetho- |
+chinolin-8-il-3-( (4,4-di- fluoropiperidin-1-il) solfonil)-4-metilbenzoato
 
-| |fenetilammina) |xyphenethy- |
+SGT-13
 
-| | |lamine) |
+2F-viminolo
 
-\+-------------------------+--------------------------+--------------+
+2-\[di(butan-2-il)amino\]-1 -\[1-(2-fluorobenzil)-1H- pirrol-2-il\]etan-1-olo
 
-| |2,5-dimetossi-4-iodo- | |
+2-MABB
 
-| 2C-I |fenetilamina | |
+(1-(1-benzofuran-2-il)-N- metilbutan-2-amina)
 
-\+-------------------------+--------------------------+--------------+
+(1-(1-benzofu- rano-2-il)-N- metilbutan-2- ammina)
 
-| |2,5-dimetossi-4-etiltio- | |
+2-MeO-DIFENIDINA
 
-| 2C-T-2 |fenetilamina | |
+1-(1-(2-metossifenil) -2-feniletil)piperidina
 
-\+-------------------------+--------------------------+--------------+
+MXP
 
-| |2,5-dimetossi- | |
+2'-Me-PVP
 
-| |4-(n)-propiltio- | |
+1-(2-metilfenil)-2-
 
-| 2C-T-7 |fenetilamina | |
+(pirrolidin-1-il)
 
-\+-------------------------+--------------------------+--------------+
+pentan-1-one
 
-|2C-T-21 |2-\[4-(2-fluoroe- |4-(2-fluo-|
+2-Me-α-PVP
 
-| |tilsulfanil)-2,5-dime-|roetil- |
+2-Metilamfetamina
 
-| |tossi-fenil\]etanammina|tio)-2,5- |
+1-(2-metilfenil)propan-2- amina
 
-| | |dimetossi-|
+2-MA
 
-| | |PEA |
+2-metil-AP-237
 
-\+-------------------------+--------------------------+--------------+
+1-\[2-metil-4-(3-fenilprop -2-en-1-il) piperazina-1- il\] butan-1-one
 
-| 2-FEA |N-etil-1-(2-fluorofenil) |2-fluoroetam- |
+2-metiletilbufedrone
 
-| |propan-2-amina |fetamina |
+2-(etilammino)-1- (2-metilfenil)butan -1-one
 
-\+-------------------------+-----------------------------------------+
+2-MEB
 
-| 2-fenil-2-(pirrolidin- |2-fenil-2-(pirrolidin-1- | |
+25B-NBF
 
-|1-ile)acetato di metile |ile)acetato di metile | |
+(2-(4-bromo-2,5-dimetossi- fenil)-N-(2-fluorobenzil) etanamina)
 
-\+-------------------------+-----------------------------------------+
+25B-NBOH
 
-| 2F-fenmetrazina |2- (2-fluorofenil)-3- |2-FPM |
+(2-(\[2-(4-bromo-2,5-dime- tossifenil)etilamino\]me- til)fenolo)
 
-| |metilmorfolina | |
+(2-(\[2-(4-bro- mo-2,5-dimeto- xifenyl)etyla- mino\]metyl)fe- nol)
 
-\+-------------------------|--------------------------|--------------+
+25B-NBOMe
 
-| 2-fluorofentanil |(N-(2-fluorofenil)-N-\[1- | |
+(2C-B-NBOMe)
 
-| |(2-feniletil)-4-piperidi- | (orto-fluoro-|
+25CNBOMe
 
-| |nil\]-propanamide) | fentanil) |
+(2C-C- NBOMe)
 
-\+-------------------------+--------------------------+--------------+
+25E-NBOMe
 
-| 2-FMA |1-(2-fluorofenil)-N- | |
+(2-(2,5-dimetossi-4- -etilfenil)-N-(2-metossi- benzil)etanammina)
 
-| |metilpropan-2-amina | |
+25H-NBOMe
 
-\+-------------------------|--------------------------|--------------+
+(2-(2,5-Dimetossifenil) -N-\[(2metossifenil)me- til\]etanammina)
 
-| 2F-QMPSB |chinolin-8-il-3-( (4,4-di-| SGT-13 |
+3,4-CFP
 
-| |fluoropiperidin-1-il) | |
+1-(3-cloro-4-fluorofenil) piperazina
 
-| | solfonil)-4-metilbenzoato| |
+3,4-DMA NBOMe
 
-\+-------------------------+--------------------------+--------------+
+1-(3,4-Dimetossifenil)-N- \[(2-metossifenil)metil\] propan-2-amina
 
-| 2F-viminolo | 2-\[di(butan-2-il)amino\]-1| |
+N-(orto-metos- sibenzil)-3,4- dimetossimfe- tamina
 
-| |-\[1-(2-fluorobenzil)-1H- | |
+3-Cl-PCP
 
-| |pirrol-2-il\]etan-1-olo | |
+1-\[1-(3-clorofenil) cicloesil\] piperidina
 
-\+-------------------------+--------------------------+--------------+
+3-cloro PCP
 
-| 2-MABB |(1-(1-benzofuran-2-il)-N- |(1-(1-benzofu-|
+3-clorocatinone
 
-| |metilbutan-2-amina) |rano-2-il)-N- |
+2-ammino-1-(3-clorofenil) propan-1-one
 
-| | |metilbutan-2- |
+3-CC
 
-| | |ammina) |
+3-clorofenmetrazina
 
-\+-------------------------+--------------------------+--------------+
+2-(3-clorofenil) -3-
 
-|2-MeO-DIFENIDINA |1-(1-(2-metossifenil) | |
+metilmorfolina
 
-| |-2-feniletil)piperidina | MXP |
+3-CPM
 
-\+-------------------------+--------------------------+--------------+
+3-Cl-PM
 
-| 2-Metilamfetamina |1-(2-metilfenil)propan-2- |2-MA |
+PAL-594
 
-| | amina | |
+3-CMC
 
-\+-------------------------+--------------------------+--------------+
+1-(3-clorofenil)-2- (metilamino)propan-1-one
 
-| 2-metil-AP-237 |1-\[2-metil-4-(3-fenilprop | |
+clofedrone, 3-cloromet- catinone
 
-| |-2-en-1-il) piperazina-1- | |
+3-FEA
 
-| |il\] butan-1-one | |
+N-etil-1- (3-fluorofenil) propan-2-amina
 
-\+-------------------------+--------------------------+--------------+
+3-fluoroetam- fetamina
 
-|2-metiletilbufedrone |2-(etilammino)-1- |2-MEB |
+3-Fenilpropanoilfen- tanil
 
-| | (2-metilfenil)butan | |
+N-phenyl-N-\[1-(2-phenylet- hyl)-4-piperidinyl\]-ben- zenepropanamide
 
-| |-1-one | |
+N-fenil-N-\[1- (2-feniletil) piperidin-4- il\]-3-fenil- propanamide
 
-\+-------------------------+--------------------------+--------------+
+3-FPM
 
-| 25B-NBF |(2-(4-bromo-2,5-dimetossi-| |
+2-(3-fluorofenil)-3- metilmorfolina
 
-| |fenil)-N-(2-fluorobenzil) | |
+3 fluoro- fenmetrazina 3F-fenmetrazi- na
 
-| |etanamina) | |
+3-HO-PCE
 
-\+-------------------------+--------------------------+--------------+
+3-(1-(etilamino)cicloesil) fenolo
 
-| 25B-NBOH |(2-(\[2-(4-bromo-2,5-dime- |(2-(\[2-(4-bro-|
+3-idrossieti- ciclidina
 
-| |tossifenil)etilamino\]me- |mo-2,5-dimeto-|
+3-HO-PCP
 
-| |til)fenolo) |xifenyl)etyla-|
+3-\[1-(piperidin-1-il) cicloesil\] fenolo
 
-| | |mino\]metyl)fe-|
+3-idrossi- fenciclidina
 
-| | |nol) |
+3-Me-PCP
 
-\+-------------------------+--------------------------+--------------+
+1-\[1-(3-metilfenil) cicloesil\] piperidina
 
-|25B-NBOMe |(2C-B-NBOMe) | |
+3-metil PCP
 
-\+-------------------------+--------------------------+--------------+
+3-MeO-PCE
 
-|25CNBOMe |(2C-C- NBOMe) | |
+N-ethyl-1-(3-metossifenil) cicloesanamina
 
-\+-------------------------+--------------------------+--------------+
+3-MeO-PCP
 
-|25E-NBOMe |(2-(2,5-dimetossi-4- | |
+1-\[1-(3-metossifenil) cicloesil\]piperidina
 
-| |-etilfenil)-N-(2-metossi- | |
+3-metilcrotonilfentanil
 
-| |benzil)etanammina) | |
+N-fenil-N-\[1-(2-feniletil) -4-piperidil\]- 3-metilbut-2-enamide
 
-\+-------------------------+--------------------------+--------------+
+3-METILFENTANIL
 
-|25H-NBOMe |(2-(2,5-Dimetossifenil) | |
+N-(3-metil-1-fenetil-4- piperidil)propioanilide
 
-| |-N-\[(2metossifenil)me- | |
+3-metilmetamfetamina
 
-| |til\]etanammina) | |
+N-metil-1- (3-metilfenil)propan 2-ammina
 
-\+-------------------------+--------------------------+--------------+
+3-MMA
 
-| 3,4-CFP |1-(3-cloro-4-fluorofenil) | |
+3-metil-N-propil-
 
-| | piperazina | |
+catinone
 
-\+-------------------------+--------------------------+--------------+
+2-(propilammino)-1-
 
-| 3,4-DMA NBOMe | 1-(3,4-Dimetossifenil)-N-|N-(orto-metos-|
+(3-metilfenil) \-1-propanone
 
-| |\[(2-metossifenil)metil\] |sibenzil)-3,4-|
+3-MPC
 
-| |propan-2-amina |dimetossimfe- |
+3-METILTIOFENTANIL
 
-| | | tamina |
+N-\[3-metil-1-\[2-(2-tienil) etil\]4-piperidil\]propiona- nilide
 
-\+-------------------------+--------------------------+--------------+
+3-metossifenmetrazina
 
-|3-Cl-PCP | 1-\[1-(3-clorofenil) |3-cloro |
+2-(3-metossifenil)-3- metilmorfolina
 
-| |cicloesil\] piperidina |PCP |
+2-(3-metossi- fenil)-3-metil -morfolina 2-(3-metos- sifenil)-3- metil- morfolina 3-metossifen- metrazine PAL 823 3-MeO-PM
 
-\+-------------------------+--------------------------+--------------+
+3-MMC
 
-| 3-clorocatinone |2-ammino-1-(3-clorofenil) | |
+2-(metilamino)-1-(3-metil- fenil)propan-1-one
 
-| |propan-1-one |3-CC |
+3-metilmetca- tinone
 
-\+-------------------------+--------------------------+--------------+
+3-Monoacetilmorfina
 
-| 3-CMC | 1-(3-clorofenil)-2- | clofedrone, |
+3-acetil-3-idrossi- 7,8-deidro-4,5-epossi-n- metilmorfinano
 
-| |(metilamino)propan-1-one |3-cloromet- |
+3-MAM
 
-| | |catinone |
+3,4-metilendiossi-U -47700
 
-\+-------------------------+--------------------------+--------------+
+N-(2-(dimetilamino) cicloesil)-N-metilbenzo\[d\] \[1,3\]diossol-5- carbossamide
 
-| 3-FEA |N-etil-1- (3-fluorofenil) |3-fluoroetam- |
+3F-NEB
 
-| |propan-2-amina |fetamina |
+2-(etilammino)-1-
 
-\+-------------------------+--------------------------+--------------+
+(3-fluorofenil)bu-
 
-| 3-Fenilpropanoilfen- |N-phenyl-N-\[1-(2-phenylet-|N-fenil-N-\[1- |
+tan-1-one
 
-|tanil |hyl)-4-piperidinyl\]-ben- |(2-feniletil) |
+3F-N-etil-
 
-| |zenepropanamide |piperidin-4- |
+bufedrone
 
-| | |il\]-3-fenil- |
+3F-N-etilesedrone
 
-| | |propanamide |
+2-(etilammino)-1- (3-fluorofenil)esan-1-one
 
-\+-------------------------+--------------------------+--------------+
+3F-NEH
 
-| 3-FPM |2-(3-fluorofenil)-3- | 3 fluoro- |
+3F-PCP
 
-| |metilmorfolina |fenmetrazina |
+1-\[1-(3-fluorofenil) cicloesil\]piperidina
 
-| | |3F-fenmetrazi-|
+3-fluoro-PCP
 
-| | |na |
+4-AcO-DMT
 
-\+-------------------------+--------------------------+--------------+
+3\[2-(dimetilamino)etil\] -1H-indol-4-il acetato
 
-| 3-HO-PCE |3-(1-(etilamino)cicloesil)|3-idrossieti- |
+O-Acetilpsi- locina
 
-| |fenolo |ciclidina |
+4-AcO-MALT
 
-\+-------------------------------------------------------------------+
+\[3-\[2-\[allil(metil)ammino\] etil\]-1H-indol-4-il\] ace- tato
 
-| 3-HO-PCP |3-\[1-(piperidin-1-il) |3-idrossi- |
+4-AcO-MET
 
-| |cicloesil\] fenolo |fenciclidina |
+3-«2-\[etil(metil)amino\] etil»-1H-indol-4-il acetato
 
-\+-------------------------+--------------------------+--------------+
+4-AcO-MPT
 
-|3-Me-PCP | 1-\[1-(3-metilfenil) |3-metil |
+3-(2-\[metil(propil)ammino\] etil)-1H-indol-4-il ace- tato
 
-| |cicloesil\] piperidina |PCP |
+4-APB
 
-\+-------------------------+--------------------------+--------------+
+1-(1-benzofuran-4-il)
 
-| 3-MeO-PCE |N-ethyl-1-(3-metossifenil)| |
+propan-2-amina
 
-| |cicloesanamina | |
+4-(2-ami-
 
-\+-------------------------+--------------------------+--------------+
+nopropil)
 
-| 3-MeO-PCP | 1-\[1-(3-metossifenil) | |
+ben-
 
-| |cicloesil\]piperidina | |
+zofurano
 
-\+-------------------------+--------------------------+--------------+
+4Br-MAR
 
-| 3-metilcrotonilfentanil|N-fenil-N-\[1-(2-feniletil)| |
+5-(4-bromofenil)-4 -metil -4,5-diidro-1,3-os- sazol-2-ammina
 
-| |-4-piperidil\]- | |
+4-bromo- metilami- norex
 
-| |3-metilbut-2-enamide | |
+4C-D
 
-\+-------------------------+--------------------------+--------------+
+1-(2,5-dimetossi-4-metil- fenil)butan-2-ammina
 
-|3-METILFENTANIL |N-(3-metil-1-fenetil-4- | |
+4-Cl-alfa-PVP
 
-| |piperidil)propioanilide | |
+4-cloro-alfa-pirrolidi- novalerofenone
 
-\+-------------------------+--------------------------+--------------+
+4-cloro-alfa -pirrolidino- valerofenone 4-cloro -alpha-PVP
 
-|3-metilmetamfetamina |N-metil-1- |3-MMA |
+4Cl-iBF
 
-| |(3-metilfenil)propan | |
+(N-(4-clorofenil)-2-metil- N-\[1-(2-feniletil)-4-pi- peridil\]propanamide
 
-| |2-ammina | |
+(4-chloroiso- butyrfenta- nyl)
 
-\+-------------------------+--------------------------+--------------+
+4Cl-MAR
 
-|3-METILTIOFENTANIL |N-\[3-metil-1-\[2-(2-tienil)| |
+5-(4-clorofenil)-4- metil-4,5-diidro-1, 3-ossazol-2-ammina
 
-| |etil\]4-piperidil\]propiona-| |
+4-cloro- metilami- norex
 
-| |nilide | |
+4-CMC
 
-\+-------------------------+--------------------------+--------------+
+1-(4-clorofenil)-2- (metilamino)propan-1-one
 
-| 3-metossifenmetrazina | 2-(3-metossifenil)-3- | 2-(3-metossi-|
+4-clorometca- tinone clefedrone
 
-| |metilmorfolina |fenil)-3-metil|
+4,4-dimetil-1-fenil-1- pirrolidin-1-il-pentan- 3-one
 
-| | |-morfolina |
+4,4-dimetil-1-fenil-1- pirrolidin-1-il-pentan- 3-one
 
-| | |2-(3-metos- |
+4,4-DIMETILAMINOREX
 
-| | |sifenil)-3- |
+para-metil-4-metilaminorex
 
-| | |metil- |
+4,4'-DMAR
 
-| | |morfolina |
+4-EA NBOMe
 
-| | |3-metossifen- |
+1-(4-Etilfenil)-N-\[(2-me- tossifenil)metil\]propan-2- amina
 
-| | |metrazine |
+N-(orto-Metos- sibenzil)-4- etilamfetamina
 
-| | | |
+4-EAPB
 
-| | |PAL 823 |
+1-(1-benzofuran-4-il)- N-etilpropan-2-amina
 
-| | | |
+4-FEA
 
-| | |3-MeO-PM |
+N-etil-1-(4-fluorofenil) propan-2-amina
 
-\+-------------------------+--------------------------+--------------+
+4-fluoroetam- fetamina
 
-| 3-MMC |2-(metilamino)-1-(3-metil-|3-metilmetca- |
+4F-3-metil-α-PHP
 
-| |fenil)propan-1-one |tinone |
+1-(4-fluoro-3-metil- fenil)-2-pirrolidin-1- il-esan-1-one
 
-\+-------------------------+--------------------------+--------------+
+4F-3- metil- alfa-PHP
 
-| |3-acetil-3-idrossi- | |
+4 Fluoroamfetamina
 
-| |7,8-deidro-4,5-epossi-n- | |
+( (RS)-1-(4-fluorofenil) propan-2-amina)
 
-|3-Monoacetilmorfina |metilmorfinano |3-MAM |
+4-FA
 
-\+-------------------------+--------------------------+--------------+
+4-fluoro- ciclopropilbenzilfentanil
 
-| 3,4-metilendiossi-U |N-(2-(dimetilamino) | |
+N-(1-benzilpiperidin-4-il) -N-(4-fluorofenil) ciclopropanocarbossamide
 
-| -47700 |cicloesil)-N-metilbenzo\[d\]| |
+4-Fluoroisobutirfenta- nil (4F-iBF)
 
-| |\[1,3\]diossol-5- | |
+N-(4-fluorophenyl)-N-(1- phenethylpiperidin-4-yl) isobutyramide
 
-| |carbossamide | |
+N-(4-fluoro phenyl)-2- methyl-N-\[1- (2-phenyle- thyl)piperi- din-4-yl\] pro- pamide N-(4-fluorofe- nil)-2-metil- N-\[1-(2-feni- letil)piperi- din-4-il\]pro- panamide
 
-\+-------------------------+--------------------------+--------------+
+4-fluorophenibut (4-fluorofenibut)
 
-| 3F-N-etilesedrone |2-(etilammino)-1- | |
+Acido 4-ammino-3- (4-fluorofenil)butanoico
 
-| |(3-fluorofenil)esan-1-one | 3F-NEH |
+4-FMA
 
-\+-------------------------+--------------------------+--------------+
+(1-(4-fluorofenil)-N- metilpropan-2-ammina)
 
-| 3F-PCP | 1-\[1-(3-fluorofenil) | |
+(4-Fluorome- thamphetami- ne)
 
-| |cicloesil\]piperidina |3-fluoro-PCP |
+4F-ABINACA
 
-\+-------------------------+--------------------------+--------------+
+N-(adamantan-1-il)-1- (4-fluorobutil)-1H-indazol -3-carbossamide
 
-| 4-AcO-DMT | 3\[2-(dimetilamino)etil\] | O-Acetilpsi-|
+4F-AKB48
 
-| |-1H-indol-4-il acetato |locina |
+4F-deprenyl
 
-\+-------------------------+--------------------------+--------------+
+N-\[1-(4-fluorofenil) propan-2-il\]-N- metilprop-2-in-1 -ammina
 
-| 4-AcO-MALT |\[3-\[2-\[allil(metil)ammino\]| |
+4F- selegilina
 
-| |etil\]-1H-indol-4-il\] ace- | |
+4F-MDMB-BICA
 
-| |tato | |
+Metil 2-(«\[1- (4-fluorobutil)-1H- indol-3-il\] carbonil»ammino)-3,3- dimetilbutanoato
 
-\+-------------------------+--------------------------+--------------+
+Metil N-\[1- (4-fluoro- butil)-1H- indol-3- carbonil\]-3 -metilvalinato Metil 2-\[\[1-(4- fluorobutil) indol-3-carbo- nil\]ammino\]- 3,3-dimetil- butanoato 4F-MDMB-BICA MDMB-4F-BICA 4F-MDMB-BUTICA MDMB-4F-BUTICA 4-fluoro MDMB- BICA 4FBC/4FBCA 4-fluoro MDMB- BUTICA
 
-| 4-AcO-MET | 3-«2-\[etil(metil)amino\] | |
+4F-MPH
 
-| |etil»-1H-indol-4-il | |
+metil(4-fluorofenil) (piperidin-2-il)acetato
 
-| |acetato | |
+4-fluorometil- fenidato
 
-\+-------------------------+--------------------------+--------------+
+4-MEC
 
-| 4-AcO-MPT |3-(2-\[metil(propil)ammino\]| |
+(2-etilamino-1-p- tolilpropan-1-one)
 
-| |etil)-1H-indol-4-il ace- | |
+(2-Etilammino- 1-(4-metilfen- il)-1-propano- ne) 4-metiletcati- none
 
-| |tato | |
+4-MeO-MiPT
 
-\+-------------------------+--------------------------+--------------+
+N-\[2-(4-metossi-1H-indol- 3-il)etil\]-N-metilpropan- 2-ammina
 
-|4Br-MAR |5-(4-bromofenil)-4 | |
+4F-furanilfentanil
 
-| |-metil | |
+N-(4-fluorofenil)-N- (1-fenetilpiperidin-4-il) furan-2-carbossamide
 
-| |-4,5-diidro-1,3-os- |4-bromo- |
+4F-FuF
 
-| |sazol-2-ammina |metilami- |
+4F-MDMB-BINACA
 
-| | |norex |
+metil2-(1-(4-fluorobutil)- 1H-indazol-3-carbossamide) -3,3-dimetilbutanoato
 
-\+-------------------------+--------------------------+--------------+
+4F-NEB
 
-| 4C-D |1-(2,5-dimetossi-4-metil- | |
+(2-(etilamino)-1-(4-fluo- rofenil)butan-1-one)
 
-| |fenil)butan-2-ammina | |
+(4-Fluoro-N- Etilbufedro- ne)
 
-\+-------------------------+--------------------------+--------------+
+4-HO-BF
 
-| 4-Cl-alfa-PVP | 4-cloro-alfa-pirrolidi- | 4-cloro-alfa|
+N-(4-idrossifenil)-N- \[1-(2-feniletil) piperidin-4-il\] -butanamide
 
-| |novalerofenone |-pirrolidino- |
+4-idrossibu- tirfentanil
 
-| | |valerofenone |
+4-HO-DET
 
-| | | 4-cloro |
+3\[2-(dietilamino)etil\] -1H-indol-4-olo
 
-| | |-alpha-PVP |
+CZ-74, etocina
 
-\+-------------------------+--------------------------+--------------+
+4-HO-MALT
 
-| 4Cl-iBF |(N-(4-clorofenil)-2-metil-|(4-chloroiso- |
+3-{2-\[metil(prop-2-en- 1-il)ammino\]etil}-1H- indol-4-olo
 
-| |N-\[1-(2-feniletil)-4-pi- |butyrfenta- |
+4-idrossi- MALT
 
-| |peridil\]propanamide |nyl) |
+4-HO-MET
 
-\+-------------------------+--------------------------+--------------+
+3-«2-\[etil(metil)amino\] etil»-1H-indol-4-olo
 
-|4Cl-MAR |5-(4-clorofenil)-4- |4-cloro- |
+4-Metilamfetamina
 
-| |metil-4,5-diidro-1, |metilami- |
+1-(4-metilfenil) propan-2-amina
 
-| |3-ossazol-2-ammina |norex |
+4-MA
 
-\+-------------------------+--------------------------+--------------+
+4-metilaminorex
 
-| 4-CMC |1-(4-clorofenil)-2- |4-clorometca- |
+4-metil-2-amino-5- fenil-2-ossazolina
 
-| |(metilamino)propan-1-one | tinone |
+4-MTA
 
-| | | clefedrone |
+4-metiltioamfetamina
 
-\+-------------------------+--------------------------+--------------+
+4OH-MIPT
 
-| 4,4-dimetil-1-fenil-1- | 4,4-dimetil-1-fenil-1- | |
+4-idrossi-N-metil-N- isopropiltriptamina
 
-|pirrolidin-1-il-pentan- |pirrolidin-1-il-pentan- | |
+4-PrO-DMT
 
-|3-one |3-one | |
+3-\[2-\[2-(dimetilammino) etil\]-1H-indol-4-il propanoato
 
-\+-------------------------+--------------------------+--------------+
+4-(trifluorometil) U-47700
 
-| 4,4-DIMETILAMINOREX |para-metil-4-metilaminorex|4,4'-DMAR |
+N-(2-(dimetilammino) cicloesil)-N-metil-4- (trifluorometil) benzammide
 
-\+-------------------------+--------------------------+--------------+
+4-TFM U-47700
 
-| 4-EA NBOMe | 1-(4-Etilfenil)-N-\[(2-me-|N-(orto-Metos-|
+5-(2-aminopropil)indolo
 
-| |tossifenil)metil\]propan-2-|sibenzil)-4- |
+(1H-indol-5-yl) propan-2-amine)
 
-| |amina |etilamfetamina|
+5-IT; 5-API
 
-| | | |
+5-APB
 
-\+-------------------------+--------------------------+--------------+
+5-(2-aminopropil) benzofurano
 
-| 4-EAPB | 1-(1-benzofuran-4-il)- | |
+5-APB NBOMe
 
-| |N-etilpropan-2-amina | |
+1-(Benzofuran-5-il)-N- \[(2-metossifenil)metil\] propan-2-amina
 
-\+-------------------------------------------------------------------+
+N-(orto-Metos- sibenzil)-5- (2-aminopropil ) benzofurano
 
-| 4-FEA |N-etil-1-(4-fluorofenil) |4-fluoroetam- |
+5-APDB
 
-| |propan-2-amina |fetamina |
+5-(2-amino-propil)- 2,3-diidro-benzofurano
 
-\+-------------------------+--------------------------+--------------+
+5B-AKB48
 
-|4F-3-metil-α-PHP |1-(4-fluoro-3-metil- |4F-3- |
+N-(1-adamantil)-1- (5-bromopentil) indazol-3-carbossamide
 
-| |fenil)-2-pirrolidin-1-|metil- |
+5B-APINACA
 
-| |il-esan-1-one |alfa-PHP |
+5-Br-DMT
 
-\+-------------------------+--------------------------+--------------+
+2-(5-bromo-1H-indol-3-il)- N,N-dimetiletan-1-ammina
 
-| |( (RS)-1-(4-fluorofenil) | |
+\[2-(5-bromo- 1H-indol-3-il) etil\]dimeti- lammina 5-bromo-N,N- dimetil-1H- indol-3- etanamina 5-bromo-N,N- dimetil-tri- ptamina 5-Br-DMT 5-bromo-DM
 
-|4 Fluoroamfetamina |propan-2-amina) |4-FA |
+5Cl-bk-MPA
 
-\+-------------------------+--------------------------+--------------+
+1-(5-clorotiofen-2-il) -2-(metilamino) propan-1-one
 
-| 4-fluoro- |N-(1-benzilpiperidin-4-il)| |
+5-Cl-DMT
 
-|ciclopropilbenzilfentanil|-N-(4-fluorofenil) | |
+2-(5-cloro-1H-indol-3-il)- N,N-dimetiletan-1-ammina
 
-| |ciclopropanocarbossamide | |
+2-(5-cloro-1H- indol-3-il)-N, N-dimetil- etanamina \[2-(5-cloro-1H -indol-3-il) etil\] dimetilammina 5-cloro-N,N- dimetil-1H- indolo-3- etanamina 5-cloro-N,N- dimetiltripta- mina 5-Cl-DMT 5-cloro-DMT
 
-\+-------------------------+--------------------------+--------------+
+5-cloro-alfa- metiltriptamina
 
-| 4-Fluoroisobutirfenta- |N-(4-fluorophenyl)-N-(1- |N-(4-fluoro |
+1-(5-cloro-1H-indol-3- il)propan-2-ammina
 
-|nil (4F-iBF) |phenethylpiperidin-4-yl) |phenyl)-2- |
+5Cl-AMT
 
-| |isobutyramide |methyl-N-\[1- |
+5-cloropentil JWH 018 indazol analogo
 
-| | |(2-phenyle- |
+1-(5-cloropentil)-1H- indazol-3-il\](naftalen-1- il)metanone
 
-| | |thyl)piperi- |
+5Cl-THJ-018
 
-| | |din-4-yl\] pro-|
+5-EAPB
 
-| | |pamide |
+(1-(1-benzofuran-5-il)-N- etilpropan-2-amina)
 
-| | | |
+(5-(2-ethyla- minopropyl) benzofuran)
 
-| | |N-(4-fluorofe-|
+5F-AKB57
 
-| | |nil)-2-metil- |
+adamantan-1-il1-(5-fluoro- pentil)-1H-indazolo-3-car- bossilato
 
-| | |N-\[1-(2-feni- |
+5F-AMB-PINACA
 
-| | |letil)piperi- |
+Metil 2-(«\[1-(5-fluoropentil)- 1H-indazol-3-il\]carbonil» amino)-3-metilbutano ato
 
-| | |din-4-il\]pro- |
+5F-AMB 5F-MMB-PINACA
 
-| | |panamide |
+5F-A-P7AICA
 
-\+-------------------------+--------------------------+--------------+
+N-(adamantan-1-il)-1-(5- fluoropentil)-1H-pirrolo\[2 ,3-b\]piridina-3-carbossa- mide
 
-| 4-fluorophenibut | Acido 4-ammino-3- | |
+5F-APINACA
 
-|(4-fluorofenibut) |(4-fluorofenil)butanoico | |
+N-(adamantan-1-il) -1-(5-fluoropentil) -1H-indazol-3- carbossamide
 
-\+-------------------------+--------------------------+--------------+
+(N-(1-adamant- il)-1-(5-fluo- ropentil)-1H- indazolo-3- carbossammide) 5F-AKB-48
 
-| 4-FMA |(1-(4-fluorofenil)-N- |(4-Fluorome- |
+5F-APP-PICA
 
-| |metilpropan-2-ammina) |thamphetami- |
+N-(1-amino-1-ossi-3-fenil- propan-2-il)-1-(5-fluoro- pentil)-1H-indol-3-carbos- samide
 
-| | | ne) |
+PX-1
 
-\+-------------------------+--------------------------+--------------+
+5F-APP-PINACA
 
-| 4F-ABINACA | N-(adamantan-1-il)-1- | |
+N-(2-amino-1-benzil-2- ossi-etil)-1-(5-fluoropen- til)indazol-3-carbossamide
 
-| |(4-fluorobutil)-1H-indazol| |
+PX-2
 
-| |-3-carbossamide |4F-AKB48 |
+5F-CUMIL-P7AICA
 
-\+-------------------------+--------------------------+--------------+
+1-(5-fluoropentil)-N-(2- fenilpropan-2-il)-7-azain- dol-3-carbossamide
 
-|4F-deprenyl | N-\[1-(4-fluorofenil) |4F- |
+CUMIL-5F- P7AICA
 
-| |propan-2-il\]-N- |selegilina |
+5F-Cumyl-PeGaClone
 
-| |metilprop-2-in-1 | |
+5- (5-fluoropentil)-2 -(1-metil-1-feniletil) -pirido \[4,3-b\] indol- 1-one
 
-| |-ammina | |
+5F-EDMB-PICA
 
-\+-------------------------+--------------------------+--------------+
+Etil 2-(1-(5-fluoropentil)- 1H-indol-3-carbossamide)- 3,3-dimetilbutanoato
 
-| 4F-MDMB-BICA |Metil 2-(«\[1- | Metil N-\[1- |
+5-fluoro EDMB- PICA EDMB-5F-PICA 5-fluoro EDMB- 2201
 
-| |(4-fluorobutil)-1H- |(4-fluoro- |
+5F-EMB-PICA
 
-| |indol-3-il\] |butil)-1H- |
+Etil 2-\[\[1-(5-fluoropentil) indol-3-carbonil\]ammino\]- 3-metil-butanoato
 
-| |carbonil»ammino)-3,3- |indol-3- |
+Etil N-\[1-(5- fluoropentil)- 1H-indolo-3- carbonil\] valinato etil 2-\[\[1-(5- fluoropentil) indolo-3- carbonil\] ammino\]-3- metilbutanoato etil 2-«\[1-(5- fluoropentil)- 1H-indol-3-il\] formammide»-3- metilbutanoato 5F-EMB-PICA 5-fluoro-EMB- PICA EMB-2201 5F-AEB-2201 5F-EMB-2201
 
-| |dimetilbutanoato |carbonil\]-3 |
+5F-JWH-398
 
-| | |-metilvalinato|
+1-(5-fluoropentil)-3- (4-cloro-1-naftoil)indolo
 
-| | | |
+CL-2201
 
-| | |Metil |
+5F-MDMB-P7AICA
 
-| | |2-\[\[1-(4- |
+Metil 2-{\[1- (5-fluoropentil)-1H- pirrolo\[2,3-b\] piridin-3-il\] formamido}-3,3 -dimetilbutanoato
 
-| | |fluorobutil) |
+5F-MDMB-PICA
 
-| | |indol-3-carbo-|
+Metil 2-\[\[1- (5-fluoropentil)indol-3- carbonil\]amino\]-3, 3-dimetil-butanoato
 
-| | |nil\]ammino\]- |
+5F-MDMB-2201
 
-| | |3,3-dimetil- |
+5F-MDMB-PINACA
 
-| | |butanoato |
+Metil-\[2-(1- (5-fluoropentil)-1H- indazolo-3-carbossamide) -3,3-dimetilbutanoato\]
 
-| | | |
+5F-ADB
 
-| | |4F-MDMB-BICA |
+5-MeO-pir-T
 
-| | | |
+5-metossi-N,N- tetrametilentriptamina
 
-| | |MDMB-4F-BICA |
+5F-PB22
 
-| | | |
+Chinolin-8-il 1-(5-fluoro- pentil)-1H-indol-3-carbos- silato
 
-| | |4F-MDMB-BUTICA|
+5F-3,5-AB-PFUPPICA
 
-| | | |
+N-(1-amino-3-metil-1- ossobutan-2-il)-1- (5-fluoropentil)-3-(4-fluo rofenil)-1H-pirazol-5- carbossamide
 
-| | |MDMB-4F-BUTICA|
+5-MAPB
 
-| | | |
+1-(1-benzofuran-5-il)- N-metilpropan-2-amina
 
-| | |4-fluoro MDMB-|
+5-MeO-AI
 
-| | |BICA |
+5-metossi-2,3-diidro-1H- inden-2-ammina
 
-| | | |
+MEAI
 
-| | |4FBC/4FBCA |
+5-MeO-DALT
 
-| | | |
+N-\[2-(5-metossi-1H-indol -3-il)etil\]-N-prop-2- enilprop-2-en-1-amina
 
-| | |4-fluoro MDMB-|
+5-MeO-DBT
 
-| | |BUTICA |
+N-butil-N-\[2-(5-metossi-1H -indol-3-il)etil\]butan-1- ammina
 
-\+-------------------------+--------------------------+--------------+
+N,N-dibutil-5 -metossi-1H- indol-3- etanammina N-butil-N-\[2- (5-metossi-1H- indol-3-il) etil\]-1- butanammina 5-MeO-DiBT 5-metossi-N,N- dibutiltripta- mina N,N-dibutil-5- metossitripta- mina 5-MeO BET
 
-| 4F-MPH |metil(4-fluorofenil) |4-fluorometil-|
+5-MeO-DMT
 
-| |(piperidin-2-il)acetato |fenidato |
+2-(5-metossi-1H-indol- 3-il)- N,N-dimetiletanamina
 
-\+-------------------------+--------------------------+--------------+
+5-MeO-EIPT
 
-|4-MEC |(2-etilamino-1-p- |(2-Etilammino-|
+N-etil-N-(2-(5-metossi-1H -indol-3-il)etil)propan-2- amina
 
-| |tolilpropan-1-one) |1-(4-metilfen-|
+N-Etil-N- isopropil-5- metossitripta- mina
 
-| | |il)-1-propano-|
+5MeO-MIPT
 
-| | |ne) |
+(N-isopropil-5-metossi-N- metil-triptamina)
 
-| | |4-metiletcati-|
+(5-methoxy-N- methyl-N-iso- propyltrypta- mine)
 
-| | |none |
+6-APB
 
-\+-------------------------+--------------------------+--------------+
+6-(2-aminopropil)benzo- furano
 
-| 4-MeO-MiPT | N-\[2-(4-metossi-1H-indol-| |
+6-APDB
 
-| |3-il)etil\]-N-metilpropan- | |
+6-(2-aminopropil)- 2,3-diidrobenzofurano
 
-| |2-ammina | |
+6-BR-DMPEA
 
-\+-------------------------+--------------------------+--------------+
+2-bromo-4,5-dimetossife- niletilammina
 
-| 4F-furanilfentanil | N-(4-fluorofenil)-N- |4F-FuF |
+6-EAPB
 
-| |(1-fenetilpiperidin-4-il) | |
+(1-(1-benzofuran-6-il)-N- etilpropan-2-amina)
 
-| |furan-2-carbossamide | |
+(6-(2-ethyla- minopropyl) benzofuran)
 
-\+-------------------------+--------------------------+--------------+
+6-IT
 
-| 4F-MDMB-BINACA |metil2-(1-(4-fluorobutil)-| |
+(2-(1H-indol-6-il)-1- metil-etilamina)
 
-| |1H-indazol-3-carbossamide)| |
+(6-(2-amino- propyl)indo- le)
 
-| |-3,3-dimetilbutanoato | |
+6-Monoacetilmorfina
 
-\+-------------------------+--------------------------+--------------+
+3-idrossi-6-acetil- 7,8-deidro-4,5-epossi-N- metilmorfinano
 
-|4F-NEB |(2-(etilamino)-1-(4-fluo- |(4-Fluoro-N- |
+6-MAM
 
-| |rofenil)butan-1-one) |Etilbufedro- |
+7-\[2-(\[1-(4-cloro-2,5 -dimetossifenil) propan-2-il\]amino) etil\]-1,3-dimetil -3,7-diidro-1H- purina-2,6dione
 
-| | |ne) |
+7-\[2-(\[1-(4-cloro-2,5- dimetossifenil) propan-2-il\]amino) etil\]-1,3-dimetil -3,7-diidro-1H- purina-2,6dione
 
-\+-------------------------+--------------------------+--------------+
+25E-NBOH
 
-| 4-HO-BF |N-(4-idrossifenil)-N- |4-idrossibu- |
+2-\[\[2-(4-etil-2,5 -dimetossi-fenil) etilamino\] metil\] fenolo
 
-| |\[1-(2-feniletil) |tirfentanil |
+α-D2PV
 
-| |piperidin-4-il\] | |
+1,2-difenil-2- (pirrolidin-1-il)etan -1-one
 
-| |-butanamide | |
+A-D2PV
 
-\+-------------------------+--------------------------+--------------+
+α-FHiP
 
-| 4-HO-DET | 3\[2-(dietilamino)etil\] | CZ-74, |
+4-mitil-1-fenil-2 -pirrolidin-1-il-pentan -1-one
 
-| |-1H-indol-4-olo |etocina |
+Alfa-PHiP α-pirro- lidinoisoesio- fenone α-pirrolidi- noisoesa- fenone α-PiHP alfa-PiHP
 
-\+-------------------------+--------------------------+--------------+
+AB-CHMINACA
 
-|4-HO-MALT |3-{2-\[metil(prop-2-en-|4-idrossi-|
+N-\[(1S)-1-(aminocarbonil) -2-metilpropil\]-1-(cicloe- silmetil)-1H- indazol-3-carbossamide
 
-| |1-il)ammino\]etil}-1H- |MALT |
+ADB-ESINACA
 
-| |indol-4-olo | |
+N-(1-ammino-3,3-
 
-\+-------------------------+--------------------------+--------------+
+dimetil-1-ossobutan-2-
 
-| 4-HO-MET | 3-«2-\[etil(metil)amino\] | |
+il)-1-esil-1H-indazol-
 
-| |etil»-1H-indol-4-olo | |
+3-carbossamide
 
-\+-------------------------+--------------------------+--------------+
+ADB-INACA
 
-| |1-(4-metilfenil) | |
+AB-FUBINACA
 
-|4-Metilamfetamina |propan-2-amina |4-MA |
+N-(1-amino-3-metil-1-ossi- butan-2-il)-1-\[(4-fluoro- fenil)metil\]in dazol-3-carbossamide
 
-\+-------------------------+--------------------------+--------------+
+AB-PINACA
 
-| |4-metil-2-amino-5- | |
+N-(1-amino-3-metil-1- ossobutan-2-il)-1-pentil- 1H-indazolo-3-carbossamide
 
-|4-metilaminorex |fenil-2-ossazolina | |
+ABO-4en-PINACA
 
-\+-------------------------+--------------------------+--------------+
+N-(1-ammino-1- ossobutan-2-il)-1- (pent-4-en-1-il) -1H-indazol -3-carbossamide
 
-|4-MTA |4-metiltioamfetamina | |
+ABO -PENINACA
 
-\+-------------------------+--------------------------+--------------+
+ADB-BUTINACA
 
-| 4OH-MIPT |4-idrossi-N-metil-N- | |
+N-(1-ammino-3,3- dimetil- 1-ossobutan-2-il)-1- butil-1H-indazolo-3-c arbossamide
 
-| |isopropiltriptamina | |
+AMB-FUBINACA
 
-\+-------------------------+--------------------------+--------------+
+Metil-2-(1-(4- fluorobenzil)-1H-indazolo- 3-carbossamide)-3- metilbutanoato
 
-| 4-PrO-DMT |3-\[2-\[2-(dimetilammino) | |
+AP-238
 
-| |etil\]-1H-indol-4-il | |
+1-\[2,6-dimetil-4-(3- fenilprop-2-enil)piperazin -1-il\]propan-1-one
 
-| |propanoato | |
+Acetil-alfa- metilfentanil
 
-\+-------------------------+--------------------------+--------------+
+N-\[1-(alfa- metilfeniletil)- 4-piperidil\] acetanilide
 
-|4-(trifluorometil) |N-(2-(dimetilammino) |4-TFM U- |
+Acetilbenzilfentanil
 
-| U- 47700 |cicloesil)-N-metil-4- | 47700 |
+N-(1-benzil-4-piperidil) -N-fenil-acetamide
 
-| | (trifluorometil) | |
+Acetildietilammide dell'acido (+)-lisergico
 
-| |benzammide | |
+estere acetico del 9,10-dideidro- N,N-dietil-6- metilergolina-8-beta- carbossamide
 
-| | | |
+Acetildiidrocodeina
 
-\+-------------------------+--------------------------+--------------+
+estere acetico del 6-idrossi-3-metossi- N-metil-4,5-epossi- morfinano
 
-|5-(2-aminopropil)indolo |(1H-indol-5-yl) | |
+ACETILFENTANIL
 
-| | propan-2-amine) |5-IT; 5-API |
+N-fenil-N-\[1-(2-feniletil) piperidin-4-il\]acetamide
 
-\+-------------------------+--------------------------+--------------+
+desmetil- fentanil
 
-| |5-(2-aminopropil) | |
+Acetorfina
 
-|5-APB |benzofurano | |
+3-O-acetiltetraidro- 7-alfa-(1-idrossi- 1-metilbutil)- 6,14-endoeteno-oripavina
 
-\+-------------------------+--------------------------+--------------+
+acetato di etorfina
 
-|5-APB NBOMe | 1-(Benzofuran-5-il)-N- |N-(orto-Metos-|
+ADB-4en-PINACA
 
-| |\[(2-metossifenil)metil\] |sibenzil)-5- |
+N-(1-ammino-3,3 -dimetil-1-ossobutan -2-il-1- (pent-4-en-1-il) -1H-indazol-3 -carbossammide
 
-| |propan-2-amina |(2-aminopropil|
+ADB- PENINACA
 
-| | |) benzofurano |
+ADB-CHMINACA
 
-\+-------------------------+--------------------------+--------------+
+N-\[1-(aminocarbonil)-2,2- dimetilpropil\]-1- (cicloesilmetil)-1H- indazol-3-carbossamide
 
-| |5-(2-amino-propil)- | |
+ADB-FUBINACA
 
-|5-APDB |2,3-diidro-benzofurano | |
+N-\[(1S)-1-(aminocarbonil)- 2-metilpropil\]-1-\[(4-fluo- rofenil)metil\]-1H-indazol- 3-carbossamide
 
-\+-------------------------+--------------------------+--------------+
+AFLOQUALONE
 
-|5B-AKB48 |N-(1-adamantil)-1- |5B-APINACA |
+6-Amino-2-(fluorometil)-3 -(2-metilfenil)-3H-china- zolin-4-one
 
-| | (5-bromopentil) | |
+HQ-495
 
-| |indazol-3-carbossamide | |
+Alcaloidi totali dell'oppio
 
-\+-------------------------+--------------------------+--------------+
+Alfacetilmetadolo
 
-| 5-Br-DMT |2-(5-bromo-1H-indol-3-il)-|\[2-(5-bromo- |
+alfa-3-acetossi- 6-dimetilamino- 4,4-difenileptano
 
-| |N,N-dimetiletan-1-ammina |1H-indol-3-il)|
+alfa- acetilmetadone
 
-| | |etil\]dimeti- |
+Alfameprodina
 
-| | |lammina |
+alfa-1-metil-3-etil- 4-fenil-4- propionossipiperidina
 
-| | | |
+Alfametadolo
 
-| | |5-bromo-N,N- |
+alfa-6-dimetilamino-4,4- difenil-3-eptanolo
 
-| | |dimetil-1H- |
+Alfametilfentanil
 
-| | |indol-3- |
+N-\[1-(alfa- metilfeniletil)- 4-piperidil\]propioanilide
 
-| | |etanamina |
+Alfametiltiofentanil
 
-| | | |
+N-(1-\[1-metil- 2-(2-tienil)etil\]- 4-piperidil\]propioanilide
 
-| | |5-bromo-N,N- |
+alfa-PEP
 
-| | |dimetil-tri- |
+1-fenil-2-(pirrolidin-
 
-| | |ptamina |
+1-il)eptan-1-one
 
-| | | |
+PV-8
 
-| | |5-Br-DMT |
+alfa-PHPP
 
-| | | |
+α-PHPP
 
-| | |5-bromo-DM |
+alfa-PHP
 
-\+-------------------------+--------------------------+--------------+
+(2-(pirrolidin-1-il)-1- (fenil)esan-1-one)
 
-| 5Cl-bk-MPA |1-(5-clorotiofen-2-il) | |
+(α-Pyrro- lidinohexio- phenone), (α-pirro- lidinoesano- fenone), (α-PHP)
 
-| |-2-(metilamino) | |
+Alfaprodina
 
-| |propan-1-one | |
+alfa 1,3-dimetil-4-fenil- 4-propionossipiperidina
 
-\+-------------------------+--------------------------+--------------+
+alfa-PVP
 
-| 5-Cl-DMT |2-(5-cloro-1H-indol-3-il)-|2-(5-cloro-1H-|
+(1-fenil-2-(1-pirrolidi- nil)-1-pentanone)
 
-| |N,N-dimetiletan-1-ammina |indol-3-il)-N,|
+( (RS)1-fenil- 2-(1-pirroli- dinil)-1-pen- tanone), (alfa-pirroli- dinovalerofe- none), (α-PVP)
 
-| | |N-dimetil- |
+ALFA - PVT
 
-| | |etanamina |
+(2-(pirrolidin-1-il)-1- (tiofen-2-il)pentan-1-one)
 
-| | | |
+(Alpha-pyrrol- idinopentioth- iophenone) (alfa-pirro lidinopentioti ofenone) (α-PVT)
 
-| | |\[2-(5-cloro-1H|
+Alfentanil
 
-| | |-indol-3-il) |
+Allilprodina
 
-| | |etil\] |
+3-allil-1-metil-4-fenil- 4-propionossipiperidina
 
-| | |dimetilammina |
+AM-2201
 
-| | | |
+\[1-(5-fluoropentil)-1H- indol-3-il\](naftalen-1-il) metanone
 
-| | |5-cloro-N,N- |
+AM-694
 
-| | |dimetil-1H- |
+1-\[(5-fluoropentil)- 1H-indol-3-il)- (2-iodofenil)metanone
 
-| | |indolo-3- |
+1-(5-fluoro- pentil)-3-(2- iodobenzoil) indolo
 
-| | |etanamina |
+Amfepramone
 
-| | | |
+Dietilpropione
 
-| | |5-cloro-N,N- |
+Amfetamina
 
-| | |dimetiltripta-|
+(±)-alfa- metilfeniletilamina
 
-| | |mina |
+Amide dell'acido lisergico
 
-| | | |
+9,10-dideidro- 6-metilergolina- 8-beta-carbossamide
 
-| | | 5-Cl-DMT |
+Aminorex
 
-| | | |
+2-amino-5-fenil-2- ossazolina
 
-| | |5-cloro-DMT |
+AMT
 
-\+-------------------------+--------------------------+--------------+
+2-(1H-indol-3-yl)-1 -methyl-ethylamine
 
-| 5-cloro-alfa- |1-(5-cloro-1H-indol-3-|5Cl-AMT |
+Alpha- metiltripta- mina (AMT)
 
-|metiltriptamina |il)propan-2-ammina | |
+Analoghi di struttura derivanti da INDAZOL- 3-CARBOSSAMIDE
 
-\+-------------------------+--------------------------+--------------+
+Analoghi di struttura derivanti da INDOL-3- CARBOSSAMIDE
 
-| 5-cloropentil JWH 018 | 1-(5-cloropentil)-1H- |5Cl-THJ-018 |
+Analoghi di struttura derivanti dal 2-amino-1-fenil- 1-propanone, per una o piu' sostituzioni sull'anello aromatico e/o sull'azoto e/o sul carbonio terminale
 
-| indazol analogo |indazol-3-il\](naftalen-1- | |
+Analoghi di struttura derivanti dal 3-benzoilindolo
 
-| | il)metanone | |
+Analoghi di struttura derivanti dal 3-fenilacetilindolo
 
-\+-------------------------+--------------------------+--------------+
+Analoghi di struttura derivanti dal 3-(1-naftoil)indolo
 
-| 5-EAPB |(1-(1-benzofuran-5-il)-N- |(5-(2-ethyla- |
+Analoghi di struttura e derivati del fentanil (vedi nota descrittiva in calce alla Tabella)
 
-| |etilpropan-2-amina) |minopropyl) |
+Anileridina
 
-| | |benzofuran) |
+estere etilico dell'acido 1-para- aminofeniletil- 4-fenilpiperidin- 4-carbossilico
 
-\+-------------------------|--------------------------|--------------+
+alidina
 
-| 5F-AKB57 |adamantan-1-il1-(5-fluoro-| |
+AP-237
 
-| |pentil)-1H-indazolo-3-car-| |
+1-\[4-(3-fenilprop-2-en-1- il)piperazin-1-il\]butan-1- one
 
-| |bossilato | |
+Bucinnazina
 
-\+-------------------------|--------------------------|--------------+
+APP-FUBINACA
 
-| 5F-AMB-PINACA | Metil | 5F-AMB |
+N-(1-amino-3-fenil-1-ossi- propan-2-il)-1-\[(4-fluoro- fenil)metil\]- 1H-indazol-3 -carbossamide
 
-| |2-(«\[1-(5-fluoropentil)- | 5F-MMB-PINACA|
+Argyreia nervosa semi
 
-| |1H-indazol-3-il\]carbonil» | |
+BB-22
 
-| |amino)-3-metilbutano ato | |
+1-(cicloesilmetil)-1H-in- dolo-3 acido carbossilico- 8-chinolinil estere\]
 
-\+-------------------------+--------------------------+--------------+
+BDMT
 
-| 5F-A-P7AICA |N-(adamantan-1-il)-1-(5- | |
+2,2'-(1H,1'H- \[2,2'-biindol\] -3,3'-diil)bis (N,N-dimetiletan -1-ammina
 
-| |fluoropentil)-1H-pirrolo\[2| |
+2,2-bis -DMT
 
-| |,3-b\]piridina-3-carbossa- | |
+Benzetidina
 
-| |mide | |
+estere etilico dell'acido 1-(2-benzilossietil)- 4-fenilpiperidin- 4-carbossilico
 
-\+-------------------------|--------------------------|--------------+
+benzilos- sietil- norpetidina
 
-|5F-APINACA | N-(adamantan-1-il) |(N-(1-adamant-|
+Benzilfentanil
 
-| | -1-(5-fluoropentil) |il)-1-(5-fluo-|
+N-(1-benzylpiperidin-4-yl) -N-phenylpropanamide
 
-| |-1H-indazol-3- |ropentil)-1H- |
+N-fenil-N-\[1- (fenilmetil)-4 -piperidinil\]- propanamide
 
-| |carbossamide |indazolo-3- |
+Benzilmorfina
 
-| | |carbossammide)|
+3-O-benzilmorfina
 
-| | |5F-AKB-48 |
+ipesandrina
 
-\+-------------------------+--------------------------+--------------+
+Benzilpiperazina (BZP)
 
-|5F-APP-PICA |N-(1-amino-1-ossi-3-fenil-| PX-1 |
+N-Benzilpiperazina
 
-| |propan-2-il)-1-(5-fluoro- | |
+1-Benzil- piperazina
 
-| |pentil)-1H-indol-3-carbos-| |
+Benzitramide
 
-| |samide | |
+1-(3-ciano-3,3-difenil- propil)-4-(2-ossi- 3-propionil-1-benzi- midazolinil)-piperidine
 
-\+-------------------------+--------------------------+--------------+
+Benzodiossolfentanil
 
-|5F-APP-PINACA | N-(2-amino-1-benzil-2- | |
+N-phenyl-N-\[1-(2-phenyle- thyl)piperidin-4-yl\]-2H- 1,3-benzodioxole-5-carbo- xamide
 
-| |ossi-etil)-1-(5-fluoropen-| PX-2 |
+N-fenil-N-\[1- (2-feniletil) piperidin-4- il\]-2H-1,3- benzodiossol- 5-carbos samide
 
-| |til)indazol-3-carbossamide| |
+Benzoilfentanil
 
-| | | |
+N-(1-phenetylpiperidin-4- yl)-N-phenylbenzamide
 
-\+-------------------------+--------------------------+--------------+
+N-fenil-N-\[1- (2-feniletil) piperidin-4- il\]benzamide Fenilfenta- nil
 
-| 5F-CUMIL-P7AICA |1-(5-fluoropentil)-N-(2- |CUMIL-5F- |
+Benzoiloilbenzil- fentanil
 
-| |fenilpropan-2-il)-7-azain-|P7AICA |
+N-(1-benzil-4-piperidil) -N-fenil-benzamide
 
-| |dol-3-carbossamide | |
+Betacetilmetadolo
 
-\+-------------------------+--------------------------+--------------+
+beta-3-acetossi- 6-dimetilamino- 4,4-difenileptano
 
-| 5F-Cumyl-PeGaClone |5- (5-fluoropentil)-2 | |
+Beta-idrossifentanil
 
-| |-(1-metil-1-feniletil) | |
+N-\[1-(beta-idrossi- feniletil)-4-piperidil\] propioanilide
 
-| |-pirido \[4,3-b\] indol- | |
+Beta-idrossimetil- 3-fentanil
 
-| |1-one | |
+Betameprodina
 
-\+-------------------------+--------------------------+--------------+
+beta-1-metil-3-etil- 4-fenil-4- propionossipiperidina
 
-| 5F-EDMB-PICA | Etil |5-fluoro EDMB-|
+Betametadolo
 
-| |2-(1-(5-fluoropentil)- |PICA |
+beta-6-dimetilamino- 4,4-difenil-3-eptanolo
 
-| |1H-indol-3-carbossamide)- | |
+Betaprodina
 
-| |3,3-dimetilbutanoato |EDMB-5F-PICA |
+beta-1,3-dimetil- 4-fenil-4- propionossipiperidina
 
-| | | |
+BK-2C-B
 
-| | |5-fluoro EDMB-|
+(2-Ammino-1-(4-bromo-2,5- dimetossifenil)etanone)
 
-| | |2201 |
+(2-Amino-1-(4- bromo-2,5-di- methoxyphenyl) ethan-1- one)
 
-\+-------------------------+--------------------------+--------------+
+BMDP
 
-| 5F-EMB-PICA |Etil |Etil |
+1-(1,3-benzodiossol-5-il)- 2-(benzilamino)propan-1- one
 
-| |2-\[\[1-(5-fluoropentil) |N-\[1-(5- |
+BOD
 
-| |indol-3-carbonil\]ammino\]- |fluoropentil)-|
+2-(2,5-dimetossi-4-metil- fenil)-2-metossietan-1- ammina
 
-| |3-metil-butanoato |1H-indolo-3- |
+BOH-2C-B
 
-| | |carbonil\] |
+2-ammino-1-(4-bromo-2,5- dimetossifenil)etanolo
 
-| | |valinato |
+ß-idrossi- 2C-B
 
-| | | |
+BOH-PHP
 
-| | |etil |
+1-fenil-2-(pirrolidin-1- il)esan-1-olo
 
-| | |2-\[\[1-(5- |
+α-PHP M1
 
-| | |fluoropentil) |
+Bromadolina
 
-| | |indolo-3- |
+4-bromo-N- (2- (dimetilamino) cicloesil) benzamide
 
-| | |carbonil\] |
+Bromadolina /U4793e U4793e U47931E
 
-| | |ammino\]-3- |
+Bromadolina/U4793e
 
-| | |metilbutanoato|
+4-bromo-N-(2- (dimetilamino) cicloesil) benzamide
 
-| | | |
+Brorfina
 
-| | |etil |
+1-\[1-\[1-(4-bromofenil) etil\]-4-piperidinil\]-1,3- diidro-2H-benzimidazol-2- one
 
-| | |2-«\[1-(5- |
+BUFEDRONE
 
-| | |fluoropentil)-|
+(2-(metilamino)-1- fenilbutan-1-one)
 
-| | |1H-indol-3-il\]|
+(α - methy lam- ino-butyrophe- none)
 
-| | |formammide»-3-|
+Butilone
 
-| | |metilbutanoato|
+1-(1,3-benzodiossol-5- il)-2-(metilamino) butan-1-one
 
-| | | |
+bk-MBDB
 
-| | |5F-EMB-PICA |
+BUTIRFENTANIL
 
-| | | |
+(N-fenil-N-\[1-(2-feniletil )-4-piperidinil\]-butanami- de)
 
-| | |5-fluoro-EMB- |
+Butirrato di diossafetile
 
-| | |PICA |
+4-morfolino-2,2- difenilbutirrato di etile
 
-| | | |
+butonitazene
 
-| | |EMB-2201 |
+2-\[(4-butossifenil) metil\]-N,N-dietil -5-nitro-1H -benzimidazol-1- etanamina
 
-| | | |
+Butossini- tazene
 
-| | |5F-AEB-2201 |
+Carbonil-bromadolo
 
-| | | |
+(4-bromofenil)-(1- (dimetilammino)-4-idrossi- 4-fenetilcicloesil) metanone
 
-| | |5F-EMB-2201 |
+Carfentanil
 
-\+-------------------------+--------------------------+ --------------+
+methyl 1-(2-phenylethyl)-4 -(N-propanoylanilino)pipe- ridine-4-carboxylate
 
-| 5F-JWH-398 |1-(5-fluoropentil)-3- | |
+acido 4-\[(1- ossopropil)- fenilammino\]-1 -(2-feniletil) -4-piperidin- carbossilico metil estere acido 4-\[(1- ossopropril)- fenilammino)-1 -(2-feniletil) -4-piperidi- noico metil estere
 
-| |(4-cloro-1-naftoil)indolo |CL-2201 |
+Catha edulis pianta
 
-\+-------------------------+--------------------------+--------------+
+Catina
 
-| 5F-MDMB-P7AICA |Metil 2-{\[1- | |
+(+)-norpseudoefedrina
 
-| |(5-fluoropentil)-1H- | |
+Catinone
 
-| |pirrolo\[2,3-b\] | |
+(-)-(S)-2-aminopropio- fenone
 
-| |piridin-3-il\] | |
+Chetobemidone
 
-| |formamido}-3,3 | |
+4-meta-idrossifenil- 1-metil-4- propionilpiperidina
 
-| |-dimetilbutanoato | |
+CHM-MDMB-CHMINACA
 
-\+-------------------------+--------------------------+--------------+
+Cicloesilmetil 2-(1-(cicloesilmetil)- 1H-indazol-3-carbos- sammide)-3,3-dimetil- butanoato
 
-| 5F-MDMB-PICA |Metil 2-\[\[1- | 5F-MDMB-2201 |
+CH-MDMB- CHMINACA
 
-| |(5-fluoropentil)indol-3- | |
+Ciclopentilfentanil
 
-| |carbonil\]amino\]-3, | |
+N-(1-phenylethylpiperidin- 4-yl)-N-phenylcyclopenta- necarboxamide
 
-| |3-dimetil-butanoato | |
+N-(1-fenile- tilpiperidin-4 -il)-N-fenil- ciclopentane carbossamide N-fenil-N-\[1- (2-feniletil)- 4-piperidil\] ciclopentane- carbossamide
 
-\+-------------------------+--------------------------+--------------+
+Ciclopropilfentanil
 
-| 5F-MDMB-PINACA | Metil-\[2-(1- | 5F-ADB |
+N-phenyl-N-\[1-(2-pheyle- thyl)piperidin-4-yl\]cyclo- propanecarboxamide
 
-| |(5-fluoropentil)-1H- | |
+N-fenil-N-\[1- (2-feniletil) piperidin-4- il\]ciclopropa- nocarbossa- mide
 
-| |indazolo-3-carbossamide) | |
+Clonitazene
 
-| |-3,3-dimetilbutanoato\] | |
+2-para-clorobenzil- 1-dietilaminoetil- 5-nitrobenzimidazolo
 
-\+-------------------------+--------------------------+--------------+
+Coca foglie
 
-| 5-MeO-pir-T |5-metossi-N,N- | |
+Cocaina
 
-| | tetrametilentriptamina | |
+estere metilico della benzoilecgonina
 
-\+-------------------------------------------------------------------+
+Codeina
 
-|5F-PB22 |Chinolin-8-il 1-(5-fluoro-| |
+Codossima
 
-| |pentil)-1H-indol-3-carbos-| |
+diidrocodeinone- 6-carbossimetilossima
 
-| |silato | |
+CP 47,497
 
-\+-------------------------------------------------------------------+
+(2-\[(1R,3S)-3- idrossicicloesil\]-5-(2- metilottan-2-il)fenolo
 
-| 5F-3,5-AB-PFUPPICA | N-(1-amino-3-metil-1- | |
+CP47,497-omologo C8
 
-| |ossobutan-2-il)-1- | |
+(2-\[(1R,3S)-3- idrossicicloesil\]-5-(2- metilnonan-2-il)fenolo
 
-| |(5-fluoropentil)-3-(4-fluo| |
+Crotonilfentanil
 
-| |rofenil)-1H-pirazol-5- | |
+N-fenil-N-\[1- (2-feniletil)- 4-piperidinil\]- 2-butenamide
 
-| |carbossamide | |
+Cumil-BC-HpMeGaClone- 221
 
-\+-------------------------+--------------------------+--------------+
+5-(biciclo\[2.2.1\]ept-2-il) metil)-2-(2-fenilpropan-2- il)-2,5-diidro-1H-pirido \[4,3-b\]indol-1-one
 
-| 5-MAPB |1-(1-benzofuran-5-il)- | |
+Cumil-NB- MeGaClone
 
-| |N-metilpropan-2-amina | |
+CUMIL-4CN-B7AICA
 
-\+-------------------------+--------------------------+--------------+
+1-(4-cianobutil)-N- (2-fenilpropan-2-il)-1H- pirrolo\[2,3-b\]piridin- 3-carbossamide
 
-|5-MeO-AI |5-metossi-2,3-diidro-1H- |MEAI |
+CUMIL-4CN-BINACA
 
-| |inden-2-ammina | |
+1-(4-cianobutil)-N- (1-metil-1-fenil-etil) indazolo-3-carbossamide
 
-\+-------------------------+--------------------------+---------------
+CUMIL-NBMICA
 
-| 5-MeO-DALT | N-\[2-(5-metossi-1H-indol| |
+1- (biciclo \[2.2.1\] eptan -2- ilmetil) -N-(2- fenil- propan -2-il) -1H-indol -3- carbos- sammide
 
-| |-3-il)etil\]-N-prop-2- | |
+CUMIL-NBMINACA
 
-| |enilprop-2-en-1-amina | |
+(1-(biciclo\[2.2.1\] eptan-2-il)metil) -N-(2-fenilpropan -2-il) -1H-indazol -3-carbossammide
 
-\+-------------------------+--------------------------+--------------+
+SGT-152
 
-| 5-MeO-DBT |N-butil-N-\[2-(5-metossi-1H| N,N-dibutil-5|
+CUMIL-PeGACLONE
 
-| |-indol-3-il)etil\]butan-1- |-metossi-1H- |
+2-(1-metil-1-fenil-etil)- 5-pentil-pirido\[4,3- b\]indol-1-one
 
-| |ammina |indol-3- |
+CUMIL-5F-PINACA
 
-| | |etanammina |
+1-(5-Fluoropentil)-N-(1- metil-1-feniletil)-1H- indazol-3-carbossamide
 
-| | | |
+SGT-25
 
-| | |N-butil-N-\[2- |
+DALT
 
-| | |(5-metossi-1H-|
+N-\[2-(1H-indol-3-il)etil\] -N-prop-2-enilprop-2-en-1- amina
 
-| | |indol-3-il) |
+N,N-diallil- triptamina
 
-| | |etil\]-1- |
+Delta-8-trans- tetraidrocannabinolo (THC)
 
-| | |butanammina |
+Delta-9-trans- tetraidrocannabinolo (THC)
 
-| | | |
+(6aR,10aR)-6a,7,8,10a- tetraidro-6,6,9- trimetil-3-pentil- 6H-dibenzo\[b,d\]piran-1-olo
 
-| | |5-MeO-DiBT |
+Deossimetossietamina
 
-| | | |
+2-(etilammino)-2 -(3-metilfenil)- cicloesanone
 
-| | |5-metossi-N,N-|
+DMXE
 
-| | |dibutiltripta-|
+Descloroketamina
 
-| | |mina |
+2-(metilamino) -2-fenil-cicloesanone
 
-| | | |
+descloro-N-etil- ketamina
 
-| | |N,N-dibutil-5-|
+(2-(etilamino)-2-fenilci- cloesanone)
 
-| | |metossitripta-|
+(2-(ethylami- no)-2-phenyl- cyclohexan-1- one)
 
-| | |mina |
+Desomorfina
 
-| | | |
+diidrodesossimorfina
 
-| | |5-MeO BET |
+Destroamfetamina
 
-\+-------------------------+--------------------------+--------------+
+(+)-alfa- metilfeniletilamina
 
-|5-MeO-DMT |2-(5-metossi-1H-indol- | |
+Destromoramide
 
-| |3-il)- | |
+(+)-4-\[2-metil-4-osso- 3,3-difenil-4-(1- pirrolidinil)butil\]- morfolino)
 
-| |N,N-dimetiletanamina | |
+Destromoramide intermedio
 
-\+-------------------------+--------------------------+--------------+
+DET (N,N-dietiltriptamina)
 
-|5-MeO-EIPT | N-etil-N-(2-(5-metossi-1H| N-Etil-N- |
+3-\[2-(dietilamino)etil\] indolo
 
-| |-indol-3-il)etil)propan-2-|isopropil-5- |
+Diampromide
 
-| |amina |metossitripta-|
+N-\[2-(metilfeniletilamino) -propil\]propioanilide
 
-| | |mina |
+Dicloropano
 
-\+-------------------------+--------------------------+--------------+
+Metil 3-(3.4-diclorofenil) -8-metil-8-azabiciclo \[3.2.1\]octano-2- carbossilato)
 
-| 5MeO-MIPT |(N-isopropil-5-metossi-N- |(5-methoxy-N- |
+RTI-111
 
-| |metil-triptamina) |methyl-N-iso- |
+Dietiltiambutene
 
-| | |propyltrypta- |
+3-dietilamino-1,1-di- (2'-tienil)-1-butene
 
-| | |mine) |
+Dietilamide dell'acido (+)-1-metil-lisergico
 
-\+-------------------------+--------------------------+--------------+
+difenidina
 
-| |6-(2-aminopropil)benzo- | |
+1-(1,2-difeniletil) piperidina
 
-|6-APB |furano | |
+Difenossilato
 
-\+-------------------------+--------------------------+--------------+
+estere etilico dell'acido 1-(3-ciano-3,3-difenil- propil)-4-fenilpiperidin- 4-carbossilico
 
-| |6-(2-aminopropil)- | |
+Difenossina
 
-|6-APDB |2,3-diidrobenzofurano | |
+acido 1-(3-ciano-3,3- difenilpropil)-4- fenilisonipecotico
 
-\+-------------------------+--------------------------+--------------+
+Diidrocodeina
 
-| 6-BR-DMPEA | 2-bromo-4,5-dimetossife- | |
+Diidroetorfina
 
-| |niletilammina | |
+7,8-diidro-7-alfa- \[1-(R)-idrossi- 1-metilbutil\]-6,14-endo- etanotetraidrooripavina
 
-\+-------------------------+--------------------------+--------------+
+Diidromorfina
 
-| 6-EAPB |(1-(1-benzofuran-6-il)-N- |(6-(2-ethyla- |
+(5-alfa,6-alfa)- 4,5-epossi-17-metil- morfinan-3,6-diolo
 
-| |etilpropan-2-amina) |minopropyl) |
+paramorfano
 
-| | |benzofuran) |
+Dimefeptanolo
 
-\+-------------------------+--------------------------+--------------+
+6-dimetilamino- 4,4-difenil-3-eptanolo
 
-| 6-IT |(2-(1H-indol-6-il)-1- |(6-(2-amino- |
+Dimenossadolo
 
-| |metil-etilamina) |propyl)indo- |
+2-dimetilaminoetil- 1-etossi-1,1- difenilacetato
 
-| | |le) |
+Dimetiltiambutene
 
-\+-------------------------+--------------------------+--------------+
+3-dimetilamino-1,1- di-(2'-tienil)-1-butene
 
-| |3-idrossi-6-acetil- | |
+Dipipanone
 
-| |7,8-deidro-4,5-epossi-N- | |
+4,4-difenil-6-piperidin- 3-eptanone
 
-|6-Monoacetilmorfina |metilmorfinano |6-MAM |
+fenilpiperone
 
-\+-------------------------+--------------------------+--------------+
+DMA (2,5-dimetossi- amfetamina)
 
-| 7-\[2-(\[1-(4-cloro-2,5 |7-\[2-(\[1-(4-cloro-2,5- | |
+(±)-2,5-dimetossi- alfa-metilfeniletilamina
 
-|-dimetossifenil) |dimetossifenil) | |
+DMHP (1-idrossi-3(1,2- dimetileptil)- 7,8,9,10-tetraidro- 6,6,9-trimetil- 6H-dibenzo\[b,d\]pirano)
 
-|propan-2-il\]amino) |propan-2-il\]amino) | |
+3-(1,2-dimetileptil)- 7,8,9,10-tetraidro- 6,6,9-trimetil- 6H-dibenzo \[b,d\]piran-1-olo
 
-|etil\]-1,3-dimetil |etil\]-1,3-dimetil | |
+DMT (N,N-dimetiltriptamina)
 
-|-3,7-diidro-1H- |-3,7-diidro-1H- | |
+3-\[2-(dimetilamino)etil\] indolo
 
-|purina-2,6dione |purina-2,6dione | |
+N,N-dimetil- 1H-indol-3- etanamina
 
-\+-------------------------+--------------------------+--------------+
+DOB (4-bromo-2,5- dimetossiamfetamina)
 
-| 25E-NBOH |2-\[\[2-(4-etil-2,5 | |
+(±)-4-bromo- 2,5-dimetossi-alfa- metilfeniletilamina
 
-| |-dimetossi-fenil) | |
+brolamfetamina
 
-| |etilamino\] metil\] fenolo | |
+DOC
 
-\+-------------------------+--------------------------+--------------+
+4-cloro-2,5-dimetossiamfe- tamina
 
-|α-D2PV |1,2-difenil-2- |A-D2PV |
+DOET (4-etil-2,5- dimetossiamfetamina)
 
-| |(pirrolidin-1-il)etan | |
+(±)-4-etil-2,5-dimetossi- alfa-feniletilamina
 
-| |-1-one | |
+DOM (4-metil-2,5- dimetossiamfetamina)
 
-\+-------------------------+--------------------------+--------------+
+2,5-dimetossi-alfa,4- dimetilfeniletilamina
 
-|α-FHiP | 4-mitil-1-fenil-2 | Alfa-PHiP |
+STP
 
-| |-pirrolidin-1-il-pentan |α-pirro- |
+DOT
 
-| |-1-one |lidinoisoesio-|
+1-\[2,5-dimetossi-4- (metiltio)fenil\]propan-2- amina
 
-| | |fenone |
+DPT
 
-| | |α-pirrolidi- |
+N-\[2-(1H-indol-3-il)etil\]- N-propilpropan-1-amina
 
-| | |noisoesa- |
+Dipropiltri- ptamina
 
-| | |fenone |
+Drotebanolo
 
-| | |α-PiHP |
+3,4-dimetossi-17-metil- morfinan-6-beta,14-diolo
 
-| | |alfa-PiHP |
+ossimetebanolo
 
-\+-------------------------+--------------------------+--------------+
+Ecgonina
 
-| AB-CHMINACA | N-\[(1S)-1-(aminocarbonil)| |
+acido 3-beta-idrossi- 1-alfa-H,-5alfa-H- tropan-2-beta- carbossilico
 
-| |-2-metilpropil\]-1-(cicloe-| |
+EDMB-PINACA
 
-| |silmetil)-1H- | |
+etil 3,3-dimetil-2- \[(1-pentilindazolo-3- carbonil)ammino\] butanoato
 
-| |indazol-3-carbossamide | |
+etil 3-metil-N -(1-pentil-1H- indazolo-3- carbonil) valinato
 
-\+-------------------------+--------------------------+--------------+
+Efenidina
 
-| AB-FUBINACA |N-(1-amino-3-metil-1-ossi-| |
+N-etil-1,2-difeniletanami- na
 
-| |butan-2-il)-1-\[(4-fluoro- | |
+NEDPA
 
-| |fenil)metil\]in | |
+efinazone
 
-| |dazol-3-carbossamide | |
+2-etil-3-
 
-\+-------------------------+--------------------------+--------------+
+fenilchinazolin-4(3H)-
 
-| AB-PINACA |N-(1-amino-3-metil-1- | |
+one
 
-| |ossobutan-2-il)-1-pentil- | |
+2-etil-3-
 
-| |1H-indazolo-3-carbossamide| |
+fenil-
 
-\+-------------------------------------------------------------------+
+chinazolin
 
-|ABO-4en-PINACA |N-(1-ammino-1- |ABO |
+\-4-one
 
-| |ossobutan-2-il)-1- |-PENINACA |
+2-etil-3-
 
-| | (pent-4-en-1-il) | |
+fenil-
 
-| |-1H-indazol | |
+4(3H)-chi-
 
-| |-3-carbossamide | |
+nazolinone
 
-\+-------------------------+--------------------------+--------------+
+EPT
 
-|ADB-BUTINACA |N-(1-ammino-3,3- | |
+N-(2-(1H-indol-3-il) etil) -N-etilpropan-1-ammina
 
-| |dimetil- | |
+Eroina
 
-| |1-ossobutan-2-il)-1- | |
+diacetilmorfina
 
-| |butil-1H-indazolo-3-c | |
+diamorfina
 
-| |arbossamide | |
+Estere metilico dell'acido lisergico
 
-| | | |
+Metil 7-metil -6,6a, 8,9-tetraidro-4H- indolo \[4,3-fg\] chinolina-9-carbossilato
 
-\+-------------------------------------------------------------------+
+Etazene
 
-| AMB-FUBINACA |Metil-2-(1-(4- | |
+2-\[(4-etossifenil)metil\]- N,N-dietil-1H- benzimidazolo-1- etanamina
 
-| |fluorobenzil)-1H-indazolo-| |
+ETH-LAD
 
-| |3-carbossamide)-3- | |
+( (6aR,9R)-N,N-dietil-7- etil-4,6,6a,7,8,9- esaidroindolo-\[4,3-fg\]chi- nolina-9-carbossamide)
 
-| |metilbutanoato | |
+(6-ethyl-6- nor-lysergic acid diethyla- mide)
 
-\+-------------------------------------------------------------------+
+ETILFENIDATO
 
-| AP-238 |1-\[2,6-dimetil-4-(3- | |
+etil-2-fenil-2-(piperidin -2-il) acetato
 
-| |fenilprop-2-enil)piperazin| |
+Etilmetiltiambutene
 
-| |-1-il\]propan-1-one | |
+3-etilmetilamino- 1,1-di-(2'-tienil)- 1-butene
 
-\+-------------------------+--------------------------+--------------+
+Etilmorfina
 
-| |N-\[1-(alfa- | |
+3-O-etilmorfina
 
-|Acetil-alfa- |metilfeniletil)- | |
+ETILONE
 
-|metilfentanil |4-piperidil\] acetanilide | |
+(2-(etilamino)-1 -(3,4 metilendiossifenil)- propan-1-one)
 
-\+-------------------------+--------------------------+--------------+
+(2-etilamino-1 -(3,4-metilen- ediossifenil) propan-1-one) Bk-MDEA
 
-| Acetilbenzilfentanil |N-(1-benzil-4-piperidil) | |
+etonitazepina
 
-| |-N-fenil-acetamide | |
+2-(4-etossibenzil)-5 -nitro-1-(2- (pirrolidin-1- il)etil)-1H-benzo \[d\]imidazolo
 
-\+-------------------------+--------------------------+--------------+
+N- pirroli- dino etonita- zene
 
-| |estere acetico del | |
+etonitazene
 
-| |9,10-dideidro- | |
+1-dietilaminoetil-2
 
-| |N,N-dietil-6- | |
+\-para- etossibenzil-5-
 
-|Acetildietilammide |metilergolina-8-beta- | |
+nitrobenzimidazolo
 
-|dell'acido (+)-lisergico |carbossamide | |
+2-\[2-\[(4-
 
-\+-------------------------+--------------------------+--------------+
+etossife-
 
-| |estere acetico del | |
+nil)metil\]
 
-| |6-idrossi-3-metossi- | |
+\-5-nitro-
 
-| |N-metil-4,5-epossi- | |
+benzimida-
 
-|Acetildiidrocodeina |morfinano | |
+zol-1-il\]
 
-\+-------------------------+--------------------------+--------------+
+\-N,N-die-
 
-| ACETILFENTANIL |N-fenil-N-\[1-(2-feniletil)|desmetil- |
+tiletana-
 
-| |piperidin-4-il\]acetamide |fentanil |
+mina
 
-\+-------------------------+--------------------------+--------------+
+Etorfina
 
-| |3-O-acetiltetraidro- | |
+tetraidro-7-alfa- (1-idrossi-1-metilbutil)- 6,14-endoeteno-oripavina
 
-| |7-alfa-(1-idrossi- | |
+Etosseridina
 
-| |1-metilbutil)- |acetato di |
+estere etilico dell'acido 1-\[2-(2-idrossietossi)- etil\]-4-fenilpiperidin- 4-carbossilico
 
-|Acetorfina |6,14-endoeteno-oripavina |etorfina |
+Etriptamina
 
-\+-------------------------+--------------------------+--------------+
+3-(2-aminobutil)indolo
 
-|ADB-4en-PINACA |N-(1-ammino-3,3 |ADB- |
+alfa- etiltriptamina
 
-| |-dimetil-1-ossobutan |PENINACA |
+Eutilone
 
-| |-2-il-1- | |
+1-(1,3-benzodiossol-5-il) -2-(etilamino)butan- 1-one
 
-| |(pent-4-en-1-il) | |
+N-Etilbutilone bk-EBDB N-etil butilo- ne
 
-| |-1H-indazol-3 | |
+Fenadoxone
 
-| |-carbossammide | |
+6-morfolin-4,4'-difenil- 3-eptanone
 
-\+-------------------------+--------------------------+--------------+
+morfodone; eptazone
 
-| ADB-CHMINACA | N-\[1-(aminocarbonil)-2,2-| |
+Fenampromide
 
-| |dimetilpropil\]-1- | |
+N-(1-metil-2-piperi- dinoetil)-propioanilide
 
-| |(cicloesilmetil)-1H- | |
+Fenazocina
 
-| |indazol-3-carbossamide | |
+2'-idrossi-5,9-dimetil- 2-feniletil-6,7- benzomorfano
 
-\+-------------------------+--------------------------+--------------+
+fenetilazocina fenobenzorfano
 
-| ADB-FUBINACA |N-\[(1S)-1-(aminocarbonil)-| |
+FENBUTRAZATO
 
-| |2-metilpropil\]-1-\[(4-fluo-| |
+2-(3-metil-2-fenilmorfo- lin-4-il)etil 2-fenilbuta- noato
 
-| |rofenil)metil\]-1H-indazol-| |
+Fendimetrazina
 
-| |3-carbossamide | |
+Fenetillina
 
-\+-------------------------+--------------------------+--------------+
+7-\[2-\[(alfa- metilfeniletil)amino\]etil\] teofillina
 
-| AFLOQUALONE | 6-Amino-2-(fluorometil)-3| |
+Fenmetrazina
 
-| |-(2-metilfenil)-3H-china- | HQ-495 |
+3-metil-2-fenilmorfolina
 
-| |zolin-4-one | |
+Fenomorfano
 
-\+-------------------------+--------------------------+--------------+
+3-idrossi-N- feniletilmorfinano
 
-|Alcaloidi totali | | |
+Fenoperidina
 
-|dell'oppio | | |
+estere etilico dell'acido 1-(3-idrossi-3- fenilpropil)-4- fenilpiperidin- 4-carbossilico
 
-\+-------------------------+--------------------------+--------------+
+Fentanil
 
-| |alfa-3-acetossi- | |
+Fentermina
 
-| |6-dimetilamino- |alfa- |
+FLUBROMAZOLAM
 
-|Alfacetilmetadolo |4,4-difenileptano |acetilmetadone|
+8-bromo-6-(2-fluorofenil) -1-metil-4H-\[1,2,4\]triazo- lo-\[4,3a\]\[1,4 benzodiazepina
 
-\+-------------------------+--------------------------+--------------+
+fluonitazene
 
-| |alfa-1-metil-3-etil- | |
+N,N-dietil-2- «2-\[(4-fluorofenil) metil\]-5-nitro -1H-benzimidazol -1-il»etan-1-ammina
 
-| |4-fenil-4- | |
+Flunita- zene
 
-|Alfameprodina |propionossipiperidina | |
+Fluoroketamina
 
-\+-------------------------+--------------------------+--------------+
+2-(2-fluorofenil) -2-metilamino-cicloesanone
 
-| |alfa-6-dimetilamino-4,4- | |
+2-fluoro- descloroke- tamina 2-FDCK
 
-|Alfametadolo |difenil-3-eptanolo | |
+Folcodina
 
-\+-------------------------+--------------------------+--------------+
+morfoniletilmorfina
 
-| |N-\[1-(alfa- | |
+omocodeina
 
-| |metilfeniletil)- | |
+FUB-NPB-22
 
-|Alfametilfentanil |4-piperidil\]propioanilide | |
+Chinolina-8-il- (4-fluorobenzil)-1H- indazolo-3-carbossilato
 
-\+-------------------------+--------------------------+--------------+
+Funghi del genere strofaria, conocybe e psilocybe
 
-| |N-(1-\[1-metil- | |
+Furanilbenzilfentanil
 
-| |2-(2-tienil)etil\]- | |
+N-(1-benzilpiperidin -4-il)-N-fenilfuran-2- carbossamide
 
-|Alfametiltiofentanil |4-piperidil\]propioanilide | |
+Furanilfentanil
 
-\+-------------------------+--------------------------+--------------+
+(N-fenil-N-\[1-(2-fenile- til)piperidin-4-il\]- furan-2-carbossamide)
 
-| alfa-PHP |(2-(pirrolidin-1-il)-1- |(α-Pyrro- |
+furanil UF-17
 
-| |(fenil)esan-1-one) |lidinohexio- |
+N-\[2-(dimetilammino) cicloesil\]-N-fenil-furan- 2-carbossamide
 
-| | |phenone), |
+Furetidina
 
-| | |(α-pirro- |
+estere etilico dell'acido 1-(2- tetraidrofurfurilossietil) -4-fenilpiperidin- 4-carbossilico
 
-| | |lidinoesano- |
+G-130
 
-| | |fenone), |
+(5,5-dimetil-2-fenil-mor- folina)
 
-| | |(α-PHP) |
+5,5-Dimethyl- 2-phenylmor- pholine)
 
-\+-------------------------+--------------------------+--------------+
+HMMA
 
-| |alfa 1,3-dimetil-4-fenil- | |
+d,l-4-Idrossi-3- metossimetamfetamina
 
-|Alfaprodina |4-propionossipiperidina | |
+HHMA
 
-\+-------------------------+--------------------------+--------------+
+2-(3,4-Diidrossifenil -N-metilpropilamina
 
-| alfa-PVP |(1-fenil-2-(1-pirrolidi- |( (RS)1-fenil-|
+HMA
 
-| |nil)-1-pentanone) |2-(1-pirroli- |
+d,l-4-Idrossi -3metossiamfetamina
 
-| | |dinil)-1-pen- |
+IBOGAINA
 
-| | |tanone), |
+12-metossibogamina
 
-| | |(alfa-pirroli-|
+endabuse
 
-| | |dinovalerofe- |
+Idrocodone
 
-| | |none), |
+Idromorfinolo
 
-| | |(α-PVP) |
+14-idrossidiidromorfina
 
-\+-------------------------+--------------------------+--------------+
+Idromorfone
 
-|ALFA - PVT |(2-(pirrolidin-1-il)-1- |(Alpha-pyrrol-|
+idrossietamina
 
-| |(tiofen-2-il)pentan-1-one)|idinopentioth-|
+2-(etilammino)-2-(3-
 
-| | |iophenone) |
+idrossifenil)-
 
-| | |(alfa-pirro |
+cicloesanone
 
-| | |lidinopentioti|
+HXE
 
-| | |ofenone) |
+3-HO-2-
 
-| | |(α-PVT) |
+osso-PCE
 
-\+-------------------------+--------------------------+--------------+
+Idrossipetidina
 
-|Alfentanil | | |
+estere etilico dell'acido 4-meta-idrossifenil-1- metilpiperidin- 4-carbossilico
 
-\+-------------------------+--------------------------+--------------+
+demidone; ossipetidina
 
-| |3-allil-1-metil-4-fenil- | |
+Ipomea violacea semi
 
-|Allilprodina |4-propionossipiperidina | |
+Isobutirfentanil
 
-\+-------------------------+--------------------------+--------------+
+N-(1-fenetilpiperidin- 4-il)-N- fenilisobutirammide
 
-| AM-2201 | \[1-(5-fluoropentil)-1H- | |
+iBF
 
-| |indol-3-il\](naftalen-1-il)| |
+Isometadone
 
-| |metanone | |
+6-dimetilamino-5-metil- 4,4-difenil-3-esanone
 
-\+-------------------------+--------------------------+--------------+
+isopentedrone
 
-| | |1-(5-fluoro- |
+(1-metilamino-1-fenil- pentan-2-one)
 
-| |1-\[(5-fluoropentil)- |pentil)-3-(2- |
+Isopropil-U-47700
 
-| |1H-indol-3-il)- |iodobenzoil) |
+3,4-dicloro-N- \[2-(dimetilamino) cicloesil\] -N- (propan-2-il) benzamide
 
-|AM-694 |(2-iodofenil)metanone |indolo |
+Isopropilfenidato
 
-\+-------------------------+--------------------------+--------------+
+propan-2-il fenil (piperidin-2-il)acetato
 
-|Amfepramone | |Dietilpropione|
+isotonitazene
 
-\+-------------------------+--------------------------+--------------+
+N,N-dietil-2-\[\[4-(1-meti letossi)fenil\]metil\]-5-ni tro-1H-benzimidazol-1-eta namina
 
-| |(±)-alfa- | |
+JWH-018
 
-|Amfetamina |metilfeniletilamina | |
+(naftalen-1-il) (1-pentil-1H-indol-3-il) metanone
 
-\+-------------------------+--------------------------+--------------+
+JWH-073
 
-| |9,10-dideidro- | |
+(naftalen-1-il) (1-butil- 1H-indol-3-il)metanone
 
-|Amide dell'acido |6-metilergolina- | |
+JWH-122
 
-|lisergico |8-beta-carbossamide | |
+1-pentil-3-(4-metil- 1-naftoil)indolo
 
-\+-------------------------+--------------------------+--------------+
+4- metilnaftalen- 1-il-(1- pentilindol- 3-il)metanone
 
-| |2-amino-5-fenil-2- | |
+JWH-210
 
-|Aminorex |ossazolina | |
+(4-etil-1-naftil)- (1-pentilindol-3-il) metanone
 
-\+-------------------------+--------------------------+--------------+
+JWH-250
 
-| AMT |2-(1H-indol-3-yl)-1 |Alpha- |
+1-pentil-3- (2-metossifenilacetil) indolo
 
-| |-methyl-ethylamine |metiltripta- |
+2-(2- metossifenil)- 1-(1- pentilindol- 3-il)etanone
 
-| | |mina (AMT) |
+Ketamina
 
-\+-------------------------+--------------------------+--------------+
+(±)-2-(2-clorofenil)- 2-(metilamino) cicloesanone
 
-|Analoghi di struttura | | |
+Ketobemidone
 
-|derivanti da INDAZOL-| | |
+Levoamfetamina
 
-|3-CARBOSSAMIDE | | |
+(-)-(R)-alfa- metilfenil-etilamina
 
-\+-------------------------+--------------------------+--------------+
+Levofenoacilmorfano
 
-| Analoghi di struttura | | |
+(1)-3-idrossi-N- fenacilmorfinano
 
-|derivanti da INDOL-3-| | |
+Levometamfetamina
 
-|CARBOSSAMIDE | | |
+(-)-N,alfa- dimetilfeniletilamina
 
-\+-------------------------+--------------------------+--------------+
+Levometorfano
 
-|Analoghi di struttura | | |
+(-)-3-metossi-N- metilmorfinano
 
-|derivanti dal | | |
+Levomoramide
 
-|2-amino-1-fenil- | | |
+(-)-4-\[2-metil-4-ossi- 3,3-difenil-4- (1-pirrolidinil)-butil\] morfolina
 
-|1-propanone, per una o | | |
+Levorfanolo
 
-|piu' sostituzioni | | |
+(-)-3-idrossi-N- metilmorfinano
 
-|sull'anello aromatico e/o| | |
+Lophophora Williamsii pianta (Peyote)
 
-|sull'azoto e/o sul | | |
+LSD (Dietilamide dell'acido lisergico)
 
-|carbonio terminale | | |
+9,10-dideidro- N,N-dietil-6- metilergolina-8-beta- carbossamide
 
-\+-------------------------+--------------------------+--------------+
+(+)-lysergide; (+)-N, N-dietil- lysergamide; LSD 25
 
-|Analoghi di struttura | | |
+M-ALFA-HCMA
 
-|derivanti dal | | |
+3-(2H-1,3-benzodiossol -5-il)-2-idrossi-N,2 -dimetil-3- (metilammino)propa- nammide
 
-|3-benzoilindolo | | |
+3-(benzo \[d\]\[1,3\] diossol-5 -il)-2 -idrossi -N,2- dimetil-3- (metilam- mino) propenam- mide
 
-\+-------------------------+--------------------------+--------------+
+MALT
 
-|Analoghi di struttura | | |
+N-\[2-(1H-indol-3-il) etil\]-N-metilprop -2-en-1-ammina
 
-|derivanti dal | | |
+Metilalli- ltrip- tamina
 
-|3-fenilacetilindolo | | |
+MAM-2201
 
-\+-------------------------+--------------------------+--------------+
+1-(5-fluoropentil)-3- (4-metil-naftoil)indolo
 
-|Analoghi di struttura | | |
+Mazindolo
 
-|derivanti dal | | |
+MBDB (N-metil-(3,4- metilendiossifenil) -2-butanamina
 
-|3-(1-naftoil)indolo | | |
+N-metil-alfa-etil- 3,4-metilendiossi- feniletilamina
 
-\+-------------------------+--------------------------+--------------+
+mCPP
 
-|Analoghi di struttura | | |
+1-(3-clorofenil)piperazina
 
-| e derivati del fentanil | | |
+Meta- clorofenil- piperazina
 
-|(vedi nota descrittiva in| | |
+MDA (3,4- metilendiossiamfetamina)
 
-|calce alla Tabella) | | |
+tenamfetamina
 
-\+-------------------------+--------------------------+--------------+
+alfa-metil- 3,4-(metil- endiossi)- feniletilamina
 
-| |estere etilico dell'acido | |
+MDAI
 
-| |1-para- aminofeniletil- | |
+5,6-Metilendiossi- 2-aminoindano
 
-| |4-fenilpiperidin- | |
+MDEA (3,4- metilendiossi- etilamfetamina)
 
-|Anileridina |4-carbossilico |alidina |
+(±)-N-etil-alfa-metil- 3,4-(metilendiossi) feniletilamina
 
-\+-------------------------+--------------------------+--------------+
+MDE; N-etil-MDA
 
-| AP-237 |1-\[4-(3-fenilprop-2-en-1- |Bucinnazina |
+MDMA (3,4-metilendiossi- metamfetamina)
 
-| |il)piperazin-1-il\]butan-1-| |
+(±)-N,alfa-dimetil- 3,4-(metilendiossi) feniletilamina
 
-| |one | |
+ecstasy; N,alfa- dimetil- omopipero- nilamina
 
-\+-------------------------+--------------------------+--------------+
+MDMB-4EN-PINACA
 
-| APP-FUBINACA |N-(1-amino-3-fenil-1-ossi-| |
+MDMB-CHMICA
 
-| |propan-2-il)-1-\[(4-fluoro-| |
+Metil-3,3-dimetil-2-«\[(1- (cicloesilmetil)-1H-indol- 3-il)carboni l\]amino»butanoato
 
-| |fenil)metil\]- 1H-indazol-3| |
+N-«\[1-(cicloe- silmetil)-1H- indol-3-il\] carbonil»-3- metil-valina, metil estere
 
-| |-carbossamide | |
+MDMB-PCZCA
 
-\+-------------------------+--------------------------+--------------+
+Metil 3,3-dimetil-2-(9- pentil-9H-carbazol-3- carbossamide)butanoato
 
-|Argyreia nervosa semi | | |
+MDPHiP
 
-\+-------------------------+--------------------------+--------------+
+1-(1,3-benzodiossol-5-il) -4-metil-2-pirrolidin-1-il -pentan-1-one
 
-| BB-22 | 1-(cicloesilmetil)-1H-in-| |
+MDPHiP
 
-| |dolo-3 acido carbossilico-| |
+MDPHP
 
-| |8-chinolinil estere\] | |
+1-(1,3-benzodiossol-5-il)- 2-(pirrolidin-1-il)esan- 1-one
 
-\+-------------------------+--------------------------+--------------+
+metilendiossi- α-pirroli- dinoesiofeno- ne
 
-|BDMT |2,2'-(1H,1'H- |2,2-bis |
+Meclofenossato
 
-| |\[2,2'-biindol\] |-DMT |
+estere 2-(dimetilamino) etilico dell'acido 4-cloro-fenossiacetico
 
-| |-3,3'-diil)bis | |
+Mefedrene
 
-| | (N,N-dimetiletan | |
+N-metil-1-(5-metil-2- tienil)propan-2-ammina
 
-| |-1-ammina | |
+5-MMPA
 
-\+-------------------------+--------------------------+--------------+
+Mefedrone
 
-| |estere etilico dell'acido | |
+4-metilcatinone
 
-| |1-(2-benzilossietil)- |benzilos- |
+Mescalina
 
-| |4-fenilpiperidin- |sietil- |
+3,4,5- trimetossifeniletilamina
 
-|Benzetidina |4-carbossilico |norpetidina |
+TMPEA
 
-\+-------------------------+--------------------------+--------------+
+Mesembrina
 
-| Benzilfentanil |N-(1-benzylpiperidin-4-yl)|N-fenil-N-\[1- |
+(3aS,7aS)-3a-(3,4- Dimetossifenil)-1-metil- 2,3,4,5,7,7a-esaidroindol -6-one
 
-| |-N-phenylpropanamide |(fenilmetil)-4|
+Mesocarb
 
-| | |-piperidinil\]-|
+3-(alfa-metilfeniletil)- N-(fenilcarbamoil) sidnone immina
 
-| | |propanamide |
+Metadone
 
-\+-------------------------+--------------------------+--------------+
+6-dimetilamino- 4,4-difenil-3-eptanone
 
-|Benzilmorfina |3-O-benzilmorfina |ipesandrina |
+Metadone intermedio
 
-\+-------------------------+--------------------------+--------------+
+4-ciano-2-dimetil- amino-4,4-difenilbutano
 
-| | |1-Benzil- |
+Metallilescalina
 
-|Benzilpiperazina (BZP) |N-Benzilpiperazina |piperazina |
+2-«3,5-dimetossi-4- \[(2-metilprop-2-en-1-il) ossi\]fenil»etanamina
 
-\+-------------------------+--------------------------+--------------+
+MAL
 
-| |1-(3-ciano-3,3-difenil- | |
+Metamfetamina
 
-| |propil)-4-(2-ossi- | |
+(+)-(S)-N,alfa- dimetilfeniletilamina
 
-| |3-propionil-1-benzi- | |
+desossi- efedrina; (+)-2- metilamino- 1-fenilpropano
 
-|Benzitramide |midazolinil)-piperidine | |
+Metazocina
 
-\+-------------------------+--------------------------+--------------+
+2'-idrossi-2,5,9- trimetil-6,7- benzomorfano
 
-| Benzodiossolfentanil |N-phenyl-N-\[1-(2-phenyle- |N-fenil-N-\[1- |
+metobenzorfano
 
-| |thyl)piperidin-4-yl\]-2H- |(2-feniletil) |
+Metilcatinone
 
-| |1,3-benzodioxole-5-carbo- |piperidin-4- |
+2-(metilamino)- 1-fenilpropan-1-one
 
-| |xamide |il\]-2H-1,3- |
+metcatinone
 
-| | |benzodiossol- |
+Metildesorfina
 
-| | |5-carbos |
+6-metil-delta-6- deidrossimorfina
 
-| | |samide |
+Metildiidromorfina
 
-\+-------------------------+--------------------------+--------------+
+6-metil-diidromorfina
 
-| Benzoilfentanil |N-(1-phenetylpiperidin-4- |N-fenil-N-\[1- |
+3,4-Metilendiossi- pirovalerone
 
-| |yl)-N-phenylbenzamide |(2-feniletil) |
+(RS)-1-(benzo\[d\] \[1,3\]diossol-5-il)-2- (pirrolidin-1-il)pentan- 1-one
 
-| | |piperidin-4- |
+MDPV
 
-| | |il\]benzamide |
+METILMETAQUALONE )
 
-| | | |
+3-(2,4-dimetilfenil)-2- metilchinazolin-4-one
 
-| | |Fenilfenta- |
+MMQ
 
-| | |nil |
+Metilone
 
-\+-------------------------+--------------------------+--------------+
+(beta-cheto-MDMA)
 
-| Benzoiloilbenzil- |N-(1-benzil-4-piperidil) | |
+metodesnitazene
 
-| fentanil |-N-fenil-benzamide | |
+N,N-dietil-2-\[2-\[ (4-metossifenil)metil\] benzimidazol-1-il\] etanamina
 
-\+-------------------------+--------------------------+--------------+
+Metonitazene
 
-| |beta-3-acetossi- | |
+N,N-dietil-2-\[2-\[(4- metossifenil)metil\]-5- nitro-benzimidazol-1-il\]e tanammina
 
-| |6-dimetilamino- | |
+Metopone
 
-|Betacetilmetadolo |4,4-difenileptano | |
+5-metil-diidromorfinone
 
-\+-------------------------+--------------------------+--------------+
+Metossiacetilfentanil
 
-| |N-\[1-(beta-idrossi- | |
+2-methoxy-N-phenyl-N-\[1-(2 -phenylethyl)-piperidin-4- yl\]acetamide
 
-| |feniletil)-4-piperidil\] | |
+2-metossi-N- fenil-N-\[1-(2- feniletil)pi- peridin-4-il\] acetamide
 
-|Beta-idrossifentanil |propioanilide | |
+Metossietamina
 
-\+-------------------------+--------------------------+--------------+
+2-(etilamino)- 2-(3-metossifenil) cicloesanone
 
-|Beta-idrossimetil- | | |
+MXE; MKET;
 
-|3-fentanil | | |
+Metossipropamina
 
-\+-------------------------+--------------------------+--------------+
+2-(3-metossifenile)-2- (propilammino)cicloesan- 1-one
 
-| |beta-1-metil-3-etil- | |
+MXPr
 
-| |4-fenil-4- | |
+Metossisopropamina
 
-|Betameprodina |propionossipiperidina | |
+2-(isopropilammino)-2- (3-metossifenil) cicloesanone
 
-\+-------------------------+--------------------------+--------------+
+MXiPr
 
-| |beta-6-dimetilamino- | |
+Mirofina
 
-|Betametadolo |4,4-difenil-3-eptanolo | |
+miristilbenzilmorfina
 
-\+-------------------------+--------------------------+--------------+
+3-benzil-6-mi- ristil-morfina
 
-| |beta-1,3-dimetil- | |
+MITRAGININA
 
-| |4-fenil-4- | |
+16,17-dideidro-9,17-dime- tossi-17,18-seco-20-alfa- ioimban-16-car bossiacido metilestere
 
-|Betaprodina |propionossipiperidina | |
+MITRAGYNA SPECIOSA pianta (Kratom)
 
-\+-------------------------+--------------------------+--------------+
+MMDA (5-metossi-3,4- metilendiossiamfetamina)
 
-| BK-2C-B |(2-Ammino-1-(4-bromo-2,5- |(2-Amino-1-(4-|
+2-metossi-alfa-metil- 4,5-(metilendiossi) feniletilamina
 
-| |dimetossifenil)etanone) |bromo-2,5-di- |
+MO-CHMINACA
 
-| | |methoxyphenyl)|
+1-metossi-3,3-dimetil-1- ossobutan-2-il1- (cicloesilmetil)-1H-indaz olo-3-carbossilato
 
-| | |ethan-1- |
+Monoetilamide dell'acido (+)-1-metil- lisergico
 
-| | |one) |
+9,10-dideidro-N-etil-N- \[1-idrossi-metil) propil\]-1,6-metil- ergolina-8-beta- carbossamide
 
-\+-------------------------+--------------------------+--------------+
+Monoetilamide dell'acido (+)-lisergico
 
-| BMDP |1-(1,3-benzodiossol-5-il)-| |
+9,10-dideidro-N-etil- 6-metilergolina- 8-beta-carbossamide
 
-| |2-(benzilamino)propan-1- | |
+Morferidina
 
-| |one | |
+estere etilico dell'acido 1-(2-morfolinoetil)- 4-fenilpiperidin- 4-carbossilico
 
-\+-------------------------+--------------------------+--------------+
+morfolinetil- norpetidina
 
-| BOD | 2-(2,5-dimetossi-4-metil-| |
+Morfina
 
-| |fenil)-2-metossietan-1- | |
+7,8-deidro-4,5-epossi- 3,6-diidrossi- N-metilmorfinano
 
-| |ammina | |
+Morfina metil bromuro ed altri derivati morfinici ad "azoto pentavalente" tra i quali i derivati N-ossimorfinici (quale la N-ossicodeina).
 
-\+-------------------------+--------------------------+--------------+
+MORFINA-N-OSSIDO
 
-| BOH-2C-B | 2-ammino-1-(4-bromo-2,5-| ß-idrossi- |
+N-ossimorfina
 
-| |dimetossifenil)etanolo |2C-B |
+genomorfina
 
-\+-------------------------+--------------------------+--------------+
+Morfolide dell'acido (+) lisergico
 
-| BOH-PHP | 1-fenil-2-(pirrolidin-1- |α-PHP M1 |
+MPA
 
-| |il)esan-1-olo | |
+(N-Metil-1-(tiofen-2il) propan-2-ammina)
 
-\+-------------------------+--------------------------+--------------+
+Metiopropamina Metiltienprop- amina
 
-| Bromadolina |4-bromo-N- (2- | Bromadolina |
+MPPP
 
-| |(dimetilamino) cicloesil) |/U4793e |
+estere propionico dell'1-metil-4-fenil- 4-piperidinolo
 
-| | benzamide | |
+MTTA
 
-| | |U4793e |
+(2-( ( metilammino)metil)- 3,4-diidronaftalen- 1(2H)-one)
 
-| | | |
+(Mephtetrami- ne),(meftetra- mina)
 
-| | |U47931E |
+Nandrolone
 
-\+-------------------------+--------------------------+--------------+
+17-idrossi-4-estren- 3-one
 
-| Bromadolina/U4793e |4-bromo-N-(2- | |
+19-nortesto- sterone
 
-| |(dimetilamino) cicloesil) | |
+NDTDI
 
-| | benzamide | |
+(N,N-dietil-3-\[metil(1,3, 4,5-tetraidrobenzo\[cd\] indol-4-il)amino\] propanamide
 
-\+-------------------------+--------------------------+--------------+
+N-etilamfetamina
 
-| Brorfina |1-\[1-\[1-(4-bromofenil) | |
+N-etil-alfa- metilfeniletilamina
 
-| |etil\]-4-piperidinil\]-1,3- | |
+N-etileptedrone
 
-| |diidro-2H-benzimidazol-2- | |
+2-(etilammino)-1- fenileptan-1-one
 
-| |one | |
+2-(etilammino) -1-fenil-eptan -1-one N-etilnorepte- drone etileptedrone
 
-\+-------------------------+--------------------------+--------------+
+N-etilesedrone
 
-|BUFEDRONE |(2-(metilamino)-1- |(α - methy |
+2-(etilamino)-1-fenilesan- 1-one
 
-| | | lam-|
+N-etilpentedrone
 
-| |fenilbutan-1-one) |ino-butyrophe-|
+2-(etilamino)-1-fenilpen- tan-1-one
 
-| | |none) |
+N-etilnorpen- tedrone α-etila- minopentiofe- none
 
-\+-------------------------+--------------------------+--------------+
+N-etilpentilone (efilone)
 
-| |1-(1,3-benzodiossol-5- | |
+1-(1,3-benzodiossol-5-il) -2-(etilamino)pentan-1-one
 
-| |il)-2-(metilamino) | |
+N-etilnorpen- tilone BK-EBDP BK-Etil-K
 
-|Butilone |butan-1-one |bk-MBDB |
+Nicocodina
 
-\+-------------------------|--------------------------|--------------|
+6-nicotinilcodeina
 
-|BUTIRFENTANIL |(N-fenil-N-\[1-(2-feniletil| |
+Nicodicodina
 
-| |)-4-piperidinil\]-butanami-| |
+6-nicotinildiidrocodeina
 
-| |de) | |
+NDHC
 
-\+-------------------------+--------------------------+--------------+
+Nicomorfina
 
-| |4-morfolino-2,2- | |
+3,6-dicotinilmorfina
 
-|Butirrato di diossafetile|difenilbutirrato di etile | |
+N-idrossi-MDA
 
-\+-------------------------+--------------------------+--------------+
+(±)-N-\[alfa-metil- 3,4-(metilendiossi) feniletil\]idrossilamina
 
-|butonitazene |2-\[(4-butossifenil) |Butossini- |
+N-metil-ciclazodone
 
-| |metil\]-N,N-dietil |tazene |
+2-\[ciclopropil(metil) ammino\]-5-fenil- 4(5H)-ossazolone
 
-| |-5-nitro-1H | |
+N-metil-triptamina
 
-| |-benzimidazol-1- | |
+2-(1H-indol-3-il)-N-metil- etanammina
 
-| |etanamina | |
+N-metil U-47931E
 
-\+-------------------------+--------------------------+--------------+
+4-bromo-N-(2-(dimetilami- no) cicloesil)-N-metilben- zamide
 
-| Carbonil-bromadolo |(4-bromofenil)-(1- | |
+N,N-dietilpentilone
 
-| |(dimetilammino)-4-idrossi-| |
+1-(1,3-benzodiossol-5-il)- 2-(dietilammino)pentan-1- one
 
-| |4-fenetilcicloesil) | |
+1-(2H-1,3- benzodiossol-5 -il)-2- (dietilammino) pentan-1-one 1-(1,3-benzo- diossol-5-il)- 2-(dietilam- mino)- 1-pentanone 1-(3',4'- metilendiossi- fenil)-2-die- tilammino- pentanone(1) N,N-dietilpen- tilone MDDEVP
 
-| |metanone | |
+Noracimetadolo
 
-\+-------------------------+--------------------------+--------------+
+(±)-alfa-3-acetossi- 6-metilamino- 4,4-difenileptano
 
-| Carfentanil |methyl 1-(2-phenylethyl)-4|acido 4-\[(1- |
+Norcodeina
 
-| |-(N-propanoylanilino)pipe-|ossopropil)- |
+N-demetilcodeina
 
-| |ridine-4-carboxylate |fenilammino\]-1|
+Norlevorfanolo
 
-| | |-(2-feniletil)|
+(-)-3-idrossimorfinano
 
-| | |-4-piperidin- |
+(-)-morfinan- 3-olo
 
-| | |carbossilico |
+Normetadone
 
-| | |metil estere |
+6-dimetilamino- 4,4-difenil-3-esanone
 
-| | | |
+desmetil- metadone
 
-| | |acido 4-\[(1- |
+Normorfina
 
-| | |ossopropril)- |
+demetilmorfina
 
-| | |fenilammino)-1|
+morfina N-demetilata
 
-| | |-(2-feniletil)|
+Norpipanone
 
-| | |-4-piperidi- |
+4,4-difenil-6- piperidin-3-esanone
 
-| | |noico metil |
+Nortilidina
 
-| | |estere |
+etil 2-metilammino-1- fenilcicloes-3-ene-1- carbossilato
 
-\+-------------------------+--------------------------+--------------+
+NRT
 
-|Catha edulis pianta | | |
+O-AMKD
 
-\+-------------------------+--------------------------+--------------+
+3-(4-acetil-1- metilpiperidin-4-il)fenil acetato
 
-|Catina |(+)-norpseudoefedrina | |
+OCFENTANIL
 
-\+-------------------------+--------------------------+--------------+
+(N-(2-fluorofenil)-2- metossi-N-\[1-(2-feniletil) -4-piperidil\]acetamide)
 
-| |(-)-(S)-2-aminopropio- | |
+Octodrina
 
-|Catinone |fenone | |
+6-metileptan-2-amina
 
-\+-------------------------+--------------------------+--------------+
+Oppio
 
-| |4-meta-idrossifenil- | |
+Oripavina
 
-| |1-metil-4- | |
+3-O-demetiltebaina
 
-|Chetobemidone |propionilpiperidina | |
+6,7,8,14- tetradeidro- 4,5-alpha- epossi- 6-metossi- 17-metil- morfinan-3-olo
 
-\+-------------------------+--------------------------+--------------+
+Ossicodone
 
-|CHM-MDMB-CHMINACA |Cicloesilmetil |CH-MDMB- |
+Ossimorfone
 
-| |2-(1-(cicloesilmetil)-|CHMINACA |
+Paglia di papavero
 
-| |1H-indazol-3-carbos- | |
+Papaver somniferum L. pianta
 
-| |sammide)-3,3-dimetil- | |
+Paraesil
 
-| |butanoato | |
+3-esil-7,8,9,10- tetraidro-6,6,9- trimetil-6H-dibenzo \[b,d\]piran-1-olo
 
-\+-------------------------+--------------------------+--------------+
+5'-metil- delta6a-10a- tetraidro- cannabinolo
 
-| Ciclopentilfentanil |N-(1-phenylethylpiperidin-|N-(1-fenile- |
+Para-fluoro-4- metilaminorex
 
-| |4-yl)-N-phenylcyclopenta- |tilpiperidin-4|
+5-(4-fluorofenil)-4 -metil-4,5-diidro-1,3- ossazol-2-amina
 
-| |necarboxamide |-il)-N-fenil- |
+4-FPO
 
-| | |ciclopentane |
+Para-fluorofentanil
 
-| | |carbossamide |
+4'-fluoro-N-(1- feniletil-4-piperidil) propionanilide
 
-| | | |
+pBPP
 
-| | |N-fenil-N-\[1- |
+1-(4-bromofenil)piperazi- na
 
-| | |(2-feniletil)-|
+PCE (eticiclidina)
 
-| | |4-piperidil\] |
+N-etil-1- fenilcicloesilamina
 
-| | |ciclopentane- |
+cicloesamina
 
-| | |carbossamide |
+PCP (fenciclidina)
 
-\+-------------------------+--------------------------+--------------+
+1-(1-fenilcicloesil) piperidina
 
-| Ciclopropilfentanil |N-phenyl-N-\[1-(2-pheyle- |N-fenil-N-\[1- |
+PEAP
 
-| |thyl)piperidin-4-yl\]cyclo-|(2-feniletil) |
+N-etil-1-fenilpentan- 2-ammina
 
-| |propanecarboxamide |piperidin-4- |
+fenileti- lammino- pentano
 
-| | |il\]ciclopropa-|
+PENTEDRONE
 
-| | |nocarbossa- |
+(2-(metilamino)-1- fenilpentan-1-one)
 
-| | |mide |
+(α-Methylamin- o-valeropheno- ne (α-etil-metca- tinone)
 
-\+-------------------------+--------------------------+--------------+
+PEPAP
 
-| |2-para-clorobenzil- | |
+estere acetico dell'1-feniletil- 4-fenil-4-piperidinolo
 
-| |1-dietilaminoetil- | |
+Petidina
 
-|Clonitazene |5-nitrobenzimidazolo | |
+estere etilico dell'acido 1-metil-4- fenilpiperidin-4- carbossilico
 
-\+-------------------------+--------------------------+--------------+
+meperidina
 
-|Coca foglie | | |
+Petidina intermedio A
 
-\+-------------------------+--------------------------+--------------+
+1-metil-4-ciano- 4-fenilpiperidina
 
-| |estere metilico della | |
+Petidina intermedio B
 
-|Cocaina |benzoilecgonina | |
+estere etilico dell'acido 4-fenilpiperidin- 4-carbossilico
 
-\+-------------------------+--------------------------+--------------+
+normeperidina; norpetidina
 
-|Codeina | | |
+Petidina intermedio C
 
-\+-------------------------+--------------------------+--------------+
+acido 1-metil-4- fenilpiperidin-4- carbossilico
 
-| |diidrocodeinone- | |
+acido meperidinico; acido petidinico; acido gevelinico
 
-|Codossima |6-carbossimetilossima | |
+phenibut
 
-\+-------------------------+--------------------------+--------------+
+Acido 4-amino-3-fenilbu- tanoico
 
-| |(2-\[(1R,3S)-3- | |
+PHP (roliciclidina)
 
-| |idrossicicloesil\]-5-(2- | |
+1-(1-fenilcicloesil) pirrolidina
 
-|CP 47,497 |metilottan-2-il)fenolo | |
+PCPY
 
-\+-------------------------+--------------------------+--------------+
+Piminodina
 
-| |(2-\[(1R,3S)-3- | |
+estere etilico dell'acido 4-fenil-1-(3-fenil- aminopropil)piperidin- 4-carbossilico
 
-| |idrossicicloesil\]-5-(2- | |
+anopridina
 
-|CP47,497-omologo C8 |metilnonan-2-il)fenolo | |
+piperidiltiambutene
 
-\+-------------------------+--------------------------+--------------+
+1-(4,4-di(tiofen-2-il) but -3-en-2-il) piperidina
 
-| Crotonilfentanil |N-fenil-N-\[1- | |
+Piritramide
 
-| |(2-feniletil)- | |
+amide dell'acido 1-(3-ciano-3,3- difenilpropil)-4- (1-piperidin)piperidin- 4-carbossilico
 
-| |4-piperidinil\]- | |
+pirinitramide
 
-| |2-butenamide | |
+Pirrolidide dell'acido (+) lisergico
 
-\+-------------------------|--------------------------+--------------+
+PMA (para- metossiamfetamina)
 
-| Cumil-BC-HpMeGaClone- |5-(biciclo\[2.2.1\]ept-2-il)| |
+para-metossi-alfa- metilfeniletilamina
 
-| 221 |metil)-2-(2-fenilpropan-2-| |
+PMMA (para- metossiametamfetamina)
 
-| |il)-2,5-diidro-1H-pirido |Cumil-NB- |
+para-metossi-N,alfa- dimetilfeniletilamina
 
-| |\[4,3-b\]indol-1-one |MeGaClone |
+PPAP
 
-\+-------------------------+--------------------------+--------------+
+1-fenil-N-propilpentan -2-amina
 
-| CUMIL-4CN-B7AICA |1-(4-cianobutil)-N- | |
+PRE-084
 
-| |(2-fenilpropan-2-il)-1H- | |
+(2-(morfolin-4-il)etil 1- fenilcicloesano-1- -carbossilato)
 
-| |pirrolo\[2,3-b\]piridin- | |
+Proeptazina
 
-| |3-carbossamide | |
+1,3-dimetil-4-fenil-4- propionossiazacicloeptano
 
-\+-------------------------------------------------------------------+
+dimefeprimina
 
-| CUMIL-4CN-BINACA |1-(4-cianobutil)-N- | |
+Properidina
 
-| |(1-metil-1-fenil-etil) | |
+estere isopropilico dell'acido 1-metil- 4-fenilpiperidin- 4-carbossilico
 
-| |indazolo-3-carbossamide | |
+ipropetidina; gevelina; isopedina
 
-\+-------------------------------------------------------------------+
+Propiram
 
-|CUMIL-NBMICA | |1- |
+N-(1-metil-2- piperidinoetil)-N-2- piridil-propionamide
 
-| | | (biciclo |
+protonitazene
 
-| | |\[2.2.1\] |
+N,N-dietil-5-nitro-2 -\[(4-propossifenil) metil\]-1H-benzimida- zolo-1-etanammina
 
-| | |eptan |
+proponita- zene
 
-| | |-2- |
+Psilocibina
 
-| | | ilmetil) |
+diidrogeno fosfato del 3-\[2-(dimetilamino) etil\]indol-4-olo
 
-| | | -N-(2- |
+indocibina
 
-| | |fenil- |
+Psilocina
 
-| | |propan |
+3-\[2-(dimetilamino) etil\]indol-4-olo
 
-| | | -2-il) |
+psilotsina
 
-| | |-1H-indol |
+PTI-3
 
-| | |-3- |
+N-(«2-\[1-(5-fluropentil)- 1H-indol-3-il\]-1,3-tiazol- 4-il»metil)-2-metossi-N- metiletanamina
 
-| | |carbos- |
+Racemetorfano
 
-| | |sammide |
+(±)-3-metossi-N- metilmorfinano
 
-\+-------------------------+--------------------------+--------------+
+deossidiidro- tebacodina; metorfano
 
-|CUMIL-NBMINACA | (1-(biciclo\[2.2.1\] |SGT-152 |
+Racemoramide
 
-| | eptan-2-il)metil) | |
+(±)-4-\[2-metil-4-ossi- 3,3-difenil-4-(1- pirrolidinil)-butil\]- morfolina
 
-| | -N-(2-fenilpropan | |
+Racemorfano
 
-| |-2-il) -1H-indazol | |
+(±)-3-idrossi-N- metilmorfinano
 
-| |-3-carbossammide | |
+metorfinano
 
-\+-------------------------+--------------------------+--------------+
+Remifentanil
 
-| CUMIL-PeGACLONE | 2-(1-metil-1-fenil-etil)-| |
+Rivea corymbosa semi
 
-| |5-pentil-pirido\[4,3- | |
+Ru-28306
 
-| |b\]indol-1-one | |
+N,N-dimetil-1,3,4,5- tetraidrobenzo\[cd\]indol-4 -amina
 
-\+-------------------------------------------------------------------+
+Salvia divinorum pianta
 
-| CUMIL-5F-PINACA | 1-(5-Fluoropentil)-N-(1- | |
+Salvinorina A
 
-| |metil-1-feniletil)-1H- | |
+SL-164
 
-| |indazol-3-carbossamide | SGT-25 |
+5-cloro-3-(4-cloro-2-me- tilfenil)-2-metil-4(3H)- chinazolinone
 
-\+-------------------------+--------------------------+--------------+
+Sufentanil
 
-| DALT | N-\[2-(1H-indol-3-il)etil\]| N,N-diallil- |
+TABERNANTHE IBOGA pianta
 
-| |-N-prop-2-enilprop-2-en-1-| triptamina |
+TCP (tenociclidina)
 
-| |amina | |
+1-\[1-(2-tienil)cicloesil\] piperidina
 
-\+-------------------------+--------------------------+--------------+
+Tebacone
 
-|Delta-8-trans- | | |
+6-acetossi-4,5-epossi- 3-metossi-N-metil- morfin-6-ene
 
-|tetraidrocannabinolo | | |
+acetildiidro- codeinone
 
-|(THC) | | |
+Tebaina
 
-\+-------------------------+--------------------------+--------------+
+6,7,8,14-tetradeidro- 4,5alfa-epossi- 3,6-dimetossi-17- metilmorfinano
 
-| |(6aR,10aR)-6a,7,8,10a- | |
+paramorfina
 
-|Delta-9-trans- |tetraidro-6,6,9- | |
+Tetraidrofuranilfenta- nil (THF-F)
 
-|tetraidrocannabinolo |trimetil-3-pentil- | |
+N-phenyl-N-\[1-(2-phenyle- thyl)piperidin-4-yl\]tetra- hydrofuran-2-carboxamide
 
-|(THC) |6H-dibenzo\[b,d\]piran-1-olo| |
+N-fenil-N-\[1- (2-feniletil) piperidin-4- il\]tetraidro- furan-2-car- bossamide
 
-\+-------------------------+--------------------------+--------------+
+Tetrametilciclopropan- fentanil
 
-|Deossimetossietamina | 2-(etilammino)-2 |DMXE |
+N-phenyl-N-\[1-(2-phenyle- thyl)piperidin-4-yl\]-2,2, 3,3-tetramethylcyclopropa- ne-1-carboxamide
 
-| |-(3-metilfenil)- | |
+N-fenil-N-\[1- (2-feniletil) piperidin-4- il\]-2,2,3,3- tetrametilci- clopropan-1- carbossamide
 
-| |cicloesanone | |
+Tianeptina
 
-\+-------------------------+--------------------------+--------------+
+Acido 7-\[(3-cloro -6-metil-5,5- diossidodibenzo\[c,f\]\[1,2\] tiaezepin-11-il) amino\]eptanoico
 
-| Descloroketamina |2-(metilamino) | |
+Tiletamina
 
-| |-2-fenil-cicloesanone | |
+2-etilamino-2-(2-tienil) -cicloesanone
 
-\+-------------------------+--------------------------+--------------+
+2-ethylamino-2 -(2-thienyl) cyclohexanon
 
-| descloro-N-etil- |(2-(etilamino)-2-fenilci- |(2-(ethylami- |
+Tilidina
 
-|ketamina |cloesanone) |no)-2-phenyl- |
+(±)-etil-trans-2- (dimetilamino)-1-fenil- 3-cicloesene-1- carbossilato
 
-| | |cyclohexan-1- |
+Tiofenefentanil
 
-| | |one) |
+N-(1-phenethylipiperidin- 4-yl)-N-phenylthiophene-2- carboxamide
 
-\+-------------------------+--------------------------+--------------+
+N-(1-fenetil- piperidin-4- il)-N-fenil- tiofene-2-car- bossamide
 
-|Desomorfina |diidrodesossimorfina | |
+TMA (3,4,5- trimetossiamfetamina)
 
-\+-------------------------+--------------------------+--------------+
+(±)-3,4,5-trimetossi-alfa- metilfeniletilamina
 
-| |(+)-alfa- | |
+TMA-2
 
-|Destroamfetamina |metilfeniletilamina | |
+2,4,5- trimetossiamfetamina
 
-\+-------------------------+--------------------------+--------------+
+Trimeperidina
 
-| |(+)-4-\[2-metil-4-osso- | |
+1,2,5-trimetil-4-fenil-4- propionossipiperidina
 
-| |3,3-difenil-4-(1- | |
+dimetilme- peridina
 
-| |pirrolidinil)butil\]- | |
+Troparil
 
-|Destromoramide |morfolino) | |
+metil 8-metil-3-fenil -8-azabiciclo \[3.2.1\] ottano-4-carbossilato
 
-\+-------------------------+--------------------------+--------------+
+U-47700
 
-|Destromoramide intermedio| | |
+(2-(3,4-diclorofenil)-N- \[(1R,2R)-2-(dimetilamino) cicloesil\]-N-metilace- tamide)
 
-\+-------------------------+--------------------------+--------------+
+(3,4-diclo- ro-N-\[(1R,2R)- 2-(dimetilami- no)cycloexil\]- N-metilbenza- mide), (U-47,700)
 
-|DET |3-\[2-(dietilamino)etil\] | |
+U-48800
 
-|(N,N-dietiltriptamina) |indolo | |
+2-(2,4-diclorofenil)-N- (2-dimetilamino)cicloesil) -N-metilacetamide
 
-\+-------------------------+--------------------------+--------------+
+U-49900
 
-| |N-\[2-(metilfeniletilamino)| |
+3.4-dicloro-N-\[2- (dietilamino)cicloesil\]- N-metilbenzamide
 
-|Diampromide |-propil\]propioanilide | |
+UR-144
 
-\+-------------------------+--------------------------+--------------+
+\[(1-pentilidol-3-il)-(2,2, 3,3-tetrametilciclopropil) metanone\]
 
-| Dicloropano |Metil 3-(3.4-diclorofenil)| |
+Valerilfentanil
 
-| |-8-metil-8-azabiciclo | RTI-111 |
+N-fenil-N-\[1- (2-feniletil)- 4-piperidinil\] pentanamide
 
-| |\[3.2.1\]octano-2- | |
+W-18
 
-| |carbossilato) | |
+4-Cloro-N-(1-\[2-(4-nitro- fenil)etil\]-piperidin-2- ilidene)benzenesulfona- mide
 
-\+-------------------------------------------------------------------+
+MAB-CHMINACA
 
-| |3-dietilamino-1,1-di- | |
+XLR-11
 
-|Dietiltiambutene |(2'-tienil)-1-butene | |
+(1-(5-fluoropentil)-1H- indol-3-il)(2,2,3,3-tetra- metilciclopropil)metanone)
 
-\+-------------------------+--------------------------+--------------+
+(\[1-(5-fluoro- pentyl)-1H-in- dol-3-yl\](2,2, 3,3-tetrame- thylcyclopro- pyl)methano- ne)
 
-|Dietilamide dell'acido | | |
+Zipeprolo
 
-|(+)-1-metil-lisergico | | |
-
-\+-------------------------+--------------------------+--------------+
-
-| difenidina |1-(1,2-difeniletil) | |
-
-| |piperidina | |
-
-\+-------------------------+--------------------------+--------------+
-
-| |estere etilico dell'acido | |
-
-| |1-(3-ciano-3,3-difenil- | |
-
-| |propil)-4-fenilpiperidin- | |
-
-|Difenossilato |4-carbossilico | |
-
-\+-------------------------+--------------------------+--------------+
-
-| |acido 1-(3-ciano-3,3- | |
-
-| |difenilpropil)-4- | |
-
-|Difenossina |fenilisonipecotico | |
-
-\+-------------------------+--------------------------+--------------+
-
-|Diidrocodeina | | |
-
-\+-------------------------+--------------------------+--------------+
-
-| |7,8-diidro-7-alfa- | |
-
-| |\[1-(R)-idrossi- | |
-
-| |1-metilbutil\]-6,14-endo- | |
-
-|Diidroetorfina |etanotetraidrooripavina | |
-
-\+-------------------------+--------------------------+--------------+
-
-| |(5-alfa,6-alfa)- | |
-
-| |4,5-epossi-17-metil- | |
-
-|Diidromorfina |morfinan-3,6-diolo |paramorfano |
-
-\+-------------------------+--------------------------+--------------+
-
-| |6-dimetilamino- | |
-
-|Dimefeptanolo |4,4-difenil-3-eptanolo | |
-
-\+-------------------------+--------------------------+--------------+
-
-| |2-dimetilaminoetil- | |
-
-| |1-etossi-1,1- | |
-
-|Dimenossadolo |difenilacetato | |
-
-\+-------------------------+--------------------------+--------------+
-
-| |3-dimetilamino-1,1- | |
-
-|Dimetiltiambutene |di-(2'-tienil)-1-butene | |
-
-\+-------------------------+--------------------------+--------------+
-
-| |4,4-difenil-6-piperidin- | |
-
-|Dipipanone |3-eptanone |fenilpiperone |
-
-\+-------------------------+--------------------------+--------------+
-
-|DMA (2,5-dimetossi- |(±)-2,5-dimetossi- | |
-
-|amfetamina) |alfa-metilfeniletilamina | |
-
-\+-------------------------+--------------------------+--------------+
-
-|DMHP (1-idrossi-3(1,2- |3-(1,2-dimetileptil)- | |
-
-|dimetileptil)- |7,8,9,10-tetraidro- | |
-
-|7,8,9,10-tetraidro- |6,6,9-trimetil- | |
-
-|6,6,9-trimetil- |6H-dibenzo | |
-
-|6H-dibenzo\[b,d\]pirano) |\[b,d\]piran-1-olo | |
-
-\+-------------------------+--------------------------+--------------+
-
-| | |N,N-dimetil- |
-
-|DMT |3-\[2-(dimetilamino)etil\] |1H-indol-3- |
-
-|(N,N-dimetiltriptamina) |indolo |etanamina |
-
-\+-------------------------+--------------------------+--------------+
-
-| |(±)-4-bromo- | |
-
-|DOB (4-bromo-2,5- |2,5-dimetossi-alfa- | |
-
-|dimetossiamfetamina) |metilfeniletilamina |brolamfetamina|
-
-\+-------------------------+--------------------------+--------------+
-
-| DOC |4-cloro-2,5-dimetossiamfe-| |
-
-| |tamina | |
-
-\+-------------------------+--------------------------+--------------+
-
-|DOET (4-etil-2,5- |(±)-4-etil-2,5-dimetossi- | |
-
-|dimetossiamfetamina) |alfa-feniletilamina | |
-
-\+-------------------------+--------------------------+--------------+
-
-|DOM (4-metil-2,5- |2,5-dimetossi-alfa,4- | |
-
-|dimetossiamfetamina) |dimetilfeniletilamina |STP |
-
-\+-------------------------+--------------------------+--------------+
-
-| DOT |1-\[2,5-dimetossi-4- | |
-
-| |(metiltio)fenil\]propan-2- | |
-
-| |amina | |
-
-\+-------------------------------------------------------------------+
-
-| DPT |N-\[2-(1H-indol-3-il)etil\]-|Dipropiltri- |
-
-| |N-propilpropan-1-amina |ptamina |
-
-\+-------------------------+--------------------------+--------------+
-
-| |3,4-dimetossi-17-metil- | |
-
-|Drotebanolo |morfinan-6-beta,14-diolo |ossimetebanolo|
-
-\+-------------------------+--------------------------+--------------+
-
-| |acido 3-beta-idrossi- | |
-
-| |1-alfa-H,-5alfa-H- | |
-
-| |tropan-2-beta- | |
-
-|Ecgonina |carbossilico | |
-
-\+-------------------------+--------------------------+--------------+
-
-| | | |
-
-|EDMB-PINACA |etil 3,3-dimetil-2- |etil 3- |
-
-| |\[(1-pentilindazolo-3- |metil |
-
-| |carbonil)ammino\] |-N-(1- |
-
-| |butanoato |pentil |
-
-| | |-1H-inda- |
-
-| | |zolo-3 |
-
-| | |-carbo- |
-
-| | |nil) |
-
-| | |valinato |
-
-\+-------------------------+--------------------------+--------------+
-
-| Efenidina |N-etil-1,2-difeniletanami-| NEDPA |
-
-| | na | |
-
-\+-------------------------+--------------------------+--------------+
-
-| EPT |N-(2-(1H-indol-3-il) etil)| |
-
-| |-N-etilpropan-1-ammina | |
-
-\+-------------------------+--------------------------+--------------+
-
-|Eroina |diacetilmorfina |diamorfina |
-
-\+-------------------------+--------------------------+--------------+
-
-| Estere metilico |Metil 7-metil | |
-
-|dell'acido lisergico |-6,6a, 8,9-tetraidro-4H- | |
-
-| |indolo \[4,3-fg\] | |
-
-| |chinolina-9-carbossilato | |
-
-\+-------------------------+--------------------------+--------------+
-
-| Etazene |2-\[(4-etossifenil)metil\]- | |
-
-| |N,N-dietil-1H- | |
-
-| |benzimidazolo-1- | |
-
-| |etanamina | |
-
-\+-------------------------+--------------------------+--------------+
-
-| ETH-LAD |( (6aR,9R)-N,N-dietil-7- |(6-ethyl-6- |
-
-| |etil-4,6,6a,7,8,9- |nor-lysergic |
-
-| |esaidroindolo-\[4,3-fg\]chi-|acid diethyla-|
-
-| |nolina-9-carbossamide) |mide) |
-
-\+-------------------------+--------------------------+--------------+
-
-| ETILFENIDATO | etil-2-fenil-2-(piperidin| |
-
-| |-2-il) acetato | |
-
-\+-------------------------+--------------------------+--------------+
-
-| |3-etilmetilamino- | |
-
-| |1,1-di-(2'-tienil)- | |
-
-|Etilmetiltiambutene |1-butene | |
-
-\+-------------------------+--------------------------+--------------+
-
-|Etilmorfina |3-O-etilmorfina | |
-
-\+-------------------------+--------------------------+--------------+
-
-|ETILONE |(2-(etilamino)-1 -(3,4 |(2-etilamino-1|
-
-| |metilendiossifenil)- |-(3,4-metilen-|
-
-| |propan-1-one) |ediossifenil) |
-
-| | |propan-1-one) |
-
-| | |Bk-MDEA |
-
-\--------------------------+--------------------------+--------------+
-
-|etonitazepina |2-(4-etossibenzil)-5 |N- |
-
-| | -nitro-1-(2- |pirroli- |
-
-| | (pirrolidin-1- |dino |
-
-| |il)etil)-1H-benzo |etonita- |
-
-| |\[d\]imidazolo |zene |
-
-\+-------------------------+--------------------------+--------------+
-
-| |1-dietilaminoetil- | |
-
-| |2-para-etossibenzil- | |
-
-|Etonizatene |5-nitrobenzimidazolo | |
-
-\+-------------------------+--------------------------+--------------+
-
-| |tetraidro-7-alfa- | |
-
-| |(1-idrossi-1-metilbutil)- | |
-
-|Etorfina |6,14-endoeteno-oripavina | |
-
-\+-------------------------+--------------------------+--------------+
-
-| |estere etilico dell'acido | |
-
-| |1-\[2-(2-idrossietossi)- | |
-
-| |etil\]-4-fenilpiperidin- | |
-
-|Etosseridina |4-carbossilico | |
-
-\+-------------------------+--------------------------+--------------+
-
-| | |alfa- |
-
-|Etriptamina |3-(2-aminobutil)indolo |etiltriptamina|
-
-\+-------------------------+--------------------------+--------------+
-
-| Eutilone | 1-(1,3-benzodiossol-5-il)|N-Etilbutilone|
-
-| |-2-(etilamino)butan- |bk-EBDB |
-
-| |1-one |N-etil butilo-|
-
-| | |ne |
-
-\+-------------------------+--------------------------+--------------+
-
-| |6-morfolin-4,4'-difenil- |morfodone; |
-
-|Fenadoxone |3-eptanone |eptazone |
-
-\+-------------------------+--------------------------+--------------+
-
-| |N-(1-metil-2-piperi- | |
-
-|Fenampromide |dinoetil)-propioanilide | |
-
-\+-------------------------+--------------------------+--------------+
-
-| |2'-idrossi-5,9-dimetil- | |
-
-| |2-feniletil-6,7- |fenetilazocina|
-
-|Fenazocina |benzomorfano |fenobenzorfano|
-
-\+-------------------------+--------------------------+--------------+
-
-| FENBUTRAZATO |2-(3-metil-2-fenilmorfo- | |
-
-| |lin-4-il)etil 2-fenilbuta-| |
-
-| |noato | |
-
-\+-------------------------+--------------------------+--------------+
-
-|Fendimetrazina | | |
-
-\+-------------------------+--------------------------+--------------+
-
-| |7-\[2-\[(alfa- | |
-
-| |metilfeniletil)amino\]etil\]| |
-
-|Fenetillina |teofillina | |
-
-\+-------------------------+--------------------------+--------------+
-
-|Fenmetrazina |3-metil-2-fenilmorfolina | |
-
-\+-------------------------+--------------------------+--------------+
-
-| |3-idrossi-N- | |
-
-|Fenomorfano |feniletilmorfinano | |
-
-\+-------------------------+--------------------------+--------------+
-
-| |estere etilico dell'acido | |
-
-| |1-(3-idrossi-3- | |
-
-| |fenilpropil)-4- | |
-
-| |fenilpiperidin- | |
-
-|Fenoperidina |4-carbossilico | |
-
-\+-------------------------+--------------------------+--------------+
-
-|Fentanil | | |
-
-\+-------------------------+--------------------------+--------------+
-
-|Fentermina | | |
-
-\+-------------------------+--------------------------+--------------+
-
-| FLUBROMAZOLAM | 8-bromo-6-(2-fluorofenil)| |
-
-| |-1-metil-4H-\[1,2,4\]triazo-| |
-
-| |lo-\[4,3a\]\[1,4 | |
-
-| |benzodiazepina | |
-
-\+-------------------------+--------------------------+--------------+
-
-|fluonitazene |N,N-dietil-2- |Flunita- |
-
-| | «2-\[(4-fluorofenil) |zene |
-
-| |metil\]-5-nitro | |
-
-| |-1H-benzimidazol | |
-
-| |-1-il»etan-1-ammina | |
-
-\+-------------------------+--------------------------+--------------+
-
-| Fluoroketamina |2-(2-fluorofenil) |2-fluoro- |
-
-| |-2-metilamino-cicloesanone|descloroke- |
-
-| | |tamina |
-
-| | |2-FDCK |
-
-\+-------------------------+--------------------------+--------------+
-
-|Folcodina |morfoniletilmorfina |omocodeina |
-
-\+-------------------------+--------------------------+--------------+
-
-| FUB-NPB-22 |Chinolina-8-il- | |
-
-| |(4-fluorobenzil)-1H- | |
-
-| |indazolo-3-carbossilato | |
-
-\+-------------------------------------------------------------------+
-
-|Funghi del genere | | |
-
-|strofaria, conocybe e | | |
-
-|psilocybe | | |
-
-\+-------------------------+--------------------------+--------------+
-
-| Furanilbenzilfentanil |N-(1-benzilpiperidin | |
-
-| |-4-il)-N-fenilfuran-2- | |
-
-| |carbossamide | |
-
-\+-------------------------+--------------------------+--------------+
-
-| Furanilfentanil |(N-fenil-N-\[1-(2-fenile- | |
-
-| |til)piperidin-4-il\]- | |
-
-| |furan-2-carbossamide) | |
-
-\+-------------------------+--------------------------+--------------+
-
-| furanil UF-17 | N-\[2-(dimetilammino) | |
-
-| |cicloesil\]-N-fenil-furan- | |
-
-| |2-carbossamide | |
-
-\+-------------------------+--------------------------+--------------+
-
-|Furetidina |estere etilico | |
-
-| |dell'acido 1-(2- | |
-
-| |tetraidrofurfurilossietil)| |
-
-| |-4-fenilpiperidin- | |
-
-| |4-carbossilico | |
-
-\+-------------------------+--------------------------+--------------+
-
-| G-130 |(5,5-dimetil-2-fenil-mor- |5,5-Dimethyl- |
-
-| | folina) |2-phenylmor- |
-
-| | |pholine) |
-
-\+-------------------------+--------------------------+--------------+
-
-| HMMA |d,l-4-Idrossi-3- | |
-
-| | metossimetamfetamina | |
-
-\+-------------------------+--------------------------+--------------+
-
-| HHMA |2-(3,4-Diidrossifenil | |
-
-| | -N-metilpropilamina | |
-
-\+-------------------------+--------------------------+--------------+
-
-| HMA |d,l-4-Idrossi | |
-
-| |-3metossiamfetamina | |
-
-\+-------------------------+--------------------------+--------------+
-
-|IBOGAINA |12-metossibogamina | endabuse |
-
-\+-------------------------+--------------------------+--------------+
-
-|Idrocodone | | |
-
-\+-------------------------+--------------------------+--------------+
-
-|Idromorfinolo |14-idrossidiidromorfina | |
-
-\+-------------------------+--------------------------+--------------+
-
-|Idromorfone | | |
-
-\+-------------------------+--------------------------+--------------+
-
-| |estere etilico dell'acido | |
-
-| |4-meta-idrossifenil-1- | |
-
-| |metilpiperidin- |demidone; |
-
-|Idrossipetidina |4-carbossilico |ossipetidina |
-
-\+-------------------------+--------------------------+--------------+
-
-|Ipomea violacea semi | | |
-
-\+-------------------------+--------------------------+--------------+
-
-| Isobutirfentanil |N-(1-fenetilpiperidin- | iBF |
-
-| |4-il)-N- | |
-
-| |fenilisobutirammide | |
-
-\+-------------------------------------------------------------------+
-
-| |6-dimetilamino-5-metil- | |
-
-|Isometadone |4,4-difenil-3-esanone | |
-
-\+-------------------------+--------------------------+--------------+
-
-| isopentedrone |(1-metilamino-1-fenil- | |
-
-| |pentan-2-one) | |
-
-\+-------------------------+--------------------------+--------------+
-
-| Isopropil-U-47700 |3,4-dicloro-N- | |
-
-| |\[2-(dimetilamino) | |
-
-| |cicloesil\] | |
-
-| |-N- (propan-2-il) | |
-
-| |benzamide | |
-
-\+-------------------------+--------------------------+--------------+
-
-| Isopropilfenidato | propan-2-il fenil | |
-
-| |(piperidin-2-il)acetato | |
-
-\+-------------------------+--------------------------+--------------+
-
-| isotonitazene |N,N-dietil-2-\[\[4-(1-meti | |
-
-| |letossi)fenil\]metil\]-5-ni | |
-
-| |tro-1H-benzimidazol-1-eta | |
-
-| |namina | |
-
-\+-------------------------+--------------------------+--------------+
-
-| |(naftalen-1-il) | |
-
-| |(1-pentil-1H-indol-3-il) | |
-
-|JWH-018 |metanone | |
-
-\+-------------------------+--------------------------+--------------+
-
-| |(naftalen-1-il) (1-butil- | |
-
-|JWH-073 |1H-indol-3-il)metanone | |
-
-\+-------------------------+--------------------------+--------------+
-
-| | |4- |
-
-| | |metilnaftalen-|
-
-| | |1-il-(1- |
-
-| |1-pentil-3-(4-metil- |pentilindol- |
-
-|JWH-122 |1-naftoil)indolo |3-il)metanone |
-
-\+-------------------------+--------------------------+--------------+
-
-| JWH-210 | (4-etil-1-naftil)- | |
-
-| |(1-pentilindol-3-il) | |
-
-| |metanone | |
-
-\+-------------------------+--------------------------+--------------+
-
-| | |2-(2- |
-
-| | |metossifenil)-|
-
-| |1-pentil-3- |1-(1- |
-
-| |(2-metossifenilacetil) |pentilindol- |
-
-|JWH-250 |indolo |3-il)etanone |
-
-\+-------------------------+--------------------------+--------------+
-
-| |(±)-2-(2-clorofenil)- | |
-
-| |2-(metilamino) | |
-
-|Ketamina |cicloesanone | |
-
-\+-------------------------+--------------------------+--------------+
-
-|Ketobemidone | | |
-
-\+-------------------------+--------------------------+--------------+
-
-| |(-)-(R)-alfa- | |
-
-|Levoamfetamina |metilfenil-etilamina | |
-
-\+-------------------------+--------------------------+--------------+
-
-| |(1)-3-idrossi-N- | |
-
-|Levofenoacilmorfano |fenacilmorfinano | |
-
-\+-------------------------+--------------------------+--------------+
-
-| |(-)-N,alfa- | |
-
-|Levometamfetamina |dimetilfeniletilamina | |
-
-\+-------------------------+--------------------------+--------------+
-
-| |(-)-3-metossi-N- | |
-
-|Levometorfano |metilmorfinano | |
-
-\+-------------------------+--------------------------+--------------+
-
-| |(-)-4-\[2-metil-4-ossi- | |
-
-| |3,3-difenil-4- | |
-
-| |(1-pirrolidinil)-butil\] | |
-
-|Levomoramide |morfolina | |
-
-\+-------------------------+--------------------------+--------------+
-
-| |(-)-3-idrossi-N- | |
-
-|Levorfanolo |metilmorfinano | |
-
-\+-------------------------+--------------------------+--------------+
-
-|Lophophora Williamsii | | |
-
-|pianta (Peyote) | | |
-
-\+-------------------------+--------------------------+--------------+
-
-| | |(+)-lysergide;|
-
-| |9,10-dideidro- |(+)-N, |
-
-| |N,N-dietil-6- |N-dietil- |
-
-|LSD (Dietilamide |metilergolina-8-beta- |lysergamide; |
-
-|dell'acido lisergico) |carbossamide |LSD 25 |
-
-\+-------------------------+--------------------------+--------------+
-
-|M-ALFA-HCMA |3-(2H-1,3-benzodiossol | 3-(benzo |
-
-| |-5-il)-2-idrossi-N,2 |\[d\]\[1,3\] |
-
-| |-dimetil-3- |diossol-5 |
-
-| |(metilammino)propa- | -il)-2 |
-
-| |nammide |-idrossi |
-
-| | |-N,2- |
-
-| | |dimetil-3- |
-
-| | |(metilam- |
-
-| | | mino) |
-
-| | |propenam- |
-
-| | |mide |
-
-\+-------------------------+--------------------------+--------------+
-
-|MALT | N-\[2-(1H-indol-3-il) |Metilalli- |
-
-| |etil\]-N-metilprop |ltrip- |
-
-| |-2-en-1-ammina |tamina |
-
-\+-------------------------+--------------------------+--------------+
-
-| MAM-2201 | 1-(5-fluoropentil)-3- | |
-
-| |(4-metil-naftoil)indolo | |
-
-\+-------------------------------------------------------------------+
-
-|Mazindolo | | |
-
-\+-------------------------+--------------------------+--------------+
-
-|MBDB (N-metil-(3,4- |N-metil-alfa-etil- | |
-
-|metilendiossifenil) |3,4-metilendiossi- | |
-
-|-2-butanamina |feniletilamina | |
-
-\+-------------------------+--------------------------+--------------+
-
-| mCPP |1-(3-clorofenil)piperazina|Meta- |
-
-| | |clorofenil- |
-
-| | |piperazina |
-
-\+-------------------------+--------------------------+--------------+
-
-| | |alfa-metil- |
-
-| | |3,4-(metil- |
-
-|MDA (3,4- | |endiossi)- |
-
-|metilendiossiamfetamina) |tenamfetamina |feniletilamina|
-
-\+-------------------------+--------------------------+--------------+
-
-| |5,6-Metilendiossi- | |
-
-|MDAI |2-aminoindano | |
-
-\+-------------------------+--------------------------+--------------+
-
-|MDEA (3,4- |(±)-N-etil-alfa-metil- | |
-
-|metilendiossi- |3,4-(metilendiossi) |MDE; |
-
-|etilamfetamina) |feniletilamina |N-etil-MDA |
-
-\+-------------------------+--------------------------+--------------+
-
-| | |ecstasy; |
-
-| | |N,alfa- |
-
-|MDMA |(±)-N,alfa-dimetil- |dimetil- |
-
-|(3,4-metilendiossi- |3,4-(metilendiossi) |omopipero- |
-
-|metamfetamina) |feniletilamina |nilamina |
-
-\+-------------------------+--------------------------+--------------+
-
-| MDMB-4EN-PINACA | | |
-
-\+-------------------------+--------------------------+--------------+
-
-| MDMB-CHMICA | Metil-3,3-dimetil-2-«\[(1-|N-«\[1-(cicloe-|
-
-| |(cicloesilmetil)-1H-indol-|silmetil)-1H- |
-
-| |3-il)carboni |indol-3-il\] |
-
-| |l\]amino»butanoato |carbonil»-3- |
-
-| | |metil-valina, |
-
-| | |metil estere |
-
-\+-------------------------+--------------------------+--------------+
-
-| MDMB-PCZCA |Metil 3,3-dimetil-2-(9- | |
-
-| |pentil-9H-carbazol-3- | |
-
-| |carbossamide)butanoato | |
-
-\+-------------------------+--------------------------+--------------+
-
-| MDPHiP | 1-(1,3-benzodiossol-5-il)|MDPHiP |
-
-| |-4-metil-2-pirrolidin-1-il| |
-
-| |-pentan-1-one | |
-
-\+-------------------------------------------------------------------+
-
-| MDPHP |1-(1,3-benzodiossol-5-il)-|metilendiossi-|
-
-| |2-(pirrolidin-1-il)esan- |α-pirroli- |
-
-| |1-one |dinoesiofeno- |
-
-| | |ne |
-
-\+-------------------------------------------------------------------+
-
-| |estere 2-(dimetilamino) | |
-
-| |etilico dell'acido | |
-
-|Meclofenossato |4-cloro-fenossiacetico | |
-
-\+-------------------------+--------------------------+--------------+
-
-| Mefedrene |N-metil-1-(5-metil-2- |5-MMPA |
-
-| |tienil)propan-2-ammina | |
-
-\+-------------------------+--------------------------+--------------+
-
-|Mefedrone |4-metilcatinone | |
-
-\+-------------------------+--------------------------+--------------+
-
-| |3,4,5- | |
-
-|Mescalina |trimetossifeniletilamina |TMPEA |
-
-\+-------------------------+--------------------------+--------------+
-
-| Mesembrina | (3aS,7aS)-3a-(3,4- | |
-
-| |Dimetossifenil)-1-metil- | |
-
-| |2,3,4,5,7,7a-esaidroindol | |
-
-| |-6-one | |
-
-\+-------------------------------------------------------------------+
-
-| |3-(alfa-metilfeniletil)- | |
-
-| |N-(fenilcarbamoil) | |
-
-|Mesocarb |sidnone immina | |
-
-\+-------------------------+--------------------------+--------------+
-
-| |6-dimetilamino- | |
-
-|Metadone |4,4-difenil-3-eptanone | |
-
-\+-------------------------+--------------------------+--------------+
-
-| |4-ciano-2-dimetil- | |
-
-|Metadone intermedio |amino-4,4-difenilbutano | |
-
-\+-------------------------+--------------------------+--------------+
-
-| Metallilescalina |2-«3,5-dimetossi-4- | MAL |
-
-| |\[(2-metilprop-2-en-1-il) | |
-
-| |ossi\]fenil»etanamina | |
-
-\+-------------------------+--------------------------+--------------+
-
-| | |desossi- |
-
-| | |efedrina; |
-
-| | |(+)-2- |
-
-| |(+)-(S)-N,alfa- |metilamino- |
-
-|Metamfetamina |dimetilfeniletilamina |1-fenilpropano|
-
-\+-------------------------+--------------------------+--------------+
-
-| |2'-idrossi-2,5,9- | |
-
-| |trimetil-6,7- | |
-
-|Metazocina |benzomorfano |metobenzorfano|
-
-\+-------------------------+--------------------------+--------------+
-
-| |2-(metilamino)- | |
-
-|Metilcatinone |1-fenilpropan-1-one |metcatinone |
-
-\+-------------------------+--------------------------+--------------+
-
-| |6-metil-delta-6- | |
-
-|Metildesorfina |deidrossimorfina | |
-
-\+-------------------------+--------------------------+--------------+
-
-|Metildiidromorfina |6-metil-diidromorfina | |
-
-\+-------------------------+--------------------------+--------------+
-
-| |(RS)-1-(benzo\[d\] | |
-
-| |\[1,3\]diossol-5-il)-2- | |
-
-|3,4-Metilendiossi- |(pirrolidin-1-il)pentan- | |
-
-|pirovalerone |1-one |MDPV |
-
-\+-------------------------+--------------------------+--------------+
-
-| METILMETAQUALONE ) |3-(2,4-dimetilfenil)-2- | |
-
-| |metilchinazolin-4-one | MMQ |
-
-|-------------------------+--------------------------+--------------+
-
-|Metilone |(beta-cheto-MDMA) | |
-
-\+-------------------------+--------------------------+--------------+
-
-| metodesnitazene |N,N-dietil-2-\[2-\[ | |
-
-| |(4-metossifenil)metil\] | |
-
-| |benzimidazol-1-il\] | |
-
-| |etanamina | |
-
-\+-------------------------+--------------------------+--------------+
-
-| Metonitazene |N,N-dietil-2-\[2-\[(4- | |
-
-| |metossifenil)metil\]-5- | |
-
-| |nitro-benzimidazol-1-il\]e | |
-
-| |tanammina | |
-
-\+-------------------------+--------------------------+--------------+
-
-|Metopone |5-metil-diidromorfinone | |
-
-\+-------------------------+--------------------------+--------------+
-
-| Metossiacetilfentanil |2-methoxy-N-phenyl-N-\[1-(2|2-metossi-N- |
-
-| |-phenylethyl)-piperidin-4-|fenil-N-\[1-(2-|
-
-| |yl\]acetamide |feniletil)pi- |
-
-| | |peridin-4-il\] |
-
-| | |acetamide |
-
-\+-------------------------+--------------------------+--------------+
-
-| |2-(etilamino)- | |
-
-| |2-(3-metossifenil) | |
-
-|Metossietamina |cicloesanone |MXE; MKET; |
-
-\+-------------------------+--------------------------+--------------+
-
-| Metossipropamina | 2-(3-metossifenile)-2- | MXPr |
-
-| |(propilammino)cicloesan- | |
-
-| |1-one | |
-
-\+-------------------------+--------------------------+--------------+
-
-|Metossisopropamina |2-(isopropilammino)-2- |MXiPr |
-
-| | (3-metossifenil) | |
-
-| |cicloesanone | |
-
-\+-------------------------+--------------------------+--------------+
-
-| | |3-benzil-6-mi-|
-
-|Mirofina |miristilbenzilmorfina |ristil-morfina|
-
-\+-------------------------+--------------------------+--------------+
-
-|MITRAGININA |16,17-dideidro-9,17-dime- | |
-
-| |tossi-17,18-seco-20-alfa- | |
-
-| |ioimban-16-car | |
-
-| |bossiacido metilestere | |
-
-\+-------------------------+--------------------------+--------------+
-
-|MITRAGYNA SPECIOSA | | |
-
-| pianta (Kratom) | | |
-
-\+-------------------------+--------------------------+--------------+
-
-| |2-metossi-alfa-metil- | |
-
-|MMDA (5-metossi-3,4- |4,5-(metilendiossi) | |
-
-|metilendiossiamfetamina) |feniletilamina | |
-
-\+-------------------------+--------------------------+--------------+
-
-| MO-CHMINACA |1-metossi-3,3-dimetil-1- | |
-
-| |ossobutan-2-il1- | |
-
-| |(cicloesilmetil)-1H-indaz | |
-
-| |olo-3-carbossilato | |
-
-\+-------------------------------------------------------------------+
-
-| |9,10-dideidro-N-etil-N- | |
-
-| |\[1-idrossi-metil) | |
-
-|Monoetilamide |propil\]-1,6-metil- | |
-
-|dell'acido (+)-1-metil- |ergolina-8-beta- | |
-
-|lisergico |carbossamide | |
-
-\+-------------------------+--------------------------+--------------+
-
-|Monoetilamide |9,10-dideidro-N-etil- | |
-
-|dell'acido |6-metilergolina- | |
-
-|(+)-lisergico |8-beta-carbossamide | |
-
-\+-------------------------+--------------------------+--------------+
-
-| |estere etilico dell'acido | |
-
-| |1-(2-morfolinoetil)- | |
-
-| |4-fenilpiperidin- |morfolinetil- |
-
-|Morferidina |4-carbossilico |norpetidina |
-
-\+-------------------------+--------------------------+--------------+
-
-| |7,8-deidro-4,5-epossi- | |
-
-| |3,6-diidrossi- | |
-
-|Morfina |N-metilmorfinano | |
-
-\+-------------------------+--------------------------+--------------+
-
-|Morfina metil bromuro | | |
-
-|ed altri derivati | | |
-
-|morfinici ad "azoto | | |
-
-|pentavalente" tra i | | |
-
-|quali i derivati | | |
-
-|N-ossimorfinici (quale | | |
-
-|la N-ossicodeina). | | |
-
-\+-------------------------+--------------------------+--------------+
-
-|MORFINA-N-OSSIDO | N-ossimorfina | genomorfina |
-
-\+-------------------------+--------------------------+--------------+
-
-|Morfolide dell'acido | | |
-
-|(+) lisergico | | |
-
-\+-------------------------+--------------------------+--------------+
-
-|MPA |(N-Metil-1-(tiofen-2il) |Metiopropamina|
-
-| |propan-2-ammina) |Metiltienprop-|
-
-| | |amina |
-
-\+-------------------------+--------------------------+--------------+
-
-| |estere propionico | |
-
-| |dell'1-metil-4-fenil- | |
-
-|MPPP |4-piperidinolo | |
-
-\+-------------------------+--------------------------+--------------+
-
-| MTTA |(2-( ( metilammino)metil)-|(Mephtetrami- |
-
-| |3,4-diidronaftalen- |ne),(meftetra-|
-
-| |1(2H)-one) |mina) |
-
-\+-------------------------+--------------------------+--------------+
-
-| |17-idrossi-4-estren- |19-nortesto- |
-
-|Nandrolone |3-one |sterone |
-
-\+-------------------------+--------------------------+--------------+
-
-| NDTDI | (N,N-dietil-3-\[metil(1,3,| |
-
-| |4,5-tetraidrobenzo\[cd\] | |
-
-| |indol-4-il)amino\] | |
-
-| |propanamide | |
-
-\+-------------------------------------------------------------------+
-
-| |N-etil-alfa- | |
-
-|N-etilamfetamina |metilfeniletilamina | |
-
-\+-------------------------+--------------------------+--------------+
-
-|N-etileptedrone |2-(etilammino)-1- |2-(etilam-|
-
-| | |mino) |
-
-| |fenileptan-1-one |-1-fenil- |
-
-| | |eptan-1- |
-
-| | |one |
-
-| | | |
-
-| | |N-etilno- |
-
-| | |rep- |
-
-| | |tedrone |
-
-| | | |
-
-| | |etilepte- |
-
-| | |drone |
-
-\+-------------------------+--------------------------+--------------+
-
-|N-etilesedrone |2-(etilamino)-1-fenilesan-| |
-
-| |1-one | |
-
-\+-------------------------+--------------------------+--------------+
-
-| N-etilpentedrone |2-(etilamino)-1-fenilpen- |N-etilnorpen- |
-
-| |tan-1-one |tedrone |
-
-| | |α-etila- |
-
-| | |minopentiofe- |
-
-| | |none |
-
-\+-------------------------+--------------------------+--------------+
-
-| N-etilpentilone | 1-(1,3-benzodiossol-5-il)|N-etilnorpen- |
-
-|(efilone) |-2-(etilamino)pentan-1-one|tilone |
-
-| | |BK-EBDP |
-
-| | |BK-Etil-K |
-
-\+-------------------------+--------------------------+--------------+
-
-|Nicocodina |6-nicotinilcodeina | |
-
-\+-------------------------+--------------------------+--------------+
-
-|Nicodicodina |6-nicotinildiidrocodeina |NDHC |
-
-\+-------------------------+--------------------------+--------------+
-
-|Nicomorfina |3,6-dicotinilmorfina | |
-
-\+-------------------------+--------------------------+--------------+
-
-| |(±)-N-\[alfa-metil- | |
-
-| |3,4-(metilendiossi) | |
-
-|N-idrossi-MDA |feniletil\]idrossilamina | |
-
-\+-------------------------+--------------------------+--------------+
-
-|N-metil-ciclazodone |2-\[ciclopropil(metil) | |
-
-| |ammino\]-5-fenil- | |
-
-| |4(5H)-ossazolone | |
-
-\+-------------------------+--------------------------+--------------+
-
-| N-metil-triptamina |2-(1H-indol-3-il)-N-metil-| |
-
-| |etanammina | |
-
-\+-------------------------+--------------------------+--------------+
-
-| N-metil U-47931E |4-bromo-N-(2-(dimetilami- | |
-
-| |no) cicloesil)-N-metilben-| |
-
-| |zamide | |
-
-\+-------------------------+--------------------------+--------------+
-
-| N,N-dietilpentilone |1-(1,3-benzodiossol-5-il)-|1-(2H-1,3- |
-
-| |2-(dietilammino)pentan-1- |benzodiossol-5|
-
-| |one |-il)-2- |
-
-| | |(dietilammino)|
-
-| | |pentan-1-one |
-
-| | | |
-
-| | |1-(1,3-benzo- |
-
-| | |diossol-5-il)-|
-
-| | |2-(dietilam- |
-
-| | |mino)- |
-
-| | |1-pentanone |
-
-| | | |
-
-| | |1-(3',4'- |
-
-| | |metilendiossi-|
-
-| | |fenil)-2-die- |
-
-| | |tilammino- |
-
-| | |pentanone(1) |
-
-| | | |
-
-| | |N,N-dietilpen-|
-
-| | |tilone |
-
-| | | |
-
-| | |MDDEVP |
-
-\+-------------------------+--------------------------+--------------+
-
-| |(±)-alfa-3-acetossi- | |
-
-| |6-metilamino- | |
-
-|Noracimetadolo |4,4-difenileptano | |
-
-\+-------------------------+--------------------------+--------------+
-
-|Norcodeina |N-demetilcodeina | |
-
-\+-------------------------+--------------------------+--------------+
-
-| | |(-)-morfinan- |
-
-|Norlevorfanolo |(-)-3-idrossimorfinano |3-olo |
-
-\+-------------------------+--------------------------+--------------+
-
-| |6-dimetilamino- |desmetil- |
-
-|Normetadone |4,4-difenil-3-esanone |metadone |
-
-\+-------------------------+--------------------------+--------------+
-
-| | |morfina |
-
-|Normorfina |demetilmorfina |N-demetilata |
-
-\+-------------------------+--------------------------+--------------+
-
-| |4,4-difenil-6- | |
-
-|Norpipanone |piperidin-3-esanone | |
-
-\+-------------------------+--------------------------+--------------+
-
-| Nortilidina | etil |NRT |
-
-| |2-metilammino-1- | |
-
-| |fenilcicloes-3-ene-1- | |
-
-| |carbossilato | |
-
-\+-------------------------+--------------------------+--------------+
-
-| O-AMKD | 3-(4-acetil-1- | |
-
-| |metilpiperidin-4-il)fenil | |
-
-| | acetato | |
-
-\+-------------------------+--------------------------+--------------+
-
-| OCFENTANIL |(N-(2-fluorofenil)-2- | |
-
-| |metossi-N-\[1-(2-feniletil)| |
-
-| |-4-piperidil\]acetamide) | |
-
-\+-------------------------+--------------------------+--------------+
-
-| Octodrina |6-metileptan-2-amina | |
-
-\+-------------------------------------------------------------------+
-
-|Oppio | | |
-
-\+-------------------------+--------------------------+--------------+
-
-| | |6,7,8,14- |
-
-| | |tetradeidro- |
-
-| | |4,5-alpha- |
-
-| | |epossi- |
-
-| | |6-metossi- |
-
-| | |17-metil- |
-
-|Oripavina |3-O-demetiltebaina |morfinan-3-olo|
-
-\+-------------------------+--------------------------+--------------+
-
-|Ossicodone | | |
-
-\+-------------------------+--------------------------+--------------+
-
-|Ossimorfone | | |
-
-\+-------------------------+--------------------------+--------------+
-
-|Paglia di papavero | | |
-
-\+-------------------------+--------------------------+--------------+
-
-|Papaver somniferum | | |
-
-| L. pianta | | |
-
-\+-------------------------+--------------------------+--------------+
-
-| |3-esil-7,8,9,10- |5'-metil- |
-
-| |tetraidro-6,6,9- |delta6a-10a- |
-
-| |trimetil-6H-dibenzo |tetraidro- |
-
-|Paraesil |\[b,d\]piran-1-olo |cannabinolo |
-
-\+-------------------------+--------------------------+--------------+
-
-| Para-fluoro-4- |5-(4-fluorofenil)-4 |4-FPO |
-
-|metilaminorex |-metil-4,5-diidro-1,3- | |
-
-| |ossazol-2-amina | |
-
-\+-------------------------+--------------------------+--------------+
-
-| |4'-fluoro-N-(1- | |
-
-| |feniletil-4-piperidil) | |
-
-|Para-fluorofentanil |propionanilide | |
-
-\+-------------------------+--------------------------+--------------+
-
-| pBPP |1-(4-bromofenil)piperazi- | |
-
-| |na | |
-
-\+-------------------------+--------------------------+--------------+
-
-| |N-etil-1- | |
-
-|PCE (eticiclidina) |fenilcicloesilamina |cicloesamina |
-
-\+-------------------------+--------------------------+--------------+
-
-| |1-(1-fenilcicloesil) | |
-
-|PCP (fenciclidina) |piperidina | |
-
-\+-------------------------+--------------------------+--------------+
-
-|PEAP |N-etil-1-fenilpentan- |fenileti- |
-
-| | 2-ammina |lammino- |
-
-| | |pentano |
-
-\+-------------------------+--------------------------+--------------+
-
-|PENTEDRONE |(2-(metilamino)-1- |(α-Methylamin-|
-
-| |fenilpentan-1-one) |o-valeropheno-|
-
-| | |ne |
-
-| | |(α-etil-metca-|
-
-| | |tinone) |
-
-\+-------------------------+--------------------------+--------------+
-
-| |estere acetico | |
-
-| |dell'1-feniletil- | |
-
-|PEPAP |4-fenil-4-piperidinolo | |
-
-\+-------------------------+--------------------------+--------------+
-
-| |estere etilico dell'acido | |
-
-| |1-metil-4- | |
-
-| |fenilpiperidin-4- | |
-
-|Petidina |carbossilico |meperidina |
-
-\+-------------------------+--------------------------+--------------+
-
-| |1-metil-4-ciano- | |
-
-|Petidina intermedio A |4-fenilpiperidina | |
-
-\+-------------------------+--------------------------+--------------+
-
-| |estere etilico dell'acido | |
-
-| |4-fenilpiperidin- |normeperidina;|
-
-|Petidina intermedio B |4-carbossilico |norpetidina |
-
-\+-------------------------+--------------------------+--------------+
-
-| | |acido |
-
-| | |meperidinico; |
-
-| | | acido |
-
-| |acido 1-metil-4- |petidinico; |
-
-| |fenilpiperidin-4- |acido |
-
-|Petidina intermedio C |carbossilico |gevelinico |
-
-\+-------------------------+--------------------------+--------------+
-
-| phenibut |Acido 4-amino-3-fenilbu- | |
-
-| |tanoico | |
-
-\+-------------------------+--------------------------+--------------+
-
-| |1-(1-fenilcicloesil) | |
-
-|PHP (roliciclidina) |pirrolidina |PCPY |
-
-\+-------------------------+--------------------------+--------------+
-
-| |estere etilico dell'acido | |
-
-| |4-fenil-1-(3-fenil- | |
-
-| |aminopropil)piperidin- | |
-
-|Piminodina |4-carbossilico |anopridina |
-
-\+-------------------------+--------------------------+--------------+
-
-| piperidiltiambutene |1-(4,4-di(tiofen-2-il) but| |
-
-| |-3-en-2-il) piperidina | |
-
-\+-------------------------+--------------------------+--------------+
-
-| |amide dell'acido | |
-
-| |1-(3-ciano-3,3- | |
-
-| |difenilpropil)-4- | |
-
-| |(1-piperidin)piperidin- | |
-
-|Piritramide |4-carbossilico |pirinitramide |
-
-\+-------------------------+--------------------------+--------------+
-
-|Pirrolidide dell'acido | | |
-
-|(+) lisergico | | |
-
-\+-------------------------+--------------------------+--------------+
-
-|PMA (para- |para-metossi-alfa- | |
-
-|metossiamfetamina) |metilfeniletilamina | |
-
-\+-------------------------+--------------------------+--------------+
-
-|PMMA (para- |para-metossi-N,alfa- | |
-
-|metossiametamfetamina) |dimetilfeniletilamina | |
-
-\+-------------------------+--------------------------+--------------+
-
-| PPAP |1-fenil-N-propilpentan | |
-
-| |-2-amina | |
-
-\+-------------------------+--------------------------+--------------+
-
-|PRE-084 |(2-(morfolin-4-il)etil 1- | |
-
-| |fenilcicloesano-1- | |
-
-| |-carbossilato) | |
-
-\+-------------------------+--------------------------+--------------+
-
-| |1,3-dimetil-4-fenil-4- | |
-
-|Proeptazina |propionossiazacicloeptano |dimefeprimina |
-
-\+-------------------------+--------------------------+--------------+
-
-| |estere isopropilico | |
-
-| |dell'acido 1-metil- |ipropetidina; |
-
-| |4-fenilpiperidin- |gevelina; |
-
-|Properidina |4-carbossilico |isopedina |
-
-\+-------------------------+--------------------------+--------------+
-
-| |N-(1-metil-2- | |
-
-| |piperidinoetil)-N-2- | |
-
-|Propiram |piridil-propionamide | |
-
-\+-------------------------+--------------------------+--------------+
-
-|protonitazene |N,N-dietil-5-nitro-2 |proponita-|
-
-| |-\[(4-propossifenil) |zene |
-
-| |metil\]-1H-benzimida- | |
-
-| |zolo-1-etanammina | |
-
-\+-------------------------+--------------------------+--------------+
-
-| |diidrogeno fosfato del | |
-
-| |3-\[2-(dimetilamino) | |
-
-|Psilocibina |etil\]indol-4-olo |indocibina |
-
-\+-------------------------+--------------------------+--------------+
-
-| |3-\[2-(dimetilamino) | |
-
-|Psilocina |etil\]indol-4-olo |psilotsina |
-
-\+-------------------------+--------------------------+--------------+
-
-| PTI-3 |N-(«2-\[1-(5-fluropentil)- | |
-
-| |1H-indol-3-il\]-1,3-tiazol-| |
-
-| |4-il»metil)-2-metossi-N- | |
-
-| |metiletanamina | |
-
-\+-------------------------+--------------------------+--------------+
-
-| | |deossidiidro- |
-
-| |(±)-3-metossi-N- |tebacodina; |
-
-|Racemetorfano |metilmorfinano |metorfano |
-
-\+-------------------------+--------------------------+--------------+
-
-| |(±)-4-\[2-metil-4-ossi- | |
-
-| |3,3-difenil-4-(1- | |
-
-| |pirrolidinil)-butil\]- | |
-
-|Racemoramide |morfolina | |
-
-\+-------------------------+--------------------------+--------------+
-
-| |(±)-3-idrossi-N- | |
-
-|Racemorfano |metilmorfinano |metorfinano |
-
-\+-------------------------+--------------------------+--------------+
-
-|Remifentanil | | |
-
-\+-------------------------+--------------------------+--------------+
-
-|Rivea corymbosa semi | | |
-
-\+-------------------------+--------------------------+--------------+
-
-| Ru-28306 |N,N-dimetil-1,3,4,5- | |
-
-| |tetraidrobenzo\[cd\]indol-4 | |
-
-| |-amina | |
-
-\+-------------------------------------------------------------------+
-
-|Salvia divinorum pianta | | |
-
-\+-------------------------+--------------------------+--------------+
-
-|Salvinorina A | | |
-
-\+-------------------------+--------------------------+--------------+
-
-| SL-164 |5-cloro-3-(4-cloro-2-me- | |
-
-| |tilfenil)-2-metil-4(3H)- | |
-
-| |chinazolinone | |
-
-\+-------------------------+--------------------------+--------------+
-
-|Sufentanil | | |
-
-\+-------------------------+--------------------------+--------------+
-
-|TABERNANTHE IBOGA | | |
-
-| pianta | | |
-
-\+-------------------------+--------------------------+--------------+
-
-| |1-\[1-(2-tienil)cicloesil\] | |
-
-|TCP (tenociclidina) |piperidina | |
-
-\+-------------------------+--------------------------+--------------+
-
-| |6-acetossi-4,5-epossi- | |
-
-| |3-metossi-N-metil- |acetildiidro- |
-
-|Tebacone |morfin-6-ene |codeinone |
-
-\+-------------------------+--------------------------+--------------+
-
-| |6,7,8,14-tetradeidro- | |
-
-| |4,5alfa-epossi- | |
-
-| |3,6-dimetossi-17- | |
-
-|Tebaina |metilmorfinano |paramorfina |
-
-\+-------------------------+--------------------------+--------------+
-
-| Tetraidrofuranilfenta- |N-phenyl-N-\[1-(2-phenyle- |N-fenil-N-\[1- |
-
-|nil (THF-F) |thyl)piperidin-4-yl\]tetra-|(2-feniletil) |
-
-| |hydrofuran-2-carboxamide |piperidin-4- |
-
-| | |il\]tetraidro- |
-
-| | |furan-2-car- |
-
-| | |bossamide |
-
-\+-------------------------+--------------------------+--------------+
-
-| Tetrametilciclopropan- |N-phenyl-N-\[1-(2-phenyle- |N-fenil-N-\[1- |
-
-|fentanil |thyl)piperidin-4-yl\]-2,2, |(2-feniletil) |
-
-| |3,3-tetramethylcyclopropa-|piperidin-4- |
-
-| |ne-1-carboxamide |il\]-2,2,3,3- |
-
-| | |tetrametilci- |
-
-| | |clopropan-1- |
-
-| | |carbossamide |
-
-\+-------------------------+--------------------------+--------------+
-
-| Tianeptina |Acido 7-\[(3-cloro | |
-
-| |-6-metil-5,5- | |
-
-| |diossidodibenzo\[c,f\]\[1,2\] | |
-
-| |tiaezepin-11-il) | |
-
-| |amino\]eptanoico | |
-
-\+-------------------------+--------------------------+--------------+
-
-| Tiletamina |2-etilamino-2-(2-tienil) |2-ethylamino-2|
-
-| | -cicloesanone |-(2-thienyl) |
-
-| | |cyclohexanon |
-
-\+-------------------------------------------------------------------+
-
-| |(±)-etil-trans-2- | |
-
-| |(dimetilamino)-1-fenil- | |
-
-| |3-cicloesene-1- | |
-
-|Tilidina |carbossilato | |
-
-\+-------------------------+--------------------------+--------------+
-
-| Tiofenefentanil |N-(1-phenethylipiperidin- |N-(1-fenetil- |
-
-| |4-yl)-N-phenylthiophene-2-|piperidin-4- |
-
-| |carboxamide |il)-N-fenil- |
-
-| | |tiofene-2-car-|
-
-| | |bossamide |
-
-\+-------------------------+--------------------------+--------------+
-
-|TMA (3,4,5- |(±)-3,4,5-trimetossi-alfa-| |
-
-|trimetossiamfetamina) |metilfeniletilamina | |
-
-\+-------------------------+--------------------------+--------------+
-
-| |2,4,5- | |
-
-|TMA-2 |trimetossiamfetamina | |
-
-\+-------------------------+--------------------------+--------------+
-
-| |1,2,5-trimetil-4-fenil-4- |dimetilme- |
-
-|Trimeperidina |propionossipiperidina |peridina |
-
-\+-------------------------+--------------------------+--------------+
-
-| Troparil |metil 8-metil-3-fenil | |
-
-| |-8-azabiciclo \[3.2.1\] | |
-
-| |ottano-4-carbossilato | |
-
-\+-------------------------+--------------------------+--------------+
-
-| U-47700 |(2-(3,4-diclorofenil)-N- |(3,4-diclo- |
-
-| |\[(1R,2R)-2-(dimetilamino) |ro-N-\[(1R,2R)-|
-
-| |cicloesil\]-N-metilace- |2-(dimetilami-|
-
-| |tamide) |no)cycloexil\]-|
-
-| | |N-metilbenza- |
-
-| | |mide), |
-
-| | |(U-47,700) |
-
-\+-------------------------+--------------------------+--------------+
-
-| U-48800 |2-(2,4-diclorofenil)-N- | |
-
-| |(2-dimetilamino)cicloesil)| |
-
-| |-N-metilacetamide | |
-
-\+-------------------------------------------------------------------+
-
-| U-49900 |3.4-dicloro-N-\[2- | |
-
-| |(dietilamino)cicloesil\]- | |
-
-| |N-metilbenzamide | |
-
-\+-------------------------------------------------------------------+
-
-|UR-144 |\[(1-pentilidol-3-il)-(2,2,| |
-
-| |3,3-tetrametilciclopropil)| |
-
-| | metanone\] | |
-
-\+-------------------------+--------------------------+--------------+
-
-| Valerilfentanil | N-fenil-N-\[1- | |
-
-| | (2-feniletil)- | |
-
-| | 4-piperidinil\] | |
-
-| | pentanamide | |
-
-\+-------------------------+--------------------------+--------------+
-
-|W-18 | 4-Cloro-N-(1-\[2-(4-nitro-| |
-
-| |fenil)etil\]-piperidin-2- | MAB-CHMINACA |
-
-| |ilidene)benzenesulfona- | |
-
-| | mide | |
-
-\+-------------------------+--------------------------+--------------+
-
-| XLR-11 |(1-(5-fluoropentil)-1H- |(\[1-(5-fluoro-|
-
-| |indol-3-il)(2,2,3,3-tetra-|pentyl)-1H-in-|
-
-| |metilciclopropil)metanone)|dol-3-yl\](2,2,|
-
-| | |3,3-tetrame- |
-
-| | |thylcyclopro- |
-
-| | |pyl)methano- |
-
-| | |ne) |
-
-\+-------------------------+--------------------------+--------------+
-
-|Zipeprolo | | |
-
-\+-------------------------------------------------------------------+
+Qualsiasi forma stereoisomera delle sostanze iscritte nella presente tabella, in tutti i casi in cui possono esistere, salvo che ne sia fatta espressa eccezione. Gli esteri e gli eteri delle sostanze iscritte nella presente tabella, a meno che essi non figurino in altre tabelle, compresi i sali dei suddetti isomeri, esteri ed eteri in tutti i casi in cui questi possono esistere.
 
 Le preparazioni contenenti le sostanze di cui alla presente tabella, in conformita' alle modalita' di cui alla tabella dei medicinali.
 
@@ -4400,53 +2494,27 @@ Sono espressamente escluse dalla presente tabella le sostanze: Bupropione, Pirov
 
 Dalla presente tabella e' espressamente esclusa la norefedrina (fenilpropanolamina, Denominazione chimica: (±)-2-amino-1- fenilpropan-1-olo). Sono espressamente escluse dalla presente tabella le sostanze: Destrometortano, Destrorfano.
 
-qualsiasi monociclo, sostituito o meno nel monociclo;
+Le sostanze correlate al fentanil comprendono qualsiasi sostanza non altrimenti controllata in una tabella che e' strutturalmente correlata al fentanil mediante una o piu' delle seguenti modifiche: 1. sostituzione della porzione fenilica del gruppo fenetilico con qualsiasi monociclo, sostituito o meno nel monociclo; 2. sostituzione nel o sul gruppo fenetilico con gruppi alchilici, alchenilici, alcossilici, idrossilici, alogeni, aloalchilici, amminici o nitrici; 3. sostituzione in o sull'anello di piperidina con gruppi alchilici, alchenilici, alcossilici, esteri, eterei, idrossilici, alogeni, aloalchilici, amminici o nitrici; 4. sostituzione dell'anello di anilina con qualsiasi monociclo aromatico, sostituito o meno nel o sul monociclo aromatico; 5. sostituzione del gruppo N-propionile con un altro gruppo acile.
 
-| 2. sostituzione nel o sul gruppo fenetilico con gruppi alchilici,| |alchenilici, alcossilici, idrossilici, alogeni, aloalchilici,| |amminici o nitrici; | | 3. sostituzione in o sull'anello di piperidina con gruppi| |alchilici, alchenilici, alcossilici, esteri, eterei, idrossilici,| |alogeni, aloalchilici, amminici o nitrici; | | 4. sostituzione dell'anello di anilina con qualsiasi monociclo| |aromatico, sostituito o meno nel o sul monociclo aromatico; | | 5. sostituzione del gruppo N-propionile con un altro gruppo| |acile. |+-------------------------------------------------------------------+
+TABELLA II
 
-\---------------------------------------------------------------------
+SOSTANZE
 
-| TABELLA II |
+DENOMINAZIONE COMUNE
 
-\+-------------------------------------------------------------------+
+DENOMINAZIONE CHIMICA
 
-| |
+ALTRA DENOMINAZIONE
 
-|SOSTANZE |
+Cannabis (foglie e infiorescenza)
 
-| |
+Cannabis (olio)
 
-\+-------------------------------------------------------------------+
-
-| DENOMINAZIONE COMUNE | DENOMINAZIONE CHIMICA | ALTRA DENOMINAZIONE|
-
-\+----------------------+-----------------------+--------------------+
-
-|Cannabis | | |
-
-|(foglie e | | |
-
-|infiorescenza) | | |
-
-\+----------------------+-----------------------+--------------------+
-
-|Cannabis (olio) | | |
-
-\+----------------------+-----------------------+--------------------+
-
-|Cannabis (resina) | | |
-
-\+-------------------------------------------------------------------+
+Cannabis (resina)
 
 Le preparazioni contenenti le sostanze di cui alla presente tabella, in conformita' alle modalita' di cui alla tabella dei medicinali.
 
-\---------------------------------------------------------------------
-
-\---------------------------------------------------------------------
-
 TABELLA III
-
-\---------------------------------------------------------------------
 
 SOSTANZE
 
@@ -4474,17 +2542,9 @@ Secobarbital
 
 I sali delle sostanze di cui sopra, in tutti i casi in cui possono esistere.
 
-\---------------------------------------------------------------------
-
 Le preparazioni contenenti le sostanze di cui alla presente tabella, in conformita' alle modalita' di cui alla tabella dei medicinali.
 
-\---------------------------------------------------------------------
-
-\---------------------------------------------------------------------
-
 TABELLA IV
-
-\---------------------------------------------------------------------
 
 SOSTANZE
 
@@ -4610,13 +2670,7 @@ Flualprazolam
 
 Flubromazepam
 
-7-bromo-5-
-
-(2-fluorofenil) \-1,3-diidro-2H
-
-\-1,4-benzodia-
-
-zepin-2-one
+7-bromo-5- (2-fluorofenil) -1,3-diidro-2H -1,4-benzodia- zepin-2-one
 
 Fluclotizolam
 
@@ -4744,438 +2798,6 @@ Zopiclone
 
 I sali delle sostanze iscritte nella presente tabella in tutti i casi in cui questi possono esistere.
 
-\---------------------------------------------------------------------
-
 Le preparazioni contenenti le sostanze di cui alla presente tabella, in conformita' alle modalita' di cui alla tabella dei medicinali.
 
-\---------------------------------------------------------------------
-
 La sostanza Tramadolo e' stata esclusa dalla presente tabella ai sensi del DM 19/06/2006.
-
-\---------------------------------------------------------------------
-
-\--------------------------------------------------------------------
-
-| |
-
-| TABELLA MEDICINALI SEZIONE A |
-
-| |
-
-\--------------------------------------------------------------------
-
-| |
-
-| MEDICINALI E SOSTANZE ATTIVE AD USO FARMACEUTICO. |
-
-\--------------------------------------------------------------------
-
-|Medicinali soggetti a precrizione medica speciale: ricetta|
-
-|ministeriale a ricalco. I medicinali contrassegnati con (\*\*) sono|
-
-|inclusi nell'allegato III-bis, e usufruiscono delle modalita'|
-
-|prescrittive semplificate nella terapia del dolore. |
-
-\+------------------------------------------------------------------+
-
-| DENOMINAZIONE | | |
-
-| COMUNE |DENOMINAZIONE CHIMICA | ALTRA DENOMINAZIONE |
-
-\+-------------------+----------------------+-----------------------+
-
-| |estere acetico del 6- | |
-
-| |idrossi-3-metossi- | |
-
-| |N-metil-4,5- | |
-
-|Acetildiidrocodeina|epossimorfinano | |
-
-\+-------------------+----------------------+-----------------------+
-
-| |N-\[1-\[2-(4-etil- | |
-
-| |4,5-diidro-5-ossi- | |
-
-| |1H-tetrazol-1- | |
-
-| |il)etil\]-4- | |
-
-| |(metossimetil)-4- | |
-
-| |piperidinil\]-N- | |
-
-|Alfentanil |fenilpropanamide | |
-
-\+-------------------+----------------------+-----------------------+
-
-| |acido 5-etil-5-(3- | |
-
-| |metilbutil) |acido 5-etil-5- |
-
-|Amobarbital |barbiturico |isopentilbarbiturico |
-
-\+-------------------+----------------------+-----------------------+
-
-| |21-ciclopropil-7- | |
-
-| |alfa-\[(S)-1- | |
-
-| |idrossi-1,2,2- | |
-
-| |trimetilpropil\]-6,14- | |
-
-| |endo-etan-6,7,8,14- | |
-
-|Buprenorfina\*\* |tetraidrooripavina | |
-
-\+-------------------+----------------------+-----------------------+
-
-| |acido 5-(1- | |
-
-| |cicloesen-1-il)-5- |tetraidrofenobarbitale;|
-
-|Ciclobarbital |etilbarbiturico |tetraidrogardenale |
-
-\+-------------------+----------------------+-----------------------+
-
-|Codeina\*\* |3-O-metilmorfina | |
-
-\+-------------------+----------------------+-----------------------+
-
-| |(+)-4-\[2-metil-4- | |
-
-| |osso-3,3-difenil-4- | |
-
-| |(1- | |
-
-| |pirrolidinil)butil\]- | |
-
-|Destromoramide |morfolino | |
-
-\+-------------------+----------------------+-----------------------+
-
-| |estere etilico | |
-
-| |dell'acido 1-(3- | |
-
-| |ciano-3,3- | |
-
-| |difenilpropil)-4- | |
-
-| |fenilpiperidin-4- | |
-
-|Difenossilato |carbossilico | |
-
-\+-------------------+----------------------+-----------------------+
-
-| |acido 1-(3-ciano- | |
-
-| |3,3-difenilpropil)- | |
-
-|Difenossina |4-fenilisonipecotico | |
-
-\+-------------------+----------------------+-----------------------+
-
-| |3-metossi-4,5- | |
-
-| |epossi-6-idrossi- | |
-
-|Diidrocodeina\*\* |N-metilmorfinano | |
-
-\+-------------------+----------------------+-----------------------+
-
-| |4,4-difenil-6- | |
-
-|Dipipanone |piperidin-3-eptanone |fenilpiperone |
-
-\+-------------------+----------------------+-----------------------+
-
-| |acido 5-(1- | |
-
-| |cicloepten-1-il)-5- | |
-
-|Eptabarbital |etilbarbiturico | |
-
-\+-------------------+----------------------+-----------------------+
-
-|Etilmorfina |3-O-etilmorfina | |
-
-\+-------------------+----------------------+-----------------------+
-
-| |1-feniletil-4-N- | |
-
-| |propionilanilino- | |
-
-|Fentanil\*\* |piperidina | |
-
-\+-------------------+----------------------+-----------------------+
-
-| |5-(orto- | |
-
-| |fluorofenil)-1,3- | |
-
-| |diidro-1-metil-7- | |
-
-| |nitro-2H-1,4- | |
-
-|Flunitrazepam |benzodiazepin-2-one | |
-
-\+-------------------+----------------------+-----------------------+
-
-|Folcodina |morfoniletilmorfina |omocodeina |
-
-\+-------------------+----------------------+-----------------------+
-
-| |2-etil-2- | |
-
-|Glutetimide |fenilglutarimide | |
-
-\+-------------------+----------------------+-----------------------+
-
-| |3-metossi-4,5- | |
-
-| |epossi-6-ossi-N- | |
-
-|Idrocodone\*\* |metilmorfinano |diidrocodeinone |
-
-\+-------------------+----------------------+-----------------------+
-
-| |3-idrossi-N-metil- | |
-
-| |6-ossi-4,5- | |
-
-|Idromorfone\*\* |epossimorfinano |diidromorfinone |
-
-\+-------------------+----------------------+-----------------------+
-
-| |(±)-2-(2- | |
-
-| |clorofenil)-2- | |
-
-| |(metilamino) | |
-
-|Ketamina |cicloesanone | |
-
-\+-------------------+----------------------+-----------------------+
-
-| |(-)-3-idrossi-N- | |
-
-|Levorfanolo |metilmorfinano | |
-
-\+-------------------+----------------------+-----------------------+
-
-| |3-(orto- | |
-
-| |clorofenil)-2-metil- | |
-
-|Mecloqualone |4(3H)-chinazolinone | |
-
-\+-------------------+----------------------+-----------------------+
-
-| |6-dimetilamino-4,4- | |
-
-|Metadone\*\* |difenil-3-eptanone | |
-
-\+-------------------+----------------------+-----------------------+
-
-| |3-(2-metilfenil)-2- | |
-
-| |metil-4(3H)- | |
-
-|Metaqualone |chinazolinone | |
-
-\+-------------------+----------------------+-----------------------+
-
-| |estere metilico | |
-
-| |dell'acido 2-fenil- | |
-
-| |2-(2-piperidil)- | |
-
-|Metilfenidato |acetico |fenilidato |
-
-\+-------------------+----------------------+-----------------------+
-
-| |7,8-deidro-4,5- | |
-
-| |epossi-3,6-diidrossi- | |
-
-|Morfina\*\* |N-metilmorfinano | |
-
-\+-------------------+----------------------+-----------------------+
-
-| |17-idrossi-4- | |
-
-|Nandrolone |estren-3-one |19-nortestosterone |
-
-\+-------------------+----------------------+-----------------------+
-
-|Nicocodina |6-nicotinilcodeina | |
-
-\+-------------------+----------------------+-----------------------+
-
-| |6-nicotinildi- | |
-
-|Nicodicodina |idrocodeina |NDHC |
-
-\+-------------------+----------------------+-----------------------+
-
-|Norcodeina |N-demetilcodeina | |
-
-\+-------------------+----------------------+-----------------------+
-
-| |14-idrossidi- | |
-
-|Ossicodone\*\* |idrocodeinone | |
-
-\+-------------------+----------------------+-----------------------+
-
-| |14-idrossidi- | |
-
-|Ossimorfone\*\* |idromorfinone | |
-
-\+-------------------+----------------------+-----------------------+
-
-| Papaver | | |
-
-| somniferum L. | | |
-
-| tintura | | |
-
-\+-------------------+----------------------+-----------------------+
-
-| |acido 5-etil-5-(1- | |
-
-| |metilbutil) | |
-
-|Pentobarbital |barbiturico | |
-
-\+-------------------+----------------------+-----------------------+
-
-| |estere etilico | |
-
-| |dell'acido 1-metil- | |
-
-| |4-fenilpiperidin-4- | |
-
-|Petidina |carbossilico |meperidina |
-
-\+-------------------+----------------------+-----------------------+
-
-| phenibut |Acido | |
-
-| |4-amino-3-fenilbuta- | |
-
-| |noico | |
-
-\+-------------------+----------------------+-----------------------+
-
-| |N-(1-metil-2- | |
-
-| |piperidinoetil)-N-2- | |
-
-|Propiram |piridilpropionamide | |
-
-\+-------------------+----------------------+-----------------------+
-
-| |estere metilico | |
-
-| |dell'acido 1-(2- | |
-
-| |metossi carboniletil)-| |
-
-| |4- | |
-
-| |(fenilpropionilamino)-| |
-
-| |piperidin-4- | |
-
-|Remifentanil |carbossilico | |
-
-\+-------------------+----------------------+-----------------------+
-
-| |acido 5-allil-5-(1- | |
-
-| |metilbutil) | |
-
-|Secobarbital |barbiturico | |
-
-\+-------------------+----------------------+-----------------------+
-
-| |N-\[4-(metossimetil)- | |
-
-| |1-\[2-(2-tienil)- | |
-
-| |etil\]-4-piperidil\] | |
-
-|Sufentanil |propioanilide | |
-
-\+-------------------+----------------------+-----------------------+
-
-|Sufentanil (\*\*) | | |
-
-|limitatamente alle | | |
-
-|composizioni per | | |
-
-|somministrazioni ad| | |
-
-|uso sublinguale | | |
-
-\+-------------------+----------------------+-----------------------+
-
-| |3-\[(1R,2R)-3- | |
-
-| |(dimetilamino)-1- | |
-
-| |etil-2- | |
-
-|Tapentadolo\*\* |metilpropil\]fenolo | |
-
-\+-------------------+----------------------+-----------------------+
-
-| |6,7,8,14-tetradeidro- | |
-
-| |4,5alfa-epossi-3,6- | |
-
-| |dimetossi-17- | |
-
-|Tebaina |metilmorfinano |paramorfina |
-
-\+-------------------+----------------------+-----------------------+
-
-| Tiletamina |2-etilamino-2- |2-ethylamino-2- |
-
-| |(2-tienil)- |(2-thienyl) |
-
-| |cicloesanone |cyclohexanone |
-
-\+------------------------------------------------------------------+
-
-| |N-1-\[2-(2- | |
-
-| |tienil)etil\]-4- | |
-
-| |piperidil\] | |
-
-|Tiofentanil |propioanilide | |
-
-\+-------------------+----------------------+-----------------------+
-
-| |alfa-(alfa- | |
-
-| |metossibenzil)-4- | |
-
-| |(beta- | |
-
-| |metossifeniletil)-1- | |
-
-|Zipeprolo |piperazina etanolo | |
-
-\+-------------------+----------------------+-----------------------+
-
-Qualsiasi forma stereoisomera delle sostanze iscritte nella presente tabella, in tutti i casi in cui possono esistere, salvo che ne sia fatta espressa eccezione. Gli esteri e gli eteri delle sostanze iscritte nella presente tabella, a meno che essi non figurino in altre tabelle, in tutti i casi in cui questi possono esistere. I sali delle sostanze iscritte nella presente tabella, compresi i sali dei suddetti isomeri, esteri ed eteri in tutti i casi in cui questi possono esistere.
