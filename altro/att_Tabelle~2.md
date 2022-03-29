@@ -216,7 +216,9 @@ alfa-(alfa- metossibenzil)-4- (beta- metossifeniletil)-1- piperazina etanolo
 
 Qualsiasi forma stereoisomera delle sostanze iscritte nella presente tabella, in tutti i casi in cui possono esistere, salvo che ne sia fatta espressa eccezione. Gli esteri e gli eteri delle sostanze iscritte nella presente tabella, a meno che essi non figurino in altre tabelle, in tutti i casi in cui questi possono esistere. I sali delle sostanze iscritte nella presente tabella, compresi i sali dei suddetti isomeri, esteri ed eteri in tutti i casi in cui questi possono esistere.
 
-TABELLA MEDICINALI SEZIONE B MEDICINALI E SOSTANZE ATTIVE AD USO FARMACEUTICO
+TABELLA MEDICINALI SEZIONE B
+
+MEDICINALI E SOSTANZE ATTIVE AD USO FARMACEUTICO
 
 Medicinali soggetti a prescrizione medica da rinnovarsi volta per volta: ricetta non ripetibile.
 

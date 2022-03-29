@@ -48,17 +48,9 @@ Acrilfentanil
 
 2-APB
 
-1-(1-benzofuran-2-il)
+1-(1-benzofuran-2-il) propan-2-amina
 
-propan-2-amina
-
-2-(2-ami-
-
-nopropil)
-
-benzofura-
-
-no
+2-(2-ami- nopropil) benzofura- no
 
 2C-B
 
@@ -158,11 +150,7 @@ MXP
 
 2'-Me-PVP
 
-1-(2-metilfenil)-2-
-
-(pirrolidin-1-il)
-
-pentan-1-one
+1-(2-metilfenil)-2- (pirrolidin-1-il) pentan-1-one
 
 2-Me-α-PVP
 
@@ -232,15 +220,9 @@ N-(orto-metos- sibenzil)-3,4- dimetossimfe- tamina
 
 3-clorofenmetrazina
 
-2-(3-clorofenil) -3-
+2-(3-clorofenil) -3- metilmorfolina
 
-metilmorfolina
-
-3-CPM
-
-3-Cl-PM
-
-PAL-594
+3-CPM 3-Cl-PM PAL-594
 
 3-CMC
 
@@ -306,13 +288,9 @@ N-metil-1- (3-metilfenil)propan 2-ammina
 
 3-MMA
 
-3-metil-N-propil-
+3-metil-N-propil- catinone
 
-catinone
-
-2-(propilammino)-1-
-
-(3-metilfenil) \-1-propanone
+2-(propilammino)-1- (3-metilfenil) -1-propanone
 
 3-MPC
 
@@ -344,15 +322,9 @@ N-(2-(dimetilamino) cicloesil)-N-metilbenzo\[d\] \[1,3\]diossol-5- carbossamide
 
 3F-NEB
 
-2-(etilammino)-1-
+2-(etilammino)-1- (3-fluorofenil)bu- tan-1-one
 
-(3-fluorofenil)bu-
-
-tan-1-one
-
-3F-N-etil-
-
-bufedrone
+3F-N-etil- bufedrone
 
 3F-N-etilesedrone
 
@@ -386,17 +358,9 @@ O-Acetilpsi- locina
 
 4-APB
 
-1-(1-benzofuran-4-il)
+1-(1-benzofuran-4-il) propan-2-amina
 
-propan-2-amina
-
-4-(2-ami-
-
-nopropil)
-
-ben-
-
-zofurano
+4-(2-ami- nopropil) ben- zofurano
 
 4Br-MAR
 
@@ -830,13 +794,7 @@ N-\[(1S)-1-(aminocarbonil) -2-metilpropil\]-1-(cicloe- silmetil)-1H- indazol-3-c
 
 ADB-ESINACA
 
-N-(1-ammino-3,3-
-
-dimetil-1-ossobutan-2-
-
-il)-1-esil-1H-indazol-
-
-3-carbossamide
+N-(1-ammino-3,3- dimetil-1-ossobutan-2- il)-1-esil-1H-indazol- 3-carbossamide
 
 ADB-INACA
 
@@ -940,15 +898,9 @@ N-(1-\[1-metil- 2-(2-tienil)etil\]- 4-piperidil\]propioanilide
 
 alfa-PEP
 
-1-fenil-2-(pirrolidin-
+1-fenil-2-(pirrolidin- 1-il)eptan-1-one
 
-1-il)eptan-1-one
-
-PV-8
-
-alfa-PHPP
-
-α-PHPP
+PV-8 alfa-PHPP α-PHPP
 
 alfa-PHP
 
@@ -1041,6 +993,18 @@ APP-FUBINACA
 N-(1-amino-3-fenil-1-ossi- propan-2-il)-1-\[(4-fluoro- fenil)metil\]- 1H-indazol-3 -carbossamide
 
 Argyreia nervosa semi
+
+armalina
+
+armina
+
+Ayahuasca, estratto,
+
+macinato, polvere
+
+armalina, armina, DMT
+
+Banisteriopsis caapi
 
 BB-22
 
@@ -1460,27 +1424,9 @@ NEDPA
 
 efinazone
 
-2-etil-3-
+2-etil-3- fenilchinazolin-4(3H)- one
 
-fenilchinazolin-4(3H)-
-
-one
-
-2-etil-3-
-
-fenil-
-
-chinazolin
-
-\-4-one
-
-2-etil-3-
-
-fenil-
-
-4(3H)-chi-
-
-nazolinone
+2-etil-3- fenil- chinazolin -4-one 2-etil-3- fenil- 4(3H)-chi- nazolinone
 
 EPT
 
@@ -1532,29 +1478,9 @@ N- pirroli- dino etonita- zene
 
 etonitazene
 
-1-dietilaminoetil-2
+1-dietilaminoetil-2 -para- etossibenzil-5- nitrobenzimidazolo
 
-\-para- etossibenzil-5-
-
-nitrobenzimidazolo
-
-2-\[2-\[(4-
-
-etossife-
-
-nil)metil\]
-
-\-5-nitro-
-
-benzimida-
-
-zol-1-il\]
-
-\-N,N-die-
-
-tiletana-
-
-mina
+2-\[2-\[(4- etossife- nil)metil\] -5-nitro- benzimida- zol-1-il\] -N,N-die- tiletana- mina
 
 Etorfina
 
@@ -1696,17 +1622,9 @@ Idromorfone
 
 idrossietamina
 
-2-(etilammino)-2-(3-
+2-(etilammino)-2-(3- idrossifenil)- cicloesanone
 
-idrossifenil)-
-
-cicloesanone
-
-HXE
-
-3-HO-2-
-
-osso-PCE
+HXE 3-HO-2- osso-PCE
 
 Idrossipetidina
 
@@ -2344,6 +2262,8 @@ Psilocina
 
 psilotsina
 
+Psychotria viridis
+
 PTI-3
 
 N-(«2-\[1-(5-fluropentil)- 1H-indol-3-il\]-1,3-tiazol- 4-il»metil)-2-metossi-N- metiletanamina
@@ -2496,6 +2416,14 @@ Dalla presente tabella e' espressamente esclusa la norefedrina (fenilpropanolami
 
 Le sostanze correlate al fentanil comprendono qualsiasi sostanza non altrimenti controllata in una tabella che e' strutturalmente correlata al fentanil mediante una o piu' delle seguenti modifiche: 1. sostituzione della porzione fenilica del gruppo fenetilico con qualsiasi monociclo, sostituito o meno nel monociclo; 2. sostituzione nel o sul gruppo fenetilico con gruppi alchilici, alchenilici, alcossilici, idrossilici, alogeni, aloalchilici, amminici o nitrici; 3. sostituzione in o sull'anello di piperidina con gruppi alchilici, alchenilici, alcossilici, esteri, eterei, idrossilici, alogeni, aloalchilici, amminici o nitrici; 4. sostituzione dell'anello di anilina con qualsiasi monociclo aromatico, sostituito o meno nel o sul monociclo aromatico; 5. sostituzione del gruppo N-propionile con un altro gruppo acile.
 
+L'Ayahuasca puo' essere costituita da un estratto, da un
+
+macinato, o da polvere, ottenuto principalmente dalle piante
+
+Banisteriopsis caapi, Psychotria viridis, contenente DMT e uno
+
+o entrambi dei seguenti componenti attivi: armalina, armina
+
 TABELLA II
 
 SOSTANZE
@@ -2548,256 +2476,546 @@ TABELLA IV
 
 SOSTANZE
 
-DENOMINAZIONE COMUNE
+\+------------------------------+--------------------+---------------+
 
-DENOMINAZIONE CHIMICA
+| | DENOMINAZIONE | ALTRA |
 
-ALTRA DENOMINAZIONE
+| DENOMINAZIONE COMUNE | CHIMICA | DENOMINAZIONE |
 
-Acido 5-etil-5-crotilbarbiturico
+\+------------------------------+--------------------+---------------+
 
-Acido gamma-idrossibutirrico
+|Acido | | |
 
-GHB oxibato
+|5-etil-5-crotilbarbiturico | | |
 
-Alazepam
+\+------------------------------+--------------------+---------------+
 
-Allobarbital
+|Acido gamma-idrossibutirrico | |GHB oxibato |
 
-Alossazolam
+\+------------------------------+--------------------+---------------+
 
-Alprazolam
+|Alazepam | | |
 
-Amineptina
+\+------------------------------+--------------------+---------------+
 
-Aprobarbital
+|Allobarbital | | |
 
-Barbexaclone
+\+------------------------------+--------------------+---------------+
 
-Barbital
+|Alossazolam | | |
 
-bentazepam
+\+------------------------------+--------------------+---------------+
 
-5-fenil-1,3,6,7,8,9 -esaidro-2H-\[1\]ben zotieno\[2,3-e\]\[1,4\] diazepin-2-on
+|Alprazolam | | |
 
-Benzfetamina
+\+------------------------------+--------------------+---------------+
 
-Brallobarbital
+|Amineptina | | |
 
-Bromazepam
+\+------------------------------+--------------------+---------------+
 
-Bromazolam
+|Aprobarbital | | |
 
-8-bromo-1-metil-6 -fenil-4H-\[1,2,4\] triazolo\[4,3-a\]\[1,4\] benzodiazepina
+\+------------------------------+--------------------+---------------+
 
-Brotizolam
+|Barbexaclone | | |
 
-Buprenorfina
+\+------------------------------+--------------------+---------------+
 
-Butalbital
+|Barbital | | |
 
-Butallilonal
+\+------------------------------+--------------------+---------------+
 
-Butobarbital
+| bentazepam |5-fenil-1,3,6,7,8,9 | |
 
-Butorfanolo
+| |-esaidro-2H-\[1\]ben | |
 
-Camazepam
+| |zotieno\[2,3-e\]\[1,4\] | |
 
-cinazepam
+| |diazepin-2-on | |
 
-acido4-\[\[7-bromo-5- (2-clorofenil)-2- osso-1,3-diidro-1,4- benzodiazepina-3-il\] ossi\]-4-osso-butano- ico
+\+------------------------------+--------------------+---------------+
 
-BD-798
+|Benzfetamina | | |
 
-Clobazam
+\+------------------------------+--------------------+---------------+
 
-Clobromazolam
+|Brallobarbital | | |
 
-8-bromo-6- (2-clorofenil) -1-metil-4H- \[1,2,4\]triazolo \[4,3-a\]\[1,4\] benzodiazepina
+\+------------------------------+--------------------+---------------+
 
-Clonazepam
+|Bromazepam | | |
 
-Clonazolam
+\+------------------------------+--------------------+---------------+
 
-6-(2-clorofenil) -1-metil-8-nitro-4H \[1,2,4\]triazolo \[4,3-a\]\[1,4\]benzodia zepina
+| Bromazolam | 8-bromo-1-metil-6 | |
 
-Clonitra- zolam
+| |-fenil-4H-\[1,2,4\] | |
 
-Clorazepato
+| |triazolo\[4,3-a\]\[1,4\]| |
 
-Clordemetildiazepam
+| |benzodiazepina | |
 
-Delorazepam
+\+------------------------------+--------------------+---------------+
 
-4-clorodiazepam
+|Brotizolam | | |
 
-7-cloro-5- (4-clorofenil)-1- metil-3H-1,4- benzodiazepin-2-one
+\+------------------------------+--------------------+---------------+
 
-Clordiazepossido
+|Buprenorfina | | |
 
-Clossazolam
+\+------------------------------+--------------------+---------------+
 
-Clotiazepam
+|Butalbital | | |
 
-Destropropossifene
+\+------------------------------+--------------------+---------------+
 
-Diazepam
+|Butallilonal | | |
 
-diclazepam
+\+------------------------------+--------------------+---------------+
 
-Estazolam
+|Butobarbital | | |
 
-Etclorvinolo
+\+------------------------------+--------------------+---------------+
 
-Etifossina
+|Butorfanolo | | |
 
-Etil loflazepato
+\+------------------------------+--------------------+---------------+
 
-Etinamato
+|Camazepam | | |
 
-Fenazepam
+\+------------------------------+--------------------+---------------+
 
-Fencamfamina
+| cinazepam |acido4-\[\[7-bromo-5- |BD-798 |
 
-Fenobarbital
+| |(2-clorofenil)-2- | |
 
-Fenproporex
+| |osso-1,3-diidro-1,4-| |
 
-Flualprazolam
+| |benzodiazepina-3-il\]| |
 
-8-cloro-6- (2-fluorofenil)-1 -metil-4H-\[1,2,4\] triazolo\[4,3-a\] \[1,4\] benzodiazepina
+| |ossi\]-4-osso-butano-| |
 
-Flubromazepam
+| |ico | |
 
-7-bromo-5- (2-fluorofenil) -1,3-diidro-2H -1,4-benzodia- zepin-2-one
+\+------------------------------+--------------------+---------------+
 
-Fluclotizolam
+|Clobazam | | |
 
-2-cloro-4- (2-fluorofenil) -9-metil-6H-tieno \[3,2-f\]\[1,2,4\] triazolo \[4,3-a\] \[1,4\] diazepina
+\+------------------------------+--------------------+---------------+
 
-Fludiazepam
+|Clobromazolam |8-bromo-6- | |
 
-Flunitrazepam
+| |(2-clorofenil) | |
 
-Flunitrazolam
+| |-1-metil-4H- | |
 
-6-(2-fluorofenil) -1-metil-8-nitro-4H- \[1,2,4\]triazolo \[4,3-a\]\[1,4\] benzodiazepina
+| |\[1,2,4\]triazolo | |
 
-Flurazepam
+| |\[4,3-a\]\[1,4\] | |
 
-fonazepam
+| |benzodiazepina | |
 
-(5-(2-fluorofenil)- 1,3-diidro-7-nitro- 2H-1,4-benzodiaze- pin-2-one)
+\+------------------------------+--------------------+---------------+
 
-(Desmethylflu- nitrazepam)
+|Clonazepam | | |
 
-Gamma-butirrolattone (GBL)
+\+------------------------------+--------------------+---------------+
 
-Ketazolam
+| Clonazolam | 6-(2-clorofenil) | Clonitra- |
 
-Lefetamina (SPA)
+| |-1-metil-8-nitro-4H |zolam |
 
-Loprazolam
+| |\[1,2,4\]triazolo | |
 
-Lorazepam
+| |\[4,3-a\]\[1,4\]benzodia| |
 
-Lormetazepam
+| |zepina | |
 
-N-metil-lorazepam
+\+------------------------------+--------------------+---------------+
 
-Meclofenossato
+|Clorazepato | | |
 
-Medazepam
+\+------------------------------+--------------------+---------------+
 
-Mefenorex
+|Clordemetildiazepam | |Delorazepam |
 
-Metarbital
+\+------------------------------+--------------------+---------------+
 
-Metil clonazepam
+|4-clorodiazepam |7-cloro-5- | |
 
-5-(2-clorofenil)-1 metil-7-nitro-3H -1,4-benzodiazepin -2-one
+| |(4-clorofenil)-1- | |
 
-Metilfenidato
+| |metil-3H-1,4- | |
 
-Metilfenobarbital
+| |benzodiazepin-2-one | |
 
-metilmorfonato
+\+------------------------------+--------------------+---------------+
 
-(metil2-(morfolin- -3-il)-2-fenila- cetato)
+|Clordiazepossido | | |
 
-(methyl2-mor- pholin-3-yl-2- phenylacetate), (metilmorfena- to)
+\+------------------------------+--------------------+---------------+
 
-Metilossazepam
+|Clossazolam | | |
 
-Metiprilone
+\+------------------------------+--------------------+---------------+
 
-Midazolam
+|Clotiazepam | | |
 
-nalbufina
+\+------------------------------+--------------------+---------------+
 
-Nimetazepam
+|Destropropossifene | | |
 
-Nitrazepam
+\+------------------------------+--------------------+---------------+
 
-Nordazepam
+|Diazepam | | |
 
-Desmetildiazepam
+\+------------------------------+--------------------+---------------+
 
-Ossazepam
+|diclazepam | | |
 
-Ossazolam
+\+------------------------------+--------------------+---------------+
 
-Pemolina
+|Estazolam | | |
 
-Pentazocina
+\+------------------------------+--------------------+---------------+
 
-Pinazepam
+|Etclorvinolo | | |
 
-Pipradrolo
+\+------------------------------+--------------------+---------------+
 
-Pirovalerone
+|Etifossina | | |
 
-Prazepam
+\+------------------------------+--------------------+---------------+
 
-Prolintano
+|Etil loflazepato | | |
 
-Propilesedrina
+\+------------------------------+--------------------+---------------+
 
-Quazepam
+|Etinamato | | |
 
-Ro 07-4065
+\+------------------------------+--------------------+---------------+
 
-7-cloro-5- (2,6-difluorofenil)- 1-metil-3H-1,4- benzodiazepin-2-one
+|Fenazepam | | |
 
-Secbutabarbital
+\+------------------------------+--------------------+---------------+
 
-Temazepam
+|Fencamfamina | | |
 
-Tetrabramato (associazione molecolare di fenobarbital, febarbamato e diferbarbamato)
+\+------------------------------+--------------------+---------------+
 
-Tetrazepam
+|Fenobarbital | | |
 
-Tionordazepam
+\+------------------------------+--------------------+---------------+
 
-7-cloro-5-fenil-1,3 -diidro-2H-1,4- benzodiazepin-2- tione
+|Fenproporex | | |
 
-Tofisopam
+\+------------------------------+--------------------+---------------+
 
-1-(3,4-dimetos- sifenil)-5-etil-7,8 -dimetossi -4-metil-5H-2,3 -benzodiazepina
+| Flualprazolam |8-cloro-6- | |
 
-Triazolam
+| |(2-fluorofenil)-1 | |
 
-Vinilbital
+| |-metil-4H-\[1,2,4\] | |
 
-Zaleplon
+| |triazolo\[4,3-a\] | |
 
-Zolpidem
+| |\[1,4\] | |
 
-Zopiclone
+| |benzodiazepina | |
 
-I sali delle sostanze iscritte nella presente tabella in tutti i casi in cui questi possono esistere.
+\+------------------------------+--------------------+---------------+
 
-Le preparazioni contenenti le sostanze di cui alla presente tabella, in conformita' alle modalita' di cui alla tabella dei medicinali.
+|Flubromazepam |7-bromo-5- | |
 
-La sostanza Tramadolo e' stata esclusa dalla presente tabella ai sensi del DM 19/06/2006.
+| |(2-fluorofenil) | |
+
+| |-1,3-diidro-2H | |
+
+| |-1,4-benzodia- | |
+
+| |zepin-2-one | |
+
+\+------------------------------+--------------------+---------------+
+
+| Fluclotizolam | 2-cloro-4- | |
+
+| |(2-fluorofenil) | |
+
+| |-9-metil-6H-tieno | |
+
+| |\[3,2-f\]\[1,2,4\] | |
+
+| |triazolo \[4,3-a\] | |
+
+| |\[1,4\] diazepina | |
+
+\+------------------------------+--------------------+---------------+
+
+|Fludiazepam | | |
+
+\+------------------------------+--------------------+---------------+
+
+|Flunitrazepam | | |
+
+\+------------------------------+--------------------+---------------+
+
+| Flunitrazolam | 6-(2-fluorofenil) | |
+
+| |-1-metil-8-nitro-4H-| |
+
+| |\[1,2,4\]triazolo | |
+
+| |\[4,3-a\]\[1,4\] | |
+
+| |benzodiazepina | |
+
+\+------------------------------+--------------------+---------------+
+
+|Flurazepam | | |
+
+\+------------------------------+--------------------+---------------+
+
+| fonazepam |(5-(2-fluorofenil)- | |
+
+| |1,3-diidro-7-nitro- | |
+
+| |2H-1,4-benzodiaze- |(Desmethylflu- |
+
+| |pin-2-one) |nitrazepam) |
+
+\+------------------------------+--------------------+---------------+
+
+|Gamma-butirrolattone (GBL) | | |
+
+\+------------------------------+--------------------+---------------+
+
+|Ketazolam | | |
+
+\+------------------------------+--------------------+---------------+
+
+|Lefetamina (SPA) | | |
+
+\+------------------------------+--------------------+---------------+
+
+|Loprazolam | | |
+
+\+------------------------------+--------------------+---------------+
+
+|Lorazepam | | |
+
+\+------------------------------+--------------------+---------------+
+
+|Lormetazepam |N-metil-lorazepam | |
+
+\+------------------------------+--------------------+---------------+
+
+|Meclofenossato | | |
+
+\+------------------------------+--------------------+---------------+
+
+|Medazepam | | |
+
+\+------------------------------+--------------------+---------------+
+
+|Mefenorex | | |
+
+\+------------------------------+--------------------+---------------+
+
+|Metarbital | | |
+
+\+------------------------------+--------------------+---------------+
+
+| Metil clonazepam | 5-(2-clorofenil)-1 | |
+
+| |metil-7-nitro-3H | |
+
+| |-1,4-benzodiazepin | |
+
+| |-2-one | |
+
+\+------------------------------+--------------------+---------------+
+
+|Metilfenidato | | |
+
+\+------------------------------+--------------------+---------------+
+
+|Metilfenobarbital | | |
+
+\+------------------------------+--------------------+---------------+
+
+|metilmorfonato |(metil2-(morfolin- |(methyl2-mor- |
+
+| |-3-il)-2-fenila- |pholin-3-yl-2- |
+
+| |cetato) |phenylacetate),|
+
+| | |(metilmorfena- |
+
+| | |to) |
+
+\+------------------------------+--------------------+---------------+
+
+|Metilossazepam | | |
+
+\+------------------------------+--------------------+---------------+
+
+|Metiprilone | | |
+
+\+------------------------------+--------------------+---------------+
+
+|Midazolam | | |
+
+\+------------------------------+--------------------+---------------+
+
+| nalbufina | | |
+
+\+------------------------------+--------------------+---------------+
+
+|Nimetazepam | | |
+
+\+------------------------------+--------------------+---------------+
+
+|Nitrazepam | | |
+
+\+------------------------------+--------------------+---------------+
+
+|Nordazepam |Desmetildiazepam | |
+
+\+------------------------------+--------------------+---------------+
+
+|Ossazepam | | |
+
+\+------------------------------+--------------------+---------------+
+
+|Ossazolam | | |
+
+\+------------------------------+--------------------+---------------+
+
+|Pemolina | | |
+
+\+------------------------------+--------------------+---------------+
+
+|Pentazocina | | |
+
+\+------------------------------+--------------------+---------------+
+
+|Pinazepam | | |
+
+\+------------------------------+--------------------+---------------+
+
+|Pipradrolo | | |
+
+\+------------------------------+--------------------+---------------+
+
+|Pirovalerone | | |
+
+\+------------------------------+--------------------+---------------+
+
+|Prazepam | | |
+
+\+------------------------------+--------------------+---------------+
+
+|Prolintano | | |
+
+\+------------------------------+--------------------+---------------+
+
+|Propilesedrina | | |
+
+\+------------------------------+--------------------+---------------+
+
+|Quazepam | | |
+
+\+------------------------------+--------------------+---------------+
+
+| Ro 07-4065 |7-cloro-5- | |
+
+| |(2,6-difluorofenil)-| |
+
+| |1-metil-3H-1,4- | |
+
+| |benzodiazepin-2-one | |
+
+\+------------------------------+--------------------+---------------+
+
+|Secbutabarbital | | |
+
+\+------------------------------+--------------------+---------------+
+
+|Temazepam | | |
+
+\+------------------------------+--------------------+---------------+
+
+|Tetrabramato (associazione | | |
+
+|molecolare di fenobarbital, | | |
+
+|febarbamato e diferbarbamato) | | |
+
+\+------------------------------+--------------------+---------------+
+
+|Tetrazepam | | |
+
+\+------------------------------+--------------------+---------------+
+
+| Tionordazepam | 7-cloro-5-fenil-1,3| |
+
+| |-diidro-2H-1,4- | |
+
+| |benzodiazepin-2- | |
+
+| |tione | |
+
+\+------------------------------+--------------------+---------------+
+
+| Tofisopam |1-(3,4-dimetos- | |
+
+| |sifenil)-5-etil-7,8 | |
+
+| |-dimetossi | |
+
+| |-4-metil-5H-2,3 | |
+
+| |-benzodiazepina | |
+
+\+------------------------------+--------------------+---------------+
+
+|Triazolam | | |
+
+\+------------------------------+--------------------+---------------+
+
+|Vinilbital | | |
+
+\+------------------------------+--------------------+---------------+
+
+|Zaleplon | | |
+
+\+------------------------------+--------------------+---------------+
+
+|Zolpidem | | |
+
+\+------------------------------+--------------------+---------------+
+
+|Zopiclone | | |
+
+\+------------------------------+--------------------+---------------+
+
+\+---------------------------------------------------------------------+
+
+|I sali delle sostanze iscritte nella presente tabella in tutti i casi|
+
+|in cui questi possono esistere. |
+
+\+---------------------------------------------------------------------+
+
+|Le preparazioni contenenti le sostanze di cui alla presente tabella,|
+
+|in conformita' alle modalita' di cui alla tabella dei medicinali. |
+
+\+---------------------------------------------------------------------+
+
+|La sostanza Tramadolo e' stata esclusa dalla presente tabella ai|
+
+|sensi del DM 19/06/2006. |
+
+\+---------------------------------------------------------------------+
