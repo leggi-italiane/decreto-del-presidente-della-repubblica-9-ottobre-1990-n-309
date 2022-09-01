@@ -540,9 +540,7 @@ FENOBARBITAL
 
 PENTAZOCINA
 
-TABELLA MEDICINALI SEZIONE D
-
-MEDICINALI E SOSTANZE ATTIVE AD USO FARMACEUTICO.
+TABELLA MEDICINALI SEZIONE D MEDICINALI E SOSTANZE ATTIVE AD USO FARMACEUTICO.
 
 Medicinali soggetti a prescrizione medica da rinnovarsi volta per volta: ricetta non ripetibile. I medicinali contrassegnati con (\*\*) sono inclusi nell'allegato III-bis, e usufruiscono delle modalita' prescrittive semplificate nella terapia del dolore.
 
