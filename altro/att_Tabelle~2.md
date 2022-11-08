@@ -210,6 +210,8 @@ Tiofentanil
 
 N-1-\[2-(2- tienil)etil\]-4- piperidil\] propioanilide
 
+Tramadolo\*\*
+
 Zipeprolo
 
 alfa-(alfa- metossibenzil)-4- (beta- metossifeniletil)-1- piperazina etanolo
@@ -540,7 +542,9 @@ FENOBARBITAL
 
 PENTAZOCINA
 
-TABELLA MEDICINALI SEZIONE D MEDICINALI E SOSTANZE ATTIVE AD USO FARMACEUTICO.
+TABELLA MEDICINALI SEZIONE D
+
+MEDICINALI E SOSTANZE ATTIVE AD USO FARMACEUTICO.
 
 Medicinali soggetti a prescrizione medica da rinnovarsi volta per volta: ricetta non ripetibile. I medicinali contrassegnati con (\*\*) sono inclusi nell'allegato III-bis, e usufruiscono delle modalita' prescrittive semplificate nella terapia del dolore.
 
@@ -548,7 +552,7 @@ COMPOSIZIONI per somministrazioni ad uso diverso da quello parenterale, contenen
 
 COMPOSIZIONI per somministrazioni ad uso diverso da quello parenterale contenenti codeina\*\* o diidrocodeina\*\* in quantita', espressa in base anidra, superiore a 10 mg per unita' di somministrazione o in quantita' percentuale, espressa in base anidra, superiore all'1% p/v (peso/volume) della soluzione multidose; composizioni per somministrazione rettale contenenti codeina\*\*, diidrocodeina\*\* e loro sali in quantita', espressa in base anidra, superiore a 20 mg per unita' di somministrazione;
 
-COMPOSIZIONI per somministrazioni ad uso diverso da quello parenterale contenenti fentanil\*\*, idrocodone\*\*, idromorfone\*\*, morfina\*\*, ossicodone\*\*, ossimorfone\*\*, tapentadolo\*\*
+COMPOSIZIONI per somministrazioni ad uso diverso da quello parenterale contenenti fentanil\*\*, idrocodone\*\*, idromorfone\*\*, morfina\*\*, ossicodone\*\*, ossimorfone\*\*, tapentadolo\*\*, Tramadolo\*\*
 
 COMPOSIZIONI per somministrazioni ad uso transdermico contenenti buprenorfina\*\*;
 

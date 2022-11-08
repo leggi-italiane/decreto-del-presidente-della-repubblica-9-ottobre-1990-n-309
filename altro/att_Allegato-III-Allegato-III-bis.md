@@ -27,3 +27,5 @@ Ossimorfone
 Sufentanil per somministrazione ad uso sublinguale
 
 Tapentadolo
+
+Tramadolo
