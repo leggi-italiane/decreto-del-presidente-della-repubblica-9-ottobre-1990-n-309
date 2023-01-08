@@ -1,4 +1,286 @@
-## TABELLA MEDICINALI SEZIONE A
+## TABELLA IV
+
+SOSTANZE
+
+DENOMINAZIONE COMUNE
+
+DENOMINAZIONE CHIMICA
+
+ALTRA DENOMINAZIONE
+
+Acido 5-etil-5-crotilbarbiturico
+
+Acido gamma-idrossibutirrico
+
+GHB oxibato
+
+Alazepam
+
+Allobarbital
+
+Alossazolam
+
+Alprazolam
+
+Amineptina
+
+Aprobarbital
+
+Barbexaclone
+
+Barbital
+
+bentazepam
+
+5-fenil-1,3,6,7,8,9 -esaidro-2H-\[1\]ben zotieno\[2,3-e\]\[1,4\] diazepin-2-on
+
+Benzfetamina
+
+Brallobarbital
+
+bretazenil
+
+1,1-dimetiletil8- bromo-11,12,13,13a- tetraidro-9-osso-9H- imidazo\[1,5-a\] pirrolo\[2,1-c\]\[1,4\] benzodiazepina-1- carbossilato
+
+Ro 16-6028 bretazenilum
+
+Bromazepam
+
+Bromazolam
+
+8-bromo-1-metil-6 -fenil-4H-\[1,2,4\] triazolo\[4,3-a\]\[1,4\] benzodiazepina
+
+Brotizolam
+
+Buprenorfina
+
+Butalbital
+
+Butallilonal
+
+Butobarbital
+
+Butorfanolo
+
+Camazepam
+
+cinazepam
+
+acido4-\[\[7-bromo-5- (2-clorofenil)-2- osso-1,3-diidro-1,4- benzodiazepina-3-il\] ossi\]-4-osso-butano- ico
+
+BD-798
+
+Clobazam
+
+Clobromazolam
+
+8-bromo-6- (2-clorofenil) -1-metil-4H- \[1,2,4\]triazolo \[4,3-a\]\[1,4\] benzodiazepina
+
+Clonazepam
+
+Clonazolam
+
+6-(2-clorofenil) -1-metil-8-nitro-4H \[1,2,4\]triazolo \[4,3-a\]\[1,4\]benzodia zepina
+
+Clonitra- zolam
+
+Clorazepato
+
+Clordemetildiazepam
+
+Delorazepam
+
+4-clorodiazepam
+
+7-cloro-5- (4-clorofenil)-1- metil-3H-1,4- benzodiazepin-2-one
+
+Clordiazepossido
+
+Clossazolam
+
+Clotiazepam
+
+descloroclotizolam
+
+2-cloro-9-metil-4- fenil-6H-tieno \[3,2-f\]\[1,2,4\] triazolo\[4,3-a\]\[1,4\] diazepina
+
+clotizolam-2
+
+Destropropossifene
+
+Diazepam
+
+diclazepam
+
+Estazolam
+
+Etclorvinolo
+
+Etifossina
+
+Etil loflazepato
+
+Etinamato
+
+Fenazepam
+
+Fencamfamina
+
+Fenobarbital
+
+fenozolone
+
+2-(etilammino)-5- fenil-4(5H)- ossazolone
+
+2-etilammino-5- fenil-1,3- ossazol-4-one 2-(etilammino)- 4-osso-5-fenil- ?2-ossazolina 2-(etilammino)- 4-osso-5-fenil- 2-ossazolina LD 3394 Ordinator
+
+Fenproporex
+
+Flualprazolam
+
+8-cloro-6- (2-fluorofenil)-1 -metil-4H-\[1,2,4\] triazolo\[4,3-a\] \[1,4\] benzodiazepina
+
+Flubromazepam
+
+7-bromo-5- (2-fluorofenil) -1,3-diidro-2H -1,4-benzodia- zepin-2-one
+
+flubrotizolam
+
+2-bromo-4- (2-fluorofenil)-9- metil-6H-tieno \[3,2-f\]\[1,2,4\] triazolo\[4,3-a\]\[1,4\] diazepina
+
+4-bromo-7-(2- fluorofenil)- 13-metil-3-tia -1,8,11,12 -tetrazatri ciclo \[8.3.0.02 ,6\]trideca-2(6) ,4,7,10,12- pentene 8-bromo-6-(o- fluorofenil)-1- metil-4H-s- triazolo(3,4c) tieno(2,3e)-1,4 -diazepina
+
+Fluclotizolam
+
+2-cloro-4- (2-fluorofenil) -9-metil-6H-tieno \[3,2-f\]\[1,2,4\] triazolo \[4,3-a\] \[1,4\] diazepina
+
+Fludiazepam
+
+Flunitrazepam
+
+Flunitrazolam
+
+6-(2-fluorofenil) -1-metil-8-nitro-4H- \[1,2,4\]triazolo \[4,3-a\]\[1,4\] benzodiazepina
+
+Flurazepam
+
+fonazepam
+
+(5-(2-fluorofenil)- 1,3-diidro-7-nitro- 2H-1,4-benzodiaze- pin-2-one)
+
+(Desmethylflu- nitrazepam)
+
+Gamma-butirrolattone (GBL)
+
+Ketazolam
+
+Lefetamina (SPA)
+
+Loprazolam
+
+Lorazepam
+
+Lormetazepam
+
+N-metil-lorazepam
+
+Meclofenossato
+
+Medazepam
+
+Mefenorex
+
+Metarbital
+
+Metil clonazepam
+
+5-(2-clorofenil)-1 metil-7-nitro-3H -1,4-benzodiazepin -2-one
+
+Metilfenidato
+
+Metilfenobarbital
+
+metilmorfonato
+
+(metil2-(morfolin- -3-il)-2-fenila- cetato)
+
+(methyl2-mor- pholin-3-yl-2- phenylacetate), (metilmorfena- to)
+
+Metilossazepam
+
+Metiprilone
+
+Midazolam
+
+nalbufina
+
+Nimetazepam
+
+Nitrazepam
+
+Nordazepam
+
+Desmetildiazepam
+
+Ossazepam
+
+Ossazolam
+
+Pemolina
+
+Pentazocina
+
+Pinazepam
+
+Pipradrolo
+
+Pirovalerone
+
+Prazepam
+
+Prolintano
+
+Propilesedrina
+
+Quazepam
+
+Ro 07-4065
+
+7-cloro-5- (2,6-difluorofenil)- 1-metil-3H-1,4- benzodiazepin-2-one
+
+Secbutabarbital
+
+Temazepam
+
+Tetrabramato (associazione molecolare di fenobarbital, febarbamato e diferbarbamato)
+
+Tetrazepam
+
+Tionordazepam
+
+7-cloro-5-fenil-1,3 -diidro-2H-1,4- benzodiazepin-2- tione
+
+Tofisopam
+
+1-(3,4-dimetos- sifenil)-5-etil-7,8 -dimetossi -4-metil-5H-2,3 -benzodiazepina
+
+Triazolam
+
+Vinilbital
+
+Zaleplon
+
+Zolpidem
+
+Zopiclone
+
+I sali delle sostanze iscritte nella presente tabella in tutti i casi in cui questi possono esistere.
+
+Le preparazioni contenenti le sostanze di cui alla presente tabella, in conformita' alle modalita' di cui alla tabella dei medicinali.
+
+La sostanza Tramadolo e' stata esclusa dalla presente tabella ai sensi del DM 19/06/2006.
+
+TABELLA MEDICINALI SEZIONE A
 
 MEDICINALI E SOSTANZE ATTIVE AD USO FARMACEUTICO.
 
