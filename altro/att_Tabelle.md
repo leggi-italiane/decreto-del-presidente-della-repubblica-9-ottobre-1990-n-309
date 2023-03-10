@@ -158,7 +158,7 @@ MXP
 
 1-(2-metilfenil)-2- (pirrolidin-1-il) pentan-1-one
 
-2-Me-α-PVP
+2-Me-?-PVP
 
 2-Metilamfetamina
 
@@ -211,6 +211,12 @@ MXP
 1-(3,4-Dimetossifenil)-N- \[(2-metossifenil)metil\] propan-2-amina
 
 N-(orto-metos- sibenzil)-3,4- dimetossimfe- tamina
+
+3,4-Pr-PipVP
+
+1-(2,3-diidro-1H-inden-5- il)-2-(piperidin-1-il) pentan-1-one
+
+3,4-Pr-PiVP beta-cheto- indanilpiperi- dilpentano bk-IPP
 
 3,5-ADB-4en-PFUPPYCA
 
@@ -446,7 +452,7 @@ N-etil-1-(4-fluorofenil) propan-2-amina
 
 4-fluoroetam- fetamina
 
-4F-3-metil-α-PHP
+4F-3-metil-?-PHP
 
 1-(4-fluoro-3-metil- fenil)-2-pirrolidin-1- il-esan-1-one
 
@@ -545,6 +551,10 @@ CZ-74, etocina
 3-{2-\[metil(prop-2-en- 1-il)ammino\]etil}-1H- indol-4-olo
 
 4-idrossi- MALT
+
+4-HO-McPT
+
+3-\[2-\[ciclopropil (metipamino\]etil\]-1H-indol -4-olo
 
 4-HO-MET
 
@@ -714,13 +724,23 @@ Metil-\[2-(1- (5-fluoropentil)-1H- indazolo-3-carbossamide) -3,3-dimetilbutanoat
 
 5F-ADB
 
-5-MeO-pir-T 5F-PB22
+5-MeO-pir-T
 
-5-metossi-N,N- tetrametilentriptamina Chinolin-8-il 1-(5-fluoro- pentil)-1H-indol-3-carbos- silato
+5-metossi-N,N- tetrametilentriptamina
+
+5F-PB22
+
+Chinolin-8-il 1-(5-fluoro- pentil)-1H-indol-3-carbos- silato
 
 5F-3,5-AB-PFUPPICA
 
 N-(1-amino-3-metil-1- ossobutan-2-il)-1- (5-fluoropentil)-3-(4-fluo rofenil)-1H-pirazol-5- carbossamide
+
+5-HO-DMT
+
+3\[2-(dimetilamino)etil\]- 1H-indol-5-olo
+
+5-OH-DMT bufotenina 5-idrossi- dimetiltri- ptamina
 
 5-MAPB
 
@@ -742,6 +762,12 @@ N-butil-N-\[2-(5-metossi-1H -indol-3-il)etil\]butan-1- ammina
 
 N,N-dibutil-5 -metossi-1H- indol-3- etanammina N-butil-N-\[2- (5-metossi-1H- indol-3-il) etil\]-1- butanammina 5-MeO-DiBT 5-metossi-N,N- dibutiltripta- mina N,N-dibutil-5- metossitripta- mina 5-MeO BET
 
+5-MeO-DiPT
+
+N-\[2-(5-metossi-1H-indol- 3-il)etil\]-N-(propan-2-il) propan-2-amina
+
+Foxy methoxy Foxy
+
 5-MeO-DMT
 
 2-(5-metossi-1H-indol- 3-il)- N,N-dimetiletanamina
@@ -762,7 +788,7 @@ N-Etil-N- isopropil-5- metossitripta- mina
 
 1-(5-metiltiofen-2-il) propan-2-ammina
 
-alfa,5-dimetil -2-tiofeneta- nammina α,5-dimetil-2- tiofenetilam- mina
+alfa,5-dimetil -2-tiofeneta- nammina ?,5-dimetil-2- tiofenetilam- mina
 
 5,3-AB-CHMFUPPYCA
 
@@ -814,17 +840,17 @@ N2-\[5-(4- fluorofenil)-1 -(pent-4-en-1- il)-1H-pirazol -3-carbonil\]-3 -metilva
 
 2-\[\[2-(4-etil-2,5 -dimetossi-fenil) etilamino\] metil\] fenolo
 
-α-D2PV
+?-D2PV
 
 1,2-difenil-2- (pirrolidin-1-il)etan -1-one
 
 A-D2PV
 
-α-FHiP
+?-FHiP
 
 4-mitil-1-fenil-2 -pirrolidin-1-il-pentan -1-one
 
-Alfa-PHiP α-pirro- lidinoisoesio- fenone α-pirrolidi- noisoesa- fenone α-PiHP alfa-PiHP
+Alfa-PHiP ?-pirro- lidinoisoesio- fenone ?-pirrolidi- noisoesa- fenone ?-PiHP alfa-PiHP
 
 AB-CHMINACA
 
@@ -849,6 +875,12 @@ ABO-4en-PINACA
 N-(1-ammino-1- ossobutan-2-il)-1- (pent-4-en-1-il) -1H-indazol -3-carbossamide
 
 ABO -PENINACA
+
+ADB-4en-P-5Br-INACA
+
+N-(1-ammino-3,3-dimetil-1- ossobutan-2-il)-5-bromo-1- (pent-4-en-1-il)-1H- indazol-3-carbossammide
+
+ADMB-4en-P-5Br -INACA
 
 ADB-5Br-INACA
 
@@ -902,9 +934,21 @@ N-(1-ammino-3,3 -dimetil-1-ossobutan -2-il-1- (pent-4-en-1-il) -1H-indazol-3 -ca
 
 ADB- PENINACA
 
+ADB-B-5Br-INACA
+
+N-(1-ammino-3,3-dimetil-l -ossobutan-2-il)-5-bromo- l-butil-1H-indazol-3- carbossammide
+
+ADB-BUT-5Br- INACA 5Br-ADB- BUTINACA ADMB-B-5Br- INACA ADB-5'Br- BUTINACA ADB-5'Br- BINACA
+
 ADB-CHMINACA
 
 N-\[1-(aminocarbonil)-2,2- dimetilpropil\]-1- (cicloesilmetil)-1H- indazol-3-carbossamide
+
+ADB-D-5Br-INACA
+
+N-(1-ammino-3,3-dimetil-1- ossobutan-2-il)-5-bromo-1- decil-1H-indazol-3- carbossammide
+
+5-bromo-N-(1- carbamoil-2,2- dimetil- propil)-1- decil-indazol- 3-carbos- sammide
 
 ADB-FUBHQUCA
 
@@ -927,6 +971,12 @@ ADB-IACA
 2-\[2-(1H-indol-3- il) acetammide\]-3,3- dimetilbutanammide
 
 2-\[\[2-(1H- indol-3-il) acetil\]ammino\] -3,3-dimetil- butanammide ADB-IATA
+
+ADB-P-5Br-INACA
+
+N-(1-ammino-3,3-dimetil-1- ossobutan-2-il)-5-bromo-1- pentil-1H-indazol-3- carbossammnide
+
+ADMB-P-5Br- INACA
 
 AFLOQUALONE
 
@@ -962,13 +1012,13 @@ alfa-PEP
 
 1-fenil-2-(pirrolidin- 1-il)eptan-1-one
 
-PV-8 alfa-PHPP α-PHPP
+PV-8 alfa-PHPP ?-PHPP
 
 alfa-PHP
 
 (2-(pirrolidin-1-il)-1- (fenil)esan-1-one)
 
-(α-Pyrro- lidinohexio- phenone), (α-pirro- lidinoesano- fenone), (α-PHP)
+(?-Pyrro- lidinohexio- phenone), (?-pirro- lidinoesano- fenone), (?-PHP)
 
 Alfaprodina
 
@@ -978,13 +1028,13 @@ alfa-PVP
 
 (1-fenil-2-(1-pirrolidi- nil)-1-pentanone)
 
-( (RS)1-fenil- 2-(1-pirroli- dinil)-1-pen- tanone), (alfa-pirroli- dinovalerofe- none), (α-PVP)
+( (RS)1-fenil- 2-(1-pirroli- dinil)-1-pen- tanone), (alfa-pirroli- dinovalerofe- none), (?-PVP)
 
 ALFA - PVT
 
 (2-(pirrolidin-1-il)-1- (tiofen-2-il)pentan-1-one)
 
-(Alpha-pyrrol- idinopentioth- iophenone) (alfa-pirro lidinopentioti ofenone) (α-PVT)
+(Alpha-pyrrol- idinopentioth- iophenone) (alfa-pirro lidinopentioti ofenone) (?-PVT)
 
 Alfentanil
 
@@ -1178,7 +1228,7 @@ BOH-PHP
 
 1-fenil-2-(pirrolidin-1- il)esan-1-olo
 
-α-PHP M1
+?-PHP M1
 
 Bromadolina
 
@@ -1198,7 +1248,7 @@ BUFEDRONE
 
 (2-(metilamino)-1- fenilbutan-1-one)
 
-(α - methy lam- ino-butyrophe- none)
+(? - methy lam- ino-butyrophe- none)
 
 Butilone
 
@@ -1936,9 +1986,21 @@ Metil-3,3-dimetil-2-«\[(1- (cicloesilmetil)-1H-indol- 3-il)carboni l\]amino»bu
 
 N-«\[1-(cicloe- silmetil)-1H- indol-3-il\] carbonil»-3- metil-valina, metil estere
 
+MDMB-INACA
+
+metil 2-(1H-indazol-3- carbossammide)-3,3- dimetilbutanoato
+
+metil N- (1H-indazol-3- carbonil)-3- metilvalinato
+
 MDMB-PCZCA
 
 Metil 3,3-dimetil-2-(9- pentil-9H-carbazol-3- carbossamide)butanoato
+
+MDPBP
+
+1-(1,3-benzodiossol-5-il)- 2-(pirrolidin-1-il)butan-1 -one
+
+3',4'- metilendiossi- ?-pirrolidino- butirofenone
 
 MDPHiP
 
@@ -1950,7 +2012,7 @@ MDPHP
 
 1-(1,3-benzodiossol-5-il)- 2-(pirrolidin-1-il)esan- 1-one
 
-metilendiossi- α-pirroli- dinoesiofeno- ne
+metilendiossi- ?-pirroli- dinoesiofeno- ne
 
 Meclofenossato
 
@@ -2146,6 +2208,18 @@ NDTDI
 
 (N,N-dietil-3-\[metil(1,3, 4,5-tetraidrobenzo\[cd\] indol-4-il)amino\] propanamide
 
+N-butilbutilone
+
+1-(2H-1,3-benzodiossol-5- il)-2-(butilammino)butan- 1-one
+
+N-butil- norbutilone N-butil- butilone
+
+N-cicloesil metilone
+
+1-(1,3-benzodiossol-5-il) -2-(cicloesilammino)propan -1-one
+
+N-cicloesime- tilone ciputilone 3,4- metilenediossi -?-cicloesi- lamminopropi- ofenone
+
 N-etilamfetamina
 
 N-etil-alfa- metilfeniletilamina
@@ -2164,7 +2238,7 @@ N-etilpentedrone
 
 2-(etilamino)-1-fenilpen- tan-1-one
 
-N-etilnorpen- tedrone α-etila- minopentiofe- none
+N-etilnorpen- tedrone ?-etila- minopentiofe- none
 
 N-etilpentilone (efilone)
 
@@ -2312,7 +2386,7 @@ PENTEDRONE
 
 (2-(metilamino)-1- fenilpentan-1-one)
 
-(α-Methylamin- o-valeropheno- ne (α-etil-metca- tinone)
+(?-Methylamin- o-valeropheno- ne (?-etil-metca- tinone)
 
 pentil MDA 19
 
@@ -2581,51 +2655,3 @@ Dalla presente tabella e' espressamente esclusa la norefedrina (fenilpropanolami
 Le sostanze correlate al fentanil comprendono qualsiasi sostanza non altrimenti controllata in una tabella che e' strutturalmente correlata al fentanil mediante una o piu' delle seguenti modifiche: 1. sostituzione della porzione fenilica del gruppo fenetilico con qualsiasi monociclo, sostituito o meno nel monociclo; 2. sostituzione nel o sul gruppo fenetilico con gruppi alchilici, alchenilici, alcossilici, idrossilici, alogeni, aloalchilici, amminici o nitrici; 3. sostituzione in o sull'anello di piperidina con gruppi alchilici, alchenilici, alcossilici, esteri, eterei, idrossilici, alogeni, aloalchilici, amminici o nitrici; 4. sostituzione dell'anello di anilina con qualsiasi monociclo aromatico, sostituito o meno nel o sul monociclo aromatico; 5. sostituzione del gruppo N-propionile con un altro gruppo acile.
 
 L'Ayahuasca puo' essere costituita da un estratto, da un macinato, o da polvere, ottenuto principalmente dalle piante Banisteriopsis caapi, Psychotria viridis, contenente DMT e uno o entrambi dei seguenti componenti attivi: armalina, armina
-
-TABELLA II
-
-SOSTANZE
-
-DENOMINAZIONE COMUNE
-
-DENOMINAZIONE CHIMICA
-
-ALTRA DENOMINAZIONE
-
-Cannabis (foglie e infiorescenza)
-
-Cannabis (olio)
-
-Cannabis (resina)
-
-Le preparazioni contenenti le sostanze di cui alla presente tabella, in conformita' alle modalita' di cui alla tabella dei medicinali.
-
-TABELLA III
-
-SOSTANZE
-
-DENOMINAZIONE COMUNE
-
-DENOMINAZIONE CHIMICA
-
-ALTRA DENOMINAZIONE
-
-Amobarbital
-
-Ciclobarbital
-
-Eptabarbital
-
-Glutetimide
-
-Mecloqualone
-
-Metaqualone
-
-Pentobarbital
-
-Secobarbital
-
-I sali delle sostanze di cui sopra, in tutti i casi in cui possono esistere.
-
-Le preparazioni contenenti le sostanze di cui alla presente tabella, in conformita' alle modalita' di cui alla tabella dei medicinali.

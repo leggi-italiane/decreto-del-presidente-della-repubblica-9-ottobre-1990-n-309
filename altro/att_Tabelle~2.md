@@ -1,4 +1,52 @@
-## TABELLA IV
+## TABELLA II
+
+SOSTANZE
+
+DENOMINAZIONE COMUNE
+
+DENOMINAZIONE CHIMICA
+
+ALTRA DENOMINAZIONE
+
+Cannabis (foglie e infiorescenza)
+
+Cannabis (olio)
+
+Cannabis (resina)
+
+Le preparazioni contenenti le sostanze di cui alla presente tabella, in conformita' alle modalita' di cui alla tabella dei medicinali.
+
+TABELLA III
+
+SOSTANZE
+
+DENOMINAZIONE COMUNE
+
+DENOMINAZIONE CHIMICA
+
+ALTRA DENOMINAZIONE
+
+Amobarbital
+
+Ciclobarbital
+
+Eptabarbital
+
+Glutetimide
+
+Mecloqualone
+
+Metaqualone
+
+Pentobarbital
+
+Secobarbital
+
+I sali delle sostanze di cui sopra, in tutti i casi in cui possono esistere.
+
+Le preparazioni contenenti le sostanze di cui alla presente tabella, in conformita' alle modalita' di cui alla tabella dei medicinali.
+
+TABELLA IV
 
 SOSTANZE
 
