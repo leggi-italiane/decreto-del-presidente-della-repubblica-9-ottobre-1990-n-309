@@ -856,7 +856,7 @@ Zopiclone
 
 estere 6-(5-cloro-2- piridinil)-6,7- diidro-7-ossi-5H- pirrolo-\[3,4-b\]- pirazin-5-ilico dell'acido 4-metil-1- piperazincarbossilico
 
-I sali delle sostanze iscritte nella presente tabella, in tutti i casi in cui questi possono esistere. \* Sono espressamente esclusi dalla presente tabella utilizzi della Propilesedrina diversi dalla fabbricazione di Barbesaclone.
+sali delle sostanze iscritte nella presente tabella, in tutti i casi in cui questi possono esistere. \* Sono espressamente esclusi dalla presente tabella utilizzi della Propilesedrina diversi dalla fabbricazione di Barbesaclone.
 
 TABELLA MEDICINALI SEZIONE C
 

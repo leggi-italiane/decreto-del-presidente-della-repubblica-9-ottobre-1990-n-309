@@ -1776,6 +1776,24 @@ G-130
 
 5,5-Dimethyl- 2-phenylmor- pholine)
 
+HHC
+
+6a,7,8,9,10,10a-esaidro-6, 6,9-trimetil-3-pentil-6H- dibenzo\[b,d\]piran-1-olo
+
+esaidrocanna- binolo(HHC) esaidro-CBN HXC
+
+HHC acetato
+
+6,6,9-trimetil-3-pentil- 6a,7,8,9,10,10a-esaidro- benzo \[c\]cromen-1-ile) acetato
+
+esaidrocanna- binolo acetato acetil-esaidro cannabinolo O-acetil-esai- drocannabinolo HHC-O-acetato HHCO HHC-O HHCOA HHCOAc HHC-OAc
+
+HHC-P
+
+3-eptil-6a,7,8,9,10,10a- esaidro-6,6,9-trimetil-6H- dibenzo\[b,d\]piran-1-olo
+
+esaidrocanna- biforolo HHCP
+
 HMMA
 
 d,l-4-Idrossi-3- metossimetamfetamina
