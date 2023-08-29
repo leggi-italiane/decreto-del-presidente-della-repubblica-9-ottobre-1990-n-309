@@ -148,6 +148,12 @@ Clossazolam
 
 Clotiazepam
 
+desalchilgidazepam
+
+7-bromo-5-fenil -1,3-diidro-2H-1,4- benzodiazepin-2 -one
+
+desalkylgida zepam bromonordia zepam 7-BPDBD BD 3 7-PDBDB
+
 descloroclotizolam
 
 2-cloro-9-metil-4- fenil-6H-tieno \[3,2-f\]\[1,2,4\] triazolo\[4,3-a\]\[1,4\] diazepina
@@ -204,6 +210,12 @@ Fluclotizolam
 
 Fludiazepam
 
+fluetizolam
+
+2-etil-4-(2-fluoro fenil)-9-metil -6H-tieno \[3,2-f\]\[1,2,4\] triazolo\[4,3-a\] \[1,4\]diazepina
+
+2'-fluorodes cloroetizolam
+
 Flunitrazepam
 
 Flunitrazolam
@@ -259,6 +271,10 @@ Metilossazepam
 Metiprilone
 
 Midazolam
+
+N-etil zolpidem
+
+N-etil-2-\[6-metil-2- (4-metilfenil) imidazo\[1,2-a\] piridin-3-il\] acetammide
 
 nalbufina
 
@@ -856,7 +872,7 @@ Zopiclone
 
 estere 6-(5-cloro-2- piridinil)-6,7- diidro-7-ossi-5H- pirrolo-\[3,4-b\]- pirazin-5-ilico dell'acido 4-metil-1- piperazincarbossilico
 
-sali delle sostanze iscritte nella presente tabella, in tutti i casi in cui questi possono esistere. \* Sono espressamente esclusi dalla presente tabella utilizzi della Propilesedrina diversi dalla fabbricazione di Barbesaclone.
+I sali delle sostanze iscritte nella presente tabella, in tutti i casi in cui questi possono esistere. \* Sono espressamente esclusi dalla presente tabella utilizzi della Propilesedrina diversi dalla fabbricazione di Barbesaclone.
 
 TABELLA MEDICINALI SEZIONE C
 
@@ -892,7 +908,7 @@ COMPOSIZIONI di difenossilato contenenti, per unita' di dosaggio, come massimo 2
 
 COMPOSIZIONI di difenossina contenenti, per unita' di dosaggio, come massimo 0,5 mg di difenossina e come minimo una quantita' di atropina pari al 5 per cento della quantita' di difenossina;
 
-COMPOSIZIONI che contengono, per unita' di somministrazione, non piu' di 0,1 g di propiram mescolati ad una quantita' almeno uguale di metilcellulosa;
+COMPOSIZIONI che contengono, per unita' di somministrazione, non piu di 0,1 g di propiram mescolati ad una quantita' almeno uguale di metilcellulosa;
 
 COMPOSIZIONI per uso parenterale contenenti:
 

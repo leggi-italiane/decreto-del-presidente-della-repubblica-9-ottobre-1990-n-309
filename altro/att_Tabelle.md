@@ -46,6 +46,16 @@ N,N-dietil-7-metil-4- pentanoil-4,6,6a,7,8,9- esaidroindolo\[4,3-fg\] chinolina-
 
 1V-LAD Valeria valeroil-LSD dietilammide dell'acido 1- valeril- lisergico 1-valeril-LSD 1-pentanoil- LSD
 
+2,6-dibromomescalina
+
+2-(2,6-dibromo-3,4,5 -trimetossifenil) etanamina
+
+2,6-dibromo -3,4,5- trimetos sibenzen- etanamina 2,6-BM DBR-M
+
+2-(4-metilpiperazin -1-il) -1-fenilpropan-1-one
+
+2-(4-metilpiperazin -1-il)-1-fenilpropan -1-one
+
 2-Acriloilfentanil
 
 N-(1-fenetilpiperidin-4- il)-N-fenilacrilamide
@@ -57,6 +67,12 @@ Acrilfentanil
 1-(1-benzofuran-2-il) propan-2-amina
 
 2-(2-ami- nopropil) benzofura- no
+
+2-bromomescalina
+
+2-(2-bromo-3,4,5- trimetossifenil) etanamina
+
+2-BM 2-Br-M 2-bromo -3,4,5- trimetos sibenzen- etanammina
 
 2C-B
 
@@ -128,6 +144,18 @@ N-etil-1-(2-fluorofenil) propan-2-amina
 
 (orto-fluoro- fentanil)
 
+2'-fluoro-2-fluoro- 3-metilfentanil
+
+N-(1-(2-fluorofenetil) -3-metilpiperidin-4- il)-N-(2-fluorofenil) propionammide
+
+N-(2-fluoro fenil) -N- \[1-\[2- (2-fluoro fenil) etil\]-3 -metil-4- piperidil\] propanammide 2'-fluoro, orto-fluoro -3-metil fentanil 2'F-2F -3-MF
+
+2-fluoro-descloro- N-etilketamina
+
+2-(etilammino)-2- (2-fluorofenil) cicloesanone
+
+2-fluoro -descloro- N-etilketamina 2-fluoro -descloro-N etilnorketa mina 2F-O-PCE 2-fluoro- 2-osso-PCE 2-fluoro- 2-osso PCE
+
 2-FMA
 
 1-(2-fluorofenil)-N- metilpropan-2-amina
@@ -169,6 +197,12 @@ MXP
 2-metil-AP-237
 
 1-\[2-metil-4-(3-fenilprop -2-en-1-il) piperazina-1- il\] butan-1-one
+
+2-metil-α-PHiP
+
+4-metil-1-(2-metilfenil) -2-(pirrolidin-1-il) pentan-1-one
+
+2-metil-alfa- PHiP 2-metil-α -PiHP 2-metil -alpha- PiHP
 
 2-metiletilbufedrone
 
@@ -290,6 +324,12 @@ N-fenil-N-\[1- (2-feniletil) piperidin-4- il\]-3-fenil- propanamide
 
 1-\[1-(m-tolil) cicloesil\] pirrolidina 3-metilrolici- clidina 3-metil Roliciclidina 3-metil-pcpy 3-metil PCPy 3MEPPY
 
+3-MeO-NBOMe
+
+2-(3-metossifenil)-N- \[(2-metossifenil) metil\]etan-1-ammina
+
+3-MeO- PEA-NBOMe
+
 3-MeO-PCE
 
 N-ethyl-1-(3-metossifenil) cicloesanamina
@@ -368,6 +408,12 @@ N-(2-(dimetilamino) cicloesil)-N-metilbenzo\[d\] \[1,3\]diossol-5- carbossamide
 
 O-Acetilpsi- locina
 
+4-AcO-EPT
+
+\[3-\[2-\[etil(propil) ammino\]etil\]-1H -indol-4-il\] acetato
+
+4-acetossi- etilpropil triptamina 4-acetossi EPT 4-acetossi-N -etil-N- propiltripta mina
+
 4-AcO-MALT
 
 \[3-\[2-\[allil(metil)ammino\] etil\]-1H-indol-4-il\] ace- tato
@@ -425,6 +471,12 @@ O-Acetilpsi- locina
 1-(4-clorofenil)-2- (metilamino)propan-1-one
 
 4-clorometca- tinone clefedrone
+
+4en-PDMB-4en-PINACA
+
+Pent-4-en-1-il 3,3-dimetil-2-(1- (pent-4-en-1-il)-1H -indazol-3-carbossammide) -butanoato
+
+Pent-4-enil 3,3-dimetil-2- \[(1-pent-4- enilindazol -3-carbonil) ammino\] butanoato
 
 4,4-dimetil-1-fenil-1- pirrolidin-1-il-pentan- 3-one
 
@@ -496,6 +548,12 @@ N-\[1-(4-fluorofenil) propan-2-il\]-N- metilprop-2-in-1 -ammina
 
 4F- selegilina
 
+4F-MBZP
+
+1-\[(4-fluorofenil)metil\] -4-metilpiperazina
+
+4-Fluoro-MBZP 4-fluorometil benzilpipera zina
+
 4F-MDMB-BICA
 
 Metil 2-(«\[1- (4-fluorobutil)-1H- indol-3-il\] carbonil»ammino)-3,3- dimetilbutanoato
@@ -545,6 +603,12 @@ N-(4-idrossifenil)-N- \[1-(2-feniletil) piperidin-4-il\] -butanamide
 3\[2-(dietilamino)etil\] -1H-indol-4-olo
 
 CZ-74, etocina
+
+4-HO-EPT
+
+4-idrossi-N-etil-N- propiltriptamina
+
+3-(2-(etil (propil) ammino) etil)-1H -indol-4-olo 4-idrossi -etil-propil -triptamina
 
 4-HO-MALT
 
@@ -728,6 +792,12 @@ Metil-\[2-(1- (5-fluoropentil)-1H- indazolo-3-carbossamide) -3,3-dimetilbutanoat
 
 5-metossi-N,N- tetrametilentriptamina
 
+5-MeO-TMT
+
+2-(5-metossi-2-metil-1H- indol-3-il)-N,N- dimetiletanamina
+
+5-MeO-2 -TMT 5-metossi -TMT 5-metossi- 2,N,N-trimetil triptamina indapex 2-metil- 5-MeO-DMT MMDT 5-metossi -2-metil- DMT 5-MeO-2- Me-DMT
+
 5F-PB22
 
 Chinolin-8-il 1-(5-fluoro- pentil)-1H-indol-3-carbos- silato
@@ -846,11 +916,23 @@ N2-\[5-(4- fluorofenil)-1 -(pent-4-en-1- il)-1H-pirazol -3-carbonil\]-3 -metilva
 
 A-D2PV
 
-?-FHiP
+α-FHiP
 
 4-mitil-1-fenil-2 -pirrolidin-1-il-pentan -1-one
 
-Alfa-PHiP ?-pirro- lidinoisoesio- fenone ?-pirrolidi- noisoesa- fenone ?-PiHP alfa-PiHP
+Alfa-PHiP α-pirro- lidinoisoesio- fenone α-pirroli di- noisoesa- fenone α-PiHP alfa-PiHP
+
+A-FUBIACA
+
+N-(1-adamantil)-2- \[1-\[(4-fluorofenil)metil\] indol-3-il\]acetammide
+
+N-( (3s,5s,7s) -adamantan-1 -il)-2-(1- (4-fluoroben zil)-1H- indol-3-il) acetammide adamantil -FUBIACA A-FUBIATA AFUBIATA adamantil- FUBIATA adamantil- FUBITA
+
+A-PONASA
+
+N-adamantil-4-(pentilossi) naftalene-1-sulfonammide
+
+N-(adamantan -1-il)-4- (pentilossi) naftalene -1- sulfonammide N-(1-adaman til)-4- pentossi -naftalene -1-sulfonam mide
 
 AB-CHMINACA
 
@@ -977,6 +1059,18 @@ ADB-P-5Br-INACA
 N-(1-ammino-3,3-dimetil-1- ossobutan-2-il)-5-bromo-1- pentil-1H-indazol-3- carbossammnide
 
 ADMB-P-5Br- INACA
+
+ADMB-3TMS-PRINACA
+
+N-(1-ammino-3,3-dimetil -1-ossobutan-2-il)-1- (3-(trimetilsilil) propil)-1H-indazol -3- carbossammide
+
+N-(1-carbamoil -2,2-dimetil -propil)-1- (3-trime tilsililpro pil)indazol -3-carbos sammide ADB-3TMS -PRINACA
+
+ADMB-INACA
+
+N-(1-ammino-3,3-dimetil -1-ossobutan-2-il) -1H-indazol-3- carbossammide
+
+MAB-INACA ADB-INACA
 
 AFLOQUALONE
 
@@ -1294,6 +1388,12 @@ Chetobemidone
 
 4-meta-idrossifenil- 1-metil-4- propionilpiperidina
 
+CH-FUBBMPDORA
+
+N-«5-bromo-1- \[(4-fluorofenil) metil\]-4-metil-2-osso -1,2-diidropiridin-3 -il»cicloesancarbos sammide
+
+N-\[5-bromo -1-\[(4-fluoro fenil)metil\] -4-metil-2 -osso-3- piridil\] cicloesancar bossammide
+
 CH-FUBIACA
 
 N-cicloesil-2-(1-(4- fluorobenzil)-1H-indol-3 -il)acetammide
@@ -1311,6 +1411,12 @@ CHM-MDMB-CHMINACA
 Cicloesilmetil 2-(1-(cicloesilmetil)- 1H-indazol-3-carbos- sammide)-3,3-dimetil- butanoato
 
 CH-MDMB- CHMINACA
+
+CH-IACA
+
+N-cicloesil-2- (1H-indol-3-il)acetammide
+
+N-cicloesil -1H-indol -3-acetammide CH-IATA
 
 CH-PIACA
 
@@ -1646,6 +1752,12 @@ ETILONE
 
 (2-etilamino-1 -(3,4-metilen- ediossifenil) propan-1-one) Bk-MDEA
 
+etometazene
+
+2-\[(4-etossifenil)metil\] -N,N-dietil-5-metil -1H-benzimidazolo -1-etanamina
+
+1-\[2-(dietilam mino)etil\] -2-(p-etos sibenzil)-5 -metil-benzi midazolo; 5-metil etodesnita zene
+
 etonitazepina
 
 2-(4-etossibenzil)-5 -nitro-1-(2- (pirrolidin-1- il)etil)-1H-benzo \[d\]imidazolo
@@ -1742,6 +1854,12 @@ Fluoroketamina
 
 2-fluoro- descloroke- tamina 2-FDCK
 
+fluoroxetamina
+
+2-(etilammino)-2- (3-fluorofenil)cicloesan -1-one
+
+3-fluoro -2-osso-PCE 3F-O-PCE 3-fluoro- descloro-Netil ketamina
+
 Folcodina
 
 morfoniletilmorfina
@@ -1751,6 +1869,12 @@ omocodeina
 FUB-NPB-22
 
 Chinolina-8-il- (4-fluorobenzil)-1H- indazolo-3-carbossilato
+
+FUBIAT
+
+Acido1-\[(4-fluorofenil) metil\]-1H-indol-3-acetico
+
+Acido 2- (1-(4-fluoro benzil)-1H -indol-3- il)acetico Acido 2- \[1-\[(4-fluoro fenil)metil\] indol-3-il\] acetico Acido 2- \[1-\[(4-fluoro fenil)metil\] indol-3-il\] etanoico
 
 Funghi del genere strofaria, conocybe e psilocybe
 
@@ -1998,6 +2122,12 @@ Metil 2-(5-bromo-1H- indazol-3-carbossammide)- 3,3-dimetilbutanoato
 
 Metil2-\[(5- bromo-1H- indazol-3- carbonil) ammino\]-3,3- dimetilbuta- noato MDMB-5-bromo- INACA
 
+MDMB-7Br-INACA
+
+Metil 2-(7-bromo-1H- indazol-3-carbossammide) -3,3-dimetilbutanoato
+
+Metil 2-\[(7-bromo -1H-indazol -3-carbonil) ammino\]-3,3 -dimetil- butanoato MDMB-7- bromo- INACA
+
 MDMB-CHMICA
 
 Metil-3,3-dimetil-2-«\[(1- (cicloesilmetil)-1H-indol- 3-il)carboni l\]amino»butanoato
@@ -2231,6 +2361,12 @@ N-butilbutilone
 1-(2H-1,3-benzodiossol-5- il)-2-(butilammino)butan- 1-one
 
 N-butil- norbutilone N-butil- butilone
+
+N-cicloesil butilone
+
+1-(1,3-benzodiossol-5-il) -2-(cicloesilammino) butan-1-one
+
+1-(2H-1,3- benzodiossol -5-il)-2- (cicloesilam mino) butan -1-one cibutilone 3,4-metilene nediossi- α-cicloe silammino butiofenone
 
 N-cicloesil metilone
 
