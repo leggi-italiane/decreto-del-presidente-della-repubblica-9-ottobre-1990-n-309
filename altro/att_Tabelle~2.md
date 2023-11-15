@@ -338,11 +338,7 @@ Zolpidem
 
 Zopiclone
 
-I sali delle sostanze iscritte nella presente tabella in tutti i casi in cui questi possono esistere.
-
-Le preparazioni contenenti le sostanze di cui alla presente tabella, in conformita' alle modalita' di cui alla tabella dei medicinali.
-
-La sostanza Tramadolo e' stata esclusa dalla presente tabella ai sensi del DM 19/06/2006.
+I sali delle sostanze iscritte nella presente tabella in tutti i casi in cui questi possono esistere. Le preparazioni contenenti le sostanze di cui alla presente tabella, in conformita' alle modalita' di cui alla tabella dei medicinali. La sostanza Tramadolo e' stata esclusa dalla presente tabella ai sensi del DM 19/06/2006.
 
 TABELLA MEDICINALI SEZIONE A
 
@@ -908,7 +904,7 @@ COMPOSIZIONI di difenossilato contenenti, per unita' di dosaggio, come massimo 2
 
 COMPOSIZIONI di difenossina contenenti, per unita' di dosaggio, come massimo 0,5 mg di difenossina e come minimo una quantita' di atropina pari al 5 per cento della quantita' di difenossina;
 
-COMPOSIZIONI che contengono, per unita' di somministrazione, non piu di 0,1 g di propiram mescolati ad una quantita' almeno uguale di metilcellulosa;
+COMPOSIZIONI che contengono, per unita' di somministrazione, non piu' di 0,1 g di propiram mescolati ad una quantita' almeno uguale di metilcellulosa;
 
 COMPOSIZIONI per uso parenterale contenenti:
 
