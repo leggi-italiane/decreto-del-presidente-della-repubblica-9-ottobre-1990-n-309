@@ -320,6 +320,24 @@ Propilesedrina
 
 Quazepam
 
+Remimazolam
+
+metil
+
+3-\[(4S)-8-bromo
+
+\-1-metil-6-
+
+(piridin-2-il)
+
+\-4H-imidazo
+
+\[1,2-a\]\[1,4\]
+
+benzod iazepin
+
+\-4-il\]propanoato
+
 rilmazafone
 
 5-\[\[(2-amminoace til)ammino\]metil \]-1-\[4-cloro-2 -(2-clorobenzoil )fenil\]-N,N-dime til-1H-1,2,4- triazolo-3-car bossammide
@@ -571,6 +589,14 @@ Tiofentanil
 N-1-\[2-(2- tienil)etil\]-4- piperidil\] propioanilide
 
 Tramadolo\*\*
+
+xilazina
+
+2-(2,6-dimetilfe
+
+nilamino)-5,6-diid
+
+ro-4H-tiazina
 
 Zipeprolo
 
@@ -850,6 +876,22 @@ Quazepam
 
 7-cloro-5-(2- fluorofenil)-1,3- diidro-1-(2,2,2- trifluoroetil)-2H- 1,4-benzodiazepin-2- tione
 
+Remimazolam
+
+metil
+
+3-\[(4S)-8-bromo-1-
+
+metil-6-(piridin-2-
+
+il)-4H-imidazo\[1,2
+
+\-a\]\[1,4\]benzod
+
+iazepin-4-il\]
+
+propanoato
+
 Secbutabarbital
 
 acido 5-sec-butil-5- etilbarbiturico
@@ -933,6 +975,10 @@ DIAZEPAM
 LORAZEPAM
 
 MIDAZOLAM
+
+Remimazolam
+
+medicinali a base di xilazina ad uso veterinario
 
 TABELLA MEDICINALI SEZIONE E
 

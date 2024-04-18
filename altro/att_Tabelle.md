@@ -1484,55 +1484,9 @@ CUMIL-1Cl-CHSINACA
 
 CUMIL-3TMS-PRINACA
 
-N-(2-fenilpropan-2-
+N-(2-fenilpropan-2- il)-1-(3-(trimetilsi- lil)-propil)-1H- indazol-3-c arbossammide
 
-il)-1-(3-(trimetilsi-
-
-lil)-propil)-1H-
-
-indazol-3-c
-
-arbossammide
-
-N-(1-meti-
-
-l-1-fenil-
-
-etil)-1-
-
-3-trime-
-
-tilsilil-
-
-propil)in-
-
-dazol-3-
-
-carbossam-
-
-mide
-
-CUMYL-3TMS
-
-\-PrINACA
-
-cumyl-
-
-3TMS-PRI-
-
-NACA
-
-cumyl-
-
-3TMS-PrI-
-
-NACA
-
-CUMYL-
-
-3TMS-PRI-
-
-NACA
+N-(1-meti- l-1-fenil- etil)-1- 3-trime- tilsilil- propil)in- dazol-3- carbossam- mide CUMYL-3TMS -PrINACA cumyl- 3TMS-PRI- NACA cumyl- 3TMS-PrI- NACA CUMYL- 3TMS-PRI- NACA
 
 CUMIL-4CN-B7AICA
 
@@ -1771,6 +1725,40 @@ Eroina
 diacetilmorfina
 
 diamorfina
+
+Esaidrocannabiesolo
+
+3-esil-6a,7,8,9,10,10a
+
+\-esaidro-6,6,9-
+
+trimetil-6H-
+
+dibenzo\[b,d\]pi
+
+ran-1-olo
+
+HHCH,
+
+3-esil-6,6
+
+,9
+
+\-trimetil
+
+\-6a,7,8,9,
+
+,10a-
+
+esaidroben
+
+zo
+
+\[c\]cromen
+
+\-1-olo
+
+HHC-H
 
 Estere metilico dell'acido lisergico
 
@@ -2194,31 +2182,9 @@ Metil 2-\[(7-bromo -1H-indazol -3-carbonil) ammino\]-3,3 -dimetil- butanoato MDM
 
 MDMB-BINACA
 
-Metil 2-(1-butil-1H-
+Metil 2-(1-butil-1H- indazol-3-carbossa- mmide)-3,3-dimetilbu- tanoato
 
-indazol-3-carbossa-
-
-mmide)-3,3-dimetilbu-
-
-tanoato
-
-metil N-
-
-(1-butil-
-
-1H-indazo-
-
-l-3-carbo
-
-nil)-3-
-
-metil-L-
-
-valinato
-
-MDMB-
-
-BUTINACA
+metil N- 1-butil- 1H-indazo- l-3-carbo nil)-3- metil-L- valinato MDMB- BUTINACA
 
 MDMB-CHMICA
 
@@ -2345,6 +2311,36 @@ N,N-dietil-2-\[2-\[ (4-metossifenil)metil\] benzimidazol-1-il\] etanamina
 Metonitazene
 
 N,N-dietil-2-\[2-\[(4- metossifenil)metil\]-5- nitro-benzimidazol-1-il\]e tanammina
+
+Metonitazepina
+
+2-(4-metossibenzil)
+
+\-5-nitro-1-(2-
+
+(pirrolidin-1-il)
+
+etil)-1H-benz
+
+o\[d\]imidazolo
+
+2-\[(4-
+
+2-\[(4-
+
+metossife
+
+nil)metil\]
+
+\-5-nitro
+
+\-1-(2-
+
+pirrolidin
+
+\-1-iletil) benz
+
+imidazolo
 
 Metopone
 
@@ -2570,41 +2566,11 @@ N-pirrolidinil-3,4 -DMA
 
 1-(1-(3,4- dimetossi fenil)pro pan-2-il) pirrolidi na N-pirro lidinil- DMA N-pir rolidinil -3,4-dime tossiamfe tamina N-pirroli dinil-dime tossiamfe tamina
 
-N-sec-butil-pente-
+N-sec-butil-pente- drone
 
-drone
+2-\[(butan-2-il)ammino \]-1-fenilpentan-1-one
 
-2-\[(butan-2-il)ammino
-
-\]-1-fenilpentan-1-one
-
-2-(sec-
-
-butilammi-
-
-no)-1-fe-
-
-nilpentan-
-
-1-one
-
-2-\[(1-me-
-
-tilpropil
-
-ammino\]-1-
-
-fenil-1-
-
-pentanone
-
-2-(secbu-
-
-tilammino
-
-\-valerofe-
-
-none
+2-(sec- butilammi- no)-1-fe- nilpentan- 1-one 2-\[(1-me- tilpropil ammino\]-1- fenil-1- pentanone 2-(secbu- tilammino -valerofe- none
 
 O-AMKD
 
@@ -2844,6 +2810,56 @@ Tebaina
 
 paramorfina
 
+Tetraidrocannabiforo
+
+lo
+
+3-eptil-6a,7,8,10a
+
+\-tetraidro-6,6,9-
+
+trimetil-6H-dibenzo
+
+\[b,d\]piran-1-olo
+
+3-eptil-6,
+
+6,9-
+
+trimetil
+
+\-6a,7,8,
+
+10a-
+
+tetraidro
+
+benzo\[c\]
+
+cromen-1-
+
+olo
+
+THCP
+
+Delta-9-
+
+THCP
+
+Δ9-THCP
+
+(-)-Trans
+
+Δ9
+
+\- tetrai
+
+drocan
+
+nabiforolo
+
+THC-eptil
+
 Tetraidrofuranilfenta- nil (THF-F)
 
 N-phenyl-N-\[1-(2-phenyle- thyl)piperidin-4-yl\]tetra- hydrofuran-2-carboxamide
@@ -2923,6 +2939,14 @@ W-18
 4-Cloro-N-(1-\[2-(4-nitro- fenil)etil\]-piperidin-2- ilidene)benzenesulfona- mide
 
 MAB-CHMINACA
+
+xilazina
+
+2-(2,6-dimetilfenilami
+
+no) -5,6-diidro
+
+\-4H-tiazina
 
 XLR-11
 
