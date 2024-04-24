@@ -322,21 +322,7 @@ Quazepam
 
 Remimazolam
 
-metil
-
-3-\[(4S)-8-bromo
-
-\-1-metil-6-
-
-(piridin-2-il)
-
-\-4H-imidazo
-
-\[1,2-a\]\[1,4\]
-
-benzod iazepin
-
-\-4-il\]propanoato
+metil 3-\[(4S)-8-bromo -1-metil-6- (piridin-2-il) -4H-imidazo \[1,2-a\]\[1,4\] benzod iazepin -4-il\]propanoato
 
 rilmazafone
 
@@ -592,11 +578,7 @@ Tramadolo\*\*
 
 xilazina
 
-2-(2,6-dimetilfe
-
-nilamino)-5,6-diid
-
-ro-4H-tiazina
+2-(2,6-dimetilfe nilamino)-5,6-diid ro-4H-tiazina
 
 Zipeprolo
 
@@ -878,19 +860,7 @@ Quazepam
 
 Remimazolam
 
-metil
-
-3-\[(4S)-8-bromo-1-
-
-metil-6-(piridin-2-
-
-il)-4H-imidazo\[1,2
-
-\-a\]\[1,4\]benzod
-
-iazepin-4-il\]
-
-propanoato
+metil 3-\[(4S)-8-bromo-1- metil-6-(piridin-2- il)-4H-imidazo\[1,2 -a\]\[1,4\]benzod iazepin-4-il\] propanoato
 
 Secbutabarbital
 

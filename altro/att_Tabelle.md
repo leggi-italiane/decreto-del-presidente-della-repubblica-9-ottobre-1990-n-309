@@ -40,6 +40,32 @@ N,N,7-trietil-4-propionil -4,6,6a,7,8,9-esaidroindol \[4,3-fg\]chinolin-9- carbo
 
 N,N-dietil-7-metil-4- propanoil-6,6a,8,9- tetraidroindolo\[4,3-fg\] chinolina-9-carbossamide
 
+1T-LSD
+
+N,N-dietil-7-metil-4-
+
+(tiofene-2-carbonil) -4,6,6a,7,8,9-
+
+esaidroindolo \[4,3-fg\]
+
+chinolina-9-
+
+carbossammide
+
+1-(2-
+
+tienoil)
+
+\-LSD
+
+1-(tiofene
+
+\-2-
+
+carbo
+
+nil) \-LSD
+
 1V-LSD
 
 N,N-dietil-7-metil-4- pentanoil-4,6,6a,7,8,9- esaidroindolo\[4,3-fg\] chinolina-9-carbossammide
@@ -323,6 +349,60 @@ N-fenil-N-\[1- (2-feniletil) piperidin-4- il\]-3-fenil- propanamide
 1-\[1-(3-metilfenil) cicloesil\]pirrolidina
 
 1-\[1-(m-tolil) cicloesil\] pirrolidina 3-metilrolici- clidina 3-metil Roliciclidina 3-metil-pcpy 3-metil PCPy 3MEPPY
+
+3'-Me-PVP
+
+1-(3-metilfenil)
+
+\-2-(pirrolidin-1-il)
+
+pentan-1-one
+
+1-(m-to
+
+lil)-2-
+
+pirrolidin
+
+\-1-
+
+ilpentan
+
+\-1-one
+
+3'-Mealfa
+
+\-PVP
+
+meta-piro
+
+valerone
+
+meta-metil
+
+\-?-PVP
+
+3-metil
+
+\-?-PVP
+
+3-Me-
+
+?-PVP
+
+3Me-
+
+?-PVP
+
+3Me-
+
+alfa-PVP
+
+O-2480
+
+3Me-
+
+?P-VP
 
 3-MeO-NBOMe
 
@@ -1728,37 +1808,9 @@ diamorfina
 
 Esaidrocannabiesolo
 
-3-esil-6a,7,8,9,10,10a
+3-esil-6a,7,8,9,10,10a -esaidro-6,6,9- trimetil-6H- dibenzo\[b,d\]pi ran-1-olo
 
-\-esaidro-6,6,9-
-
-trimetil-6H-
-
-dibenzo\[b,d\]pi
-
-ran-1-olo
-
-HHCH,
-
-3-esil-6,6
-
-,9
-
-\-trimetil
-
-\-6a,7,8,9,
-
-,10a-
-
-esaidroben
-
-zo
-
-\[c\]cromen
-
-\-1-olo
-
-HHC-H
+HHCH, 3-esil-6,6 ,9 -trimetil -6a,7,8,9, ,10a- esaidroben zo \[c\]cromen -1-olo HHC-H
 
 Estere metilico dell'acido lisergico
 
@@ -2314,33 +2366,9 @@ N,N-dietil-2-\[2-\[(4- metossifenil)metil\]-5- nitro-benzimidazol-1-il\]e tanamm
 
 Metonitazepina
 
-2-(4-metossibenzil)
+2-(4-metossibenzil) -5-nitro-1-(2- (pirrolidin-1-il) etil)-1H-benz o\[d\]imidazolo
 
-\-5-nitro-1-(2-
-
-(pirrolidin-1-il)
-
-etil)-1H-benz
-
-o\[d\]imidazolo
-
-2-\[(4-
-
-2-\[(4-
-
-metossife
-
-nil)metil\]
-
-\-5-nitro
-
-\-1-(2-
-
-pirrolidin
-
-\-1-iletil) benz
-
-imidazolo
+2-\[(4- 2-\[(4- metossife nil)metil\] -5-nitro -1-(2- pirrolidin -1-iletil) benz imidazolo
 
 Metopone
 
@@ -2443,6 +2471,52 @@ Nandrolone
 NDTDI
 
 (N,N-dietil-3-\[metil(1,3, 4,5-tetraidrobenzo\[cd\] indol-4-il)amino\] propanamide
+
+NMDMSB
+
+1-naftil
+
+4-metil-3-
+
+(dimetilsulfamoil)
+
+\- benzoato
+
+1-naftil
+
+3-(dimetil
+
+sulfa)
+
+moil) \-4-metil-
+
+benzoato
+
+naftalen
+
+\-1-il
+
+3-(dimetil
+
+sulfa)
+
+moil) \-4-metil
+
+benzoato
+
+naftalen
+
+\-1-il
+
+3-(N,N-
+
+dimetil
+
+sulfa
+
+moil) \-4-metil
+
+benzoato
 
 N-butilbutilone
 
@@ -2740,6 +2814,26 @@ N,N-dietil-5-nitro-2 -\[(4-propossifenil) metil\]-1H-benzimida- zolo-1-etanammin
 
 proponita- zene
 
+protonitazepina
+
+5-nitro-2-\[(4-propos
+
+sifenil)metil\]-1-(2-
+
+(pirrolidin-1-
+
+iletil)
+
+benzimidazolo
+
+N-pirro
+
+lidino
+
+protonita
+
+zene
+
 Psilocibina
 
 diidrogeno fosfato del 3-\[2-(dimetilamino) etil\]indol-4-olo
@@ -2810,55 +2904,11 @@ Tebaina
 
 paramorfina
 
-Tetraidrocannabiforo
+Tetraidrocannabiforolo
 
-lo
+3-eptil-6a,7,8,10a -tetraidro-6,6,9- trimetil-6H-dibenzo \[b,d\]piran-1-olo
 
-3-eptil-6a,7,8,10a
-
-\-tetraidro-6,6,9-
-
-trimetil-6H-dibenzo
-
-\[b,d\]piran-1-olo
-
-3-eptil-6,
-
-6,9-
-
-trimetil
-
-\-6a,7,8,
-
-10a-
-
-tetraidro
-
-benzo\[c\]
-
-cromen-1-
-
-olo
-
-THCP
-
-Delta-9-
-
-THCP
-
-Δ9-THCP
-
-(-)-Trans
-
-Δ9
-
-\- tetrai
-
-drocan
-
-nabiforolo
-
-THC-eptil
+3-eptil-6, 6,9- trimetil -6a,7,8, 10a- tetraidro benzo\[c\] cromen-1- olo THCP Delta-9- THCP ?9-THCP (-)-Trans ?9 - tetrai drocan nabiforolo THC-eptil
 
 Tetraidrofuranilfenta- nil (THF-F)
 
@@ -2942,11 +2992,7 @@ MAB-CHMINACA
 
 xilazina
 
-2-(2,6-dimetilfenilami
-
-no) -5,6-diidro
-
-\-4H-tiazina
+2-(2,6-dimetilfenilami no) -5,6-diidro -4H-tiazina
 
 XLR-11
 
