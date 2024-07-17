@@ -42,29 +42,9 @@ N,N-dietil-7-metil-4- propanoil-6,6a,8,9- tetraidroindolo\[4,3-fg\] chinolina-9-
 
 1T-LSD
 
-N,N-dietil-7-metil-4-
+N,N-dietil-7-metil-4- (tiofene-2-carbonil) -4,6,6a,7,8,9- esaidroindolo \[4,3-fg\] chinolina-9- carbossammide
 
-(tiofene-2-carbonil) -4,6,6a,7,8,9-
-
-esaidroindolo \[4,3-fg\]
-
-chinolina-9-
-
-carbossammide
-
-1-(2-
-
-tienoil)
-
-\-LSD
-
-1-(tiofene
-
-\-2-
-
-carbo
-
-nil) \-LSD
+1-(2- tienoil) -LSD 1-(tiofene -2- carbo nil) -LSD
 
 1V-LSD
 
@@ -212,7 +192,7 @@ MXP
 
 1-(2-metilfenil)-2- (pirrolidin-1-il) pentan-1-one
 
-2-Me-?-PVP
+2-Me-α-PVP
 
 2-Metilamfetamina
 
@@ -224,11 +204,11 @@ MXP
 
 1-\[2-metil-4-(3-fenilprop -2-en-1-il) piperazina-1- il\] butan-1-one
 
-2-metil-?-PHiP
+2-metil-α-PHiP
 
 4-metil-1-(2-metilfenil) -2-(pirrolidin-1-il) pentan-1-one
 
-2-metil-alfa- PHiP 2-metil-? -PiHP 2-metil -alpha- PiHP
+2-metil-alfa- PHiP 2-metil-α -PiHP 2-metil -alpha- PiHP
 
 2-metiletilbufedrone
 
@@ -352,57 +332,9 @@ N-fenil-N-\[1- (2-feniletil) piperidin-4- il\]-3-fenil- propanamide
 
 3'-Me-PVP
 
-1-(3-metilfenil)
+1-(3-metilfenil) -2-(pirrolidin-1-il) pentan-1-one
 
-\-2-(pirrolidin-1-il)
-
-pentan-1-one
-
-1-(m-to
-
-lil)-2-
-
-pirrolidin
-
-\-1-
-
-ilpentan
-
-\-1-one
-
-3'-Mealfa
-
-\-PVP
-
-meta-piro
-
-valerone
-
-meta-metil
-
-\-?-PVP
-
-3-metil
-
-\-?-PVP
-
-3-Me-
-
-?-PVP
-
-3Me-
-
-?-PVP
-
-3Me-
-
-alfa-PVP
-
-O-2480
-
-3Me-
-
-?P-VP
+1-(m-to lil)-2- pirrolidin -1- ilpentan -1-one 3'-Mealfa -PVP meta-piro valerone meta-metil -α-PVP 3-metil -α-PVP 3-Me- α-PVP 3Me- α-PVP 3Me- alfa-PVP O-2480 3Me- αP-VP
 
 3-MeO-NBOMe
 
@@ -584,7 +516,7 @@ N-etil-1-(4-fluorofenil) propan-2-amina
 
 4-fluoroetam- fetamina
 
-4F-3-metil-?-PHP
+4F-3-metil-α-PHP
 
 1-(4-fluoro-3-metil- fenil)-2-pirrolidin-1- il-esan-1-one
 
@@ -938,7 +870,7 @@ N-Etil-N- isopropil-5- metossitripta- mina
 
 1-(5-metiltiofen-2-il) propan-2-ammina
 
-alfa,5-dimetil -2-tiofeneta- nammina ?,5-dimetil-2- tiofenetilam- mina
+alfa,5-dimetil -2-tiofeneta- nammina α,5-dimetil-2- tiofenetilam- mina
 
 5,3-AB-CHMFUPPYCA
 
@@ -990,17 +922,17 @@ N2-\[5-(4- fluorofenil)-1 -(pent-4-en-1- il)-1H-pirazol -3-carbonil\]-3 -metilva
 
 2-\[\[2-(4-etil-2,5 -dimetossi-fenil) etilamino\] metil\] fenolo
 
-?-D2PV
+α-D2PV
 
 1,2-difenil-2- (pirrolidin-1-il)etan -1-one
 
 A-D2PV
 
-?-FHiP
+α-FHiP
 
 4-mitil-1-fenil-2 -pirrolidin-1-il-pentan -1-one
 
-Alfa-PHiP ?-pirro- lidinoisoesio- fenone ?-pirroli di- noisoesa- fenone ?-PiHP alfa-PiHP
+Alfa-PHiP α-pirro- lidinoisoesio- fenone α-pirroli di- noisoesa- fenone α-PiHP alfa-PiHP
 
 A-FUBIACA
 
@@ -1186,13 +1118,13 @@ alfa-PEP
 
 1-fenil-2-(pirrolidin- 1-il)eptan-1-one
 
-PV-8 alfa-PHPP ?-PHPP
+PV-8 alfa-PHPP α-PHPP
 
 alfa-PHP
 
 (2-(pirrolidin-1-il)-1- (fenil)esan-1-one)
 
-(?-Pyrro- lidinohexio- phenone), (?-pirro- lidinoesano- fenone), (?-PHP)
+(α-Pyrro- lidinohexio- phenone), (α-pirro- lidinoesano- fenone), (α-PHP)
 
 Alfaprodina
 
@@ -1202,13 +1134,13 @@ alfa-PVP
 
 (1-fenil-2-(1-pirrolidi- nil)-1-pentanone)
 
-( (RS)1-fenil- 2-(1-pirroli- dinil)-1-pen- tanone), (alfa-pirroli- dinovalerofe- none), (?-PVP)
+( (RS)1-fenil- 2-(1-pirroli- dinil)-1-pen- tanone), (alfa-pirroli- dinovalerofe- none), (α-PVP)
 
 ALFA - PVT
 
 (2-(pirrolidin-1-il)-1- (tiofen-2-il)pentan-1-one)
 
-(Alpha-pyrrol- idinopentioth- iophenone) (alfa-pirro lidinopentioti ofenone) (?-PVT)
+(Alpha-pyrrol- idinopentioth- iophenone) (alfa-pirro lidinopentioti ofenone) (α-PVT)
 
 Alfentanil
 
@@ -1402,7 +1334,7 @@ BOH-PHP
 
 1-fenil-2-(pirrolidin-1- il)esan-1-olo
 
-?-PHP M1
+α-PHP M1
 
 Bromadolina
 
@@ -1422,7 +1354,7 @@ BUFEDRONE
 
 (2-(metilamino)-1- fenilbutan-1-one)
 
-(? - methy lam- ino-butyrophe- none)
+(α - methy lam- ino-butyrophe- none)
 
 Butilone
 
@@ -2258,7 +2190,7 @@ MDPBP
 
 1-(1,3-benzodiossol-5-il)- 2-(pirrolidin-1-il)butan-1 -one
 
-3',4'- metilendiossi- ?-pirrolidino- butirofenone
+3',4'- metilendiossi- α-pirrolidino- butirofenone
 
 MDPHiP
 
@@ -2270,7 +2202,7 @@ MDPHP
 
 1-(1,3-benzodiossol-5-il)- 2-(pirrolidin-1-il)esan- 1-one
 
-metilendiossi- ?-pirroli- dinoesiofeno- ne
+metilendiossi- α-pirroli- dinoesiofeno- ne
 
 Meclofenossato
 
@@ -2474,49 +2406,9 @@ NDTDI
 
 NMDMSB
 
-1-naftil
+1-naftil 4-metil-3- (dimetilsulfamoil) - benzoato
 
-4-metil-3-
-
-(dimetilsulfamoil)
-
-\- benzoato
-
-1-naftil
-
-3-(dimetil
-
-sulfa)
-
-moil) \-4-metil-
-
-benzoato
-
-naftalen
-
-\-1-il
-
-3-(dimetil
-
-sulfa)
-
-moil) \-4-metil
-
-benzoato
-
-naftalen
-
-\-1-il
-
-3-(N,N-
-
-dimetil
-
-sulfa
-
-moil) \-4-metil
-
-benzoato
+1-naftil 3-(dimetil sulfa) moil) -4-metil- benzoato naftalen -1-il 3-(dimetil sulfa) moil) -4-metil benzoato naftalen -1-il 3-(N,N- dimetil sulfa moil) -4-metil benzoato
 
 N-butilbutilone
 
@@ -2528,13 +2420,13 @@ N-cicloesil butilone
 
 1-(1,3-benzodiossol-5-il) -2-(cicloesilammino) butan-1-one
 
-1-(2H-1,3- benzodiossol -5-il)-2- (cicloesilam mino) butan -1-one cibutilone 3,4-metilene nediossi- ?-cicloe silammino butiofenone
+1-(2H-1,3- benzodiossol -5-il)-2- (cicloesilam mino) butan -1-one cibutilone 3,4-metilene nediossi- α-cicloe silammino butiofenone
 
 N-cicloesil metilone
 
 1-(1,3-benzodiossol-5-il) -2-(cicloesilammino)propan -1-one
 
-N-cicloesime- tilone ciputilone 3,4- metilenediossi -?-cicloesi- lamminopropi- ofenone
+N-cicloesime- tilone ciputilone 3,4- metilenediossi -α-cicloesi- lamminopropi- ofenone
 
 N-etilamfetamina
 
@@ -2554,7 +2446,7 @@ N-etilpentedrone
 
 2-(etilamino)-1-fenilpen- tan-1-one
 
-N-etilnorpen- tedrone ?-etila- minopentiofe- none
+N-etilnorpen- tedrone α-etila- minopentiofe- none
 
 N-etilpentilone (efilone)
 
@@ -2714,7 +2606,7 @@ PENTEDRONE
 
 (2-(metilamino)-1- fenilpentan-1-one)
 
-(?-Methylamin- o-valeropheno- ne (?-etil-metca- tinone)
+(α-Methylamin- o-valeropheno- ne (α-etil-metca- tinone)
 
 pentil MDA 19
 
@@ -2816,23 +2708,9 @@ proponita- zene
 
 protonitazepina
 
-5-nitro-2-\[(4-propos
+5-nitro-2-\[(4-propos sifenil)metil\]-1-(2- (pirrolidin-1- iletil) benzimidazolo
 
-sifenil)metil\]-1-(2-
-
-(pirrolidin-1-
-
-iletil)
-
-benzimidazolo
-
-N-pirro
-
-lidino
-
-protonita
-
-zene
+N-pirro lidino protonita zene
 
 Psilocibina
 
@@ -2908,7 +2786,7 @@ Tetraidrocannabiforolo
 
 3-eptil-6a,7,8,10a -tetraidro-6,6,9- trimetil-6H-dibenzo \[b,d\]piran-1-olo
 
-3-eptil-6, 6,9- trimetil -6a,7,8, 10a- tetraidro benzo\[c\] cromen-1- olo THCP Delta-9- THCP ?9-THCP (-)-Trans ?9 - tetrai drocan nabiforolo THC-eptil
+3-eptil-6, 6,9- trimetil -6a,7,8, 10a- tetraidro benzo\[c\] cromen-1- olo THCP Delta-9- THCP Δ9-THCP (-)-Trans Δ9 - tetrai drocan nabiforolo THC-eptil
 
 Tetraidrofuranilfenta- nil (THF-F)
 

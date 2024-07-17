@@ -10,6 +10,8 @@ Le sostanze correlate al fentanil comprendono qualsiasi sostanza non altrimenti 
 
 L'Ayahuasca puo' essere costituita da un estratto, da un macinato, o da polvere, ottenuto principalmente dalle piante Banisteriopsis caapi, Psychotria viridis, contenente DMT e uno o entrambi dei seguenti componenti attivi: armalina, armina
 
+Sono espressamente escluse dalla presente tabella le seguenti sostanze classificate come precursori di droghe di categoria 1 che possono essere utilizzate per la fabbricazione illecita di fentanil e dei suoi analoghi»: 4-AP (N-fenilpiperidin-4-ammina); 1-boc-4-AP (terz-butil 4-anilinopiperidin-1-carbossilato); N-fenil-1-(2-feniletil) piperidin-4-ammina (ANPP); norfentanil (N-fenil-N-(piperidin-4-il) propanammide); 1-(2-feniletil)piperidin-4-one (NPP).
+
 TABELLA II
 
 SOSTANZE
