@@ -708,6 +708,8 @@ Clotiazepam
 
 5-(orto-clorofenil)- 7-etil-1,3-diidro- 1-metil-2H- tieno\[2,3-e\]-1,4- diazepin-2-one
 
+composizioni per somministrazione ad uso orale di cannabidiolo ottenuto da estratti di Cannabis
+
 Delorazepam
 
 7-cloro-5-(orto- clorofenil)-1,3- diidro-2H-1,4- benzodiazepin-2-one
