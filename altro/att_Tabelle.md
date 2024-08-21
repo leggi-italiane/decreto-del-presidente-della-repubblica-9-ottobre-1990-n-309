@@ -114,6 +114,64 @@ Acrilfentanil
 
 2,5-dimetossi-4-iodo- fenetilamina
 
+2C-T
+
+2-\[2,5-dimetossi-4-
+
+(metilsulfanil)
+
+fenil\]etan-1-ammina
+
+2-(2,5
+
+\-dimetossi
+
+\-4-
+
+(metiltio) fenil)
+
+etan-1
+
+\-ammina
+
+2,5-
+
+dimetossi
+
+\-4-
+
+(metiltio) benzene-
+
+etanammina
+
+2,5-
+
+dimetossi-
+
+4-metil-
+
+tiofene-
+
+tilammina
+
+4-
+
+metiltio-
+
+2,5-dime-
+
+tossifene-
+
+tilammina
+
+4-
+
+metiltio
+
+\-2,5-DMPEA
+
+2C-T-1
+
 2C-T-2
 
 2,5-dimetossi-4-etiltio- fenetilamina
@@ -349,6 +407,78 @@ N-ethyl-1-(3-metossifenil) cicloesanamina
 3-MeO-PCP
 
 1-\[1-(3-metossifenil) cicloesil\]piperidina
+
+3-metil-α-PHiP
+
+4-metil-1-
+
+(3-metilfenil)-2-
+
+(pirrolidin-1-il)
+
+pentan-1-one
+
+4-metil-1
+
+\-(m-tolil) -2-pir-
+
+rolidin-1
+
+\-il-pen-
+
+tan-1-one
+
+3'-metil
+
+\-alfa-
+
+PiHP
+
+3-metil
+
+\-alfa
+
+\-PHiP
+
+3-Me-alfa
+
+\-PiHP
+
+3-metil-
+
+α
+
+\-pir-
+
+rolidi-
+
+noisoesio-
+
+fenone
+
+3-metil-
+
+α
+
+\-pir-
+
+rolidinoi-
+
+soesa-
+
+fenone
+
+3-metil-
+
+α
+
+\-pir-
+
+rolidi-
+
+noisoesa-
+
+nofenone
 
 3-metilcrotonilfentanil
 
@@ -615,6 +745,30 @@ N-(4-idrossifenil)-N- \[1-(2-feniletil) piperidin-4-il\] -butanamide
 3\[2-(dietilamino)etil\] -1H-indol-4-olo
 
 CZ-74, etocina
+
+4-HO-DPT
+
+3-\[2-
+
+(dipropilammino) etil\]-1H-indol-4-olo
+
+4-idrossi
+
+\-N,N-
+
+dipropil-
+
+triptamina
+
+4-idrossi
+
+\-n,n-
+
+dipropil
+
+ammino-
+
+triptamina
 
 4-HO-EPT
 
@@ -959,6 +1113,40 @@ ADB-INACA
 AB-FUBINACA
 
 N-(1-amino-3-metil-1-ossi- butan-2-il)-1-\[(4-fluoro- fenil)metil\]in dazol-3-carbossamide
+
+A-PBITMO
+
+(adamantan-1-il) (3-pentil-2-tiosso-
+
+2,3-diidro-1H-benzo\[d\]
+
+imidazol-1-il)
+
+metanone
+
+(3-pentil
+
+\-2-tios-
+
+so-2,3
+
+\-diidro
+
+\-1H-benzi-
+
+midazol-
+
+1-il) (trici-
+
+clo\[3.3.
+
+1.13,7\]
+
+decan-1-
+
+il)meta-
+
+none
 
 AB-PINACA
 
@@ -2427,6 +2615,92 @@ N-cicloesil metilone
 1-(1,3-benzodiossol-5-il) -2-(cicloesilammino)propan -1-one
 
 N-cicloesime- tilone ciputilone 3,4- metilenediossi -α-cicloesi- lamminopropi- ofenone
+
+N-desetil etonitazene
+
+2-\[2-
+
+(4-etossibenzil)-5-
+
+nitro-1H-benzo
+
+\[d\]imidazol-1-il\]
+
+\-N-etiletanammi
+
+2-\[2-\[
+
+(4-etos-
+
+sifenil)
+
+metil\]
+
+\-5-nitro
+
+\-benzi-
+
+midazol
+
+\-1-il\]
+
+\-N-etil
+
+\-eta-
+
+nammina
+
+Dese-
+
+tiletoni-
+
+tazene
+
+NDE
+
+N-desetil
+
+isotonitazene
+
+N-etil-2-\[2-\[
+
+(4-isopropossifenil) metil\]-5-nitro
+
+\-benzimidazol-1-il
+
+\]etanammina
+
+N-etil-2-
+
+\[\[4-(1-
+
+metiletos-
+
+si) fenil\]
+
+metil\]-
+
+5-nitro-
+
+1H-benzi-
+
+midazol-
+
+1-etanam-
+
+mina
+
+N-desetil
+
+isotoni-
+
+tazene
+
+N-deseti-
+
+lisotoni-
+
+tazene
 
 N-etilamfetamina
 
