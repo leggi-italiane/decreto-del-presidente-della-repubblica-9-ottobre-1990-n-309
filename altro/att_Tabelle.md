@@ -114,63 +114,119 @@ Acrilfentanil
 
 2,5-dimetossi-4-iodo- fenetilamina
 
-2C-T
+2C-iP
 
-2-\[2,5-dimetossi-4-
+2-(2,5-dimetossi-4-
 
-(metilsulfanil)
+(propan-2-ile)fenil)
 
-fenil\]etan-1-ammina
+etanammina
 
-2-(2,5
+2-\[2,5-
 
-\-dimetossi
+dimetossi-
 
-\-4-
+4-(propan-
 
-(metiltio) fenil)
+2-ile) fenil\]etan
 
-etan-1
+\-1-ammina
 
-\-ammina
+2-(4-
 
-2,5-
+isopropil
+
+\-2,5-
 
 dimetossi
 
-\-4-
-
-(metiltio) benzene-
+\-fenil)
 
 etanammina
+
+2-(4-
+
+isopropil-
 
 2,5-
 
 dimetossi-
 
-4-metil-
+fenil)
 
-tiofene-
+etanammina
 
-tilammina
+2-(4-
 
-4-
+isopropil
 
-metiltio-
+\-2,5-
 
-2,5-dime-
+dimetossi-
 
-tossifene-
+fenil)etan
 
-tilammina
+\-1-ammina
 
-4-
+2,5-
 
-metiltio
+dimetossi-
 
-\-2,5-DMPEA
+4-(1-meti-
 
-2C-T-1
+letil)ben-
+
+zene-
+
+etanammina
+
+4-isopro-
+
+pil-2,5-
+
+dimetos-
+
+sif-eneti-
+
+lammina
+
+2C-IP
+
+Jelena
+
+2-CMC
+
+1-(2-clorofenil)-2-
+
+(metilammino)propan-1
+
+\-one
+
+1-(2-cloro
+
+fenil)-2-
+
+(metilam-
+
+mino)-1-
+
+propanone
+
+2-clorome-
+
+tcatinone
+
+2Cl-metil-
+
+catinone
+
+2Cl-MC
+
+2C-T
+
+2-\[2,5-dimetossi-4- (metilsulfanil) fenil\]etan-1-ammina
+
+2-(2,5 -dimetossi -4- (metiltio) fenil) etan-1 -ammina 2,5- dimetossi -4- (metiltio) benzene- etanammina 2,5- dimetossi- 4-metil- tiofene- tilammina 4- metiltio- 2,5-dime- tossifene- tilammina 4- metiltio -2,5-DMPEA 2C-T-1
 
 2C-T-2
 
@@ -376,6 +432,44 @@ N-fenil-N-\[1- (2-feniletil) piperidin-4- il\]-3-fenil- propanamide
 
 3-idrossi- fenciclidina
 
+3-Me-PCE
+
+N-etil-1-
+
+(3-metilfenil) cicloesan-1-ammina
+
+N-etil-1-
+
+(3-metil-
+
+fenil)
+
+cicloesa-
+
+nammina
+
+N-etil-1-
+
+(m-tolil) cicloe-
+
+sanammina
+
+N-etil-1-
+
+(m-tolil) cicloesan
+
+\-1-ammina
+
+3-metil-
+
+PCE
+
+3-metil
+
+eticicli-
+
+dina
+
 3-Me-PCP
 
 1-\[1-(3-metilfenil) cicloesil\] piperidina
@@ -410,75 +504,9 @@ N-ethyl-1-(3-metossifenil) cicloesanamina
 
 3-metil-α-PHiP
 
-4-metil-1-
+4-metil-1- (3-metilfenil)-2- (pirrolidin-1-il) pentan-1-one
 
-(3-metilfenil)-2-
-
-(pirrolidin-1-il)
-
-pentan-1-one
-
-4-metil-1
-
-\-(m-tolil) -2-pir-
-
-rolidin-1
-
-\-il-pen-
-
-tan-1-one
-
-3'-metil
-
-\-alfa-
-
-PiHP
-
-3-metil
-
-\-alfa
-
-\-PHiP
-
-3-Me-alfa
-
-\-PiHP
-
-3-metil-
-
-α
-
-\-pir-
-
-rolidi-
-
-noisoesio-
-
-fenone
-
-3-metil-
-
-α
-
-\-pir-
-
-rolidinoi-
-
-soesa-
-
-fenone
-
-3-metil-
-
-α
-
-\-pir-
-
-rolidi-
-
-noisoesa-
-
-nofenone
+4-metil-1 -(m-tolil) -2-pir- rolidin-1 -il-pen- tan-1-one 3'-metil -alfa- PiHP 3-metil -alfa -PHiP 3-Me-alfa -PiHP 3-metil- α -pir- rolidi- noisoesio- fenone 3-metil- α -pir- rolidinoi- soesa- fenone 3-metil- α -pir- rolidi- noisoesa- nofenone
 
 3-metilcrotonilfentanil
 
@@ -748,27 +776,9 @@ CZ-74, etocina
 
 4-HO-DPT
 
-3-\[2-
+3-\[2- (dipropilammino) etil\]-1H-indol-4-olo
 
-(dipropilammino) etil\]-1H-indol-4-olo
-
-4-idrossi
-
-\-N,N-
-
-dipropil-
-
-triptamina
-
-4-idrossi
-
-\-n,n-
-
-dipropil
-
-ammino-
-
-triptamina
+4-idrossi -N,N- dipropil- triptamina 4-idrossi -n,n- dipropil ammino- triptamina
 
 4-HO-EPT
 
@@ -1116,37 +1126,9 @@ N-(1-amino-3-metil-1-ossi- butan-2-il)-1-\[(4-fluoro- fenil)metil\]in dazol-3-ca
 
 A-PBITMO
 
-(adamantan-1-il) (3-pentil-2-tiosso-
+(adamantan-1-il) (3-pentil-2-tiosso- 2,3-diidro-1H-benzo\[d\] imidazol-1-il) metanone
 
-2,3-diidro-1H-benzo\[d\]
-
-imidazol-1-il)
-
-metanone
-
-(3-pentil
-
-\-2-tios-
-
-so-2,3
-
-\-diidro
-
-\-1H-benzi-
-
-midazol-
-
-1-il) (trici-
-
-clo\[3.3.
-
-1.13,7\]
-
-decan-1-
-
-il)meta-
-
-none
+(3-pentil -2-tios- so-2,3 -diidro -1H-benzi- midazol- 1-il) (trici- clo\[3.3. 1.13,7\] decan-1- il)meta- none
 
 AB-PINACA
 
@@ -1203,6 +1185,8 @@ ACETILFENTANIL
 N-fenil-N-\[1-(2-feniletil) piperidin-4-il\]acetamide
 
 desmetil- fentanil
+
+acetilmetadolo
 
 Acetorfina
 
@@ -1734,6 +1718,52 @@ N-\[2-(1H-indol-3-il)etil\] -N-prop-2-enilprop-2-en-1- amina
 
 N,N-diallil- triptamina
 
+delta-8-THCP
+
+3-eptil-6a,7,10,10a-
+
+tetraidro-6,6,9-
+
+trimetil-6H-dibenzo
+
+\[b,d\]piran-1-olo
+
+3-eptil-6,
+
+6,9-trime-
+
+til-6a,7,
+
+10,10a-
+
+tetraidro-
+
+benzo\[c\]
+
+cromen-1
+
+\-olo
+
+JWH 091
+
+Δ8-THCP
+
+Δ8-tetrai-
+
+drocan-
+
+nabiforolo
+
+Δ8-THC-C7
+
+THC-C7
+
+Δ8-THC-
+
+eptil
+
+THC-eptil
+
 Delta-8-trans- tetraidrocannabinolo (THC)
 
 Delta-9-trans- tetraidrocannabinolo (THC)
@@ -2117,6 +2147,58 @@ G-130
 (5,5-dimetil-2-fenil-mor- folina)
 
 5,5-Dimethyl- 2-phenylmor- pholine)
+
+H4-CBD
+
+2-(2-isopropil-5-
+
+metilcicloesil)-5-
+
+pentilbenzene-1,3-
+
+diolo
+
+2-(5-metil
+
+\-2-propan
+
+\-2-ilciclo
+
+\-esil)-5-
+
+pentilben
+
+\-zene-1,3
+
+\-diolo
+
+2-\[5-metil
+
+\-2-(1-meti
+
+\-letil)
+
+cicloesil\]
+
+\-5-pentil
+
+\-1,3-
+
+benzene
+
+\-diolo
+
+H4-CBD
+
+H4CBD
+
+HCBD
+
+THD
+
+cicloesil
+
+CBD
 
 HHC
 
@@ -2618,89 +2700,15 @@ N-cicloesime- tilone ciputilone 3,4- metilenediossi -α-cicloesi- lamminopropi- 
 
 N-desetil etonitazene
 
-2-\[2-
+2-\[2- (4-etossibenzil)-5- nitro-1H-benzo \[d\]imidazol-1-il\] -N-etiletanammi
 
-(4-etossibenzil)-5-
+2-\[2-\[ (4-etos- sifenil) metil\] -5-nitro -benzi- midazol -1-il\] -N-etil -eta- nammina Dese- tiletoni- tazene NDE
 
-nitro-1H-benzo
+N-desetil isotonitazene
 
-\[d\]imidazol-1-il\]
+N-etil-2-\[2-\[ (4-isopropossifenil) metil\]-5-nitro -benzimidazol-1-il \]etanammina
 
-\-N-etiletanammi
-
-2-\[2-\[
-
-(4-etos-
-
-sifenil)
-
-metil\]
-
-\-5-nitro
-
-\-benzi-
-
-midazol
-
-\-1-il\]
-
-\-N-etil
-
-\-eta-
-
-nammina
-
-Dese-
-
-tiletoni-
-
-tazene
-
-NDE
-
-N-desetil
-
-isotonitazene
-
-N-etil-2-\[2-\[
-
-(4-isopropossifenil) metil\]-5-nitro
-
-\-benzimidazol-1-il
-
-\]etanammina
-
-N-etil-2-
-
-\[\[4-(1-
-
-metiletos-
-
-si) fenil\]
-
-metil\]-
-
-5-nitro-
-
-1H-benzi-
-
-midazol-
-
-1-etanam-
-
-mina
-
-N-desetil
-
-isotoni-
-
-tazene
-
-N-deseti-
-
-lisotoni-
-
-tazene
+N-etil-2- \[\[4-(1- metiletos- si) fenil\] metil\]- 5-nitro- 1H-benzi- midazol- 1-etanam- mina N-desetil isotoni- tazene N-deseti- lisotoni- tazene
 
 N-etilamfetamina
 
@@ -3093,6 +3101,94 @@ Tiofenefentanil
 N-(1-phenethylipiperidin- 4-yl)-N-phenylthiophene-2- carboxamide
 
 N-(1-fenetil- piperidin-4- il)-N-fenil- tiofene-2-car- bossamide
+
+THCB
+
+3-butil-6,6,9-trimetil
+
+\-6a,7,8,10a-tetraidro
+
+\-6H-dibenzo\[b,d\]piran
+
+\-1-olo
+
+3-butil-6,
+
+6,9-
+
+trimetil-
+
+6a,7,8,10a
+
+\-tetraidro
+
+benzo\[c\]
+
+cromen-1-
+
+olo
+
+3-butil-
+
+6a,7,8,10a
+
+\-tetraidro
+
+\-6,6,9-
+
+trimetil
+
+\-6H-
+
+dibenzo
+
+\[b,d\]piran
+
+\-1-olo
+
+nor-THC
+
+delta-9-
+
+THCB
+
+delta-9-
+
+tetraidroc
+
+annabutolo
+
+delta-9-
+
+tetraidroc
+
+annabinolo
+
+\-C4
+
+delta-9-
+
+THC-butil
+
+delta-9-
+
+THC-C4
+
+THC-butil
+
+tetraidro
+
+cannabinol
+
+\-C4
+
+THC-C4
+
+tetraidro
+
+\-cannabut-
+
+olo
 
 TMA (3,4,5- trimetossiamfetamina)
 

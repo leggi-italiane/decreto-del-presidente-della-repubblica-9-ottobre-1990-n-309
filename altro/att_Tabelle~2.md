@@ -152,9 +152,29 @@ Clordemetildiazepam
 
 Delorazepam
 
-4-clorodiazepam
+4'-cloro descloroal-
 
-7-cloro-5- (4-clorofenil)-1- metil-3H-1,4- benzodiazepin-2-one
+prazolam 4-clorodiazepam
+
+6-(4-clorofenil) -1-metil-4H-
+
+\[1,2,4\]triazolo
+
+\[4,3-a\]\[1,4\]
+
+benzodiazepina 7-cloro-5- (4-clorofenil)-1- metil-3H-1,4- benzodiazepin-2-one
+
+4'-cloro-
+
+descloroal
+
+prazolam
+
+4'Cl-
+
+descloroal
+
+prazolam
 
 Clordiazepossido
 
