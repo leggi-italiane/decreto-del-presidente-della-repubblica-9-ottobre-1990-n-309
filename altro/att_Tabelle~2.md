@@ -406,6 +406,14 @@ Codeina\*\*
 
 3-O-metilmorfina
 
+destroamfe-
+
+tamina
+
+desamfetamina
+
+dexamfetamina
+
 Destromoramide
 
 (+)-4-\[2-metil-4- osso-3,3-difenil-4- (1- pirrolidinil)butil\]- morfolino

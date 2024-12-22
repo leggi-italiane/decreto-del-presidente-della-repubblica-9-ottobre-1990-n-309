@@ -270,49 +270,11 @@ MXP
 
 N-(orto-metos- sibenzil)-3,4- dimetossimfe- tamina
 
-3,4-metilenediossi
+3,4-metilenediossi -fenmetrazina
 
-\-fenmetrazina
+2-(1,3-benzodiossol- 5-il)-3-metilmo- rfolina)
 
-2-(1,3-benzodiossol-
-
-5-il)-3-metilmo-
-
-rfolina)
-
-2-(2H-1,3-
-
-benzodios-
-
-sol-5-il)-
-
-3-metilmo-
-
-rfolina
-
-2-(benzo
-
-\[d\]\[1,3\]
-
-diossol
-
-\-5-il)-3-
-
-metilmor-
-
-folina
-
-metilene-
-
-diossifen-
-
-metrazina
-
-3,4-MDPM
-
-3,4-MD-PM
-
-3-MDPM
+2-(2H-1,3- benzodios- sol-5-il)- 3-metilmo- rfolina 2-(benzo \[d\]\[1,3\] diossol -5-il)-3- metilmor- folina metilene- diossifen- metrazina 3,4-MDPM 3,4-MD-PM 3-MDPM
 
 3,4-Pr-PipVP
 
@@ -988,75 +950,11 @@ N2-\[5-(4- fluorofenil)-1 -(pent-4-en-1- il)-1H-pirazol -3-carbonil\]-3 -metilva
 
 (6-(2-amino- propyl)indo- le)
 
-6-metil desnitroeto-
+6-metil desnitroeto- nitazene
 
-nitazene
+2-\[(4-etossifenil) metil\]-N,N-dietil- 6-metil-1H- benzimidazol-1- etanammina
 
-2-\[(4-etossifenil)
-
-metil\]-N,N-dietil-
-
-6-metil-1H-
-
-benzimidazol-1-
-
-etanammina
-
-2-(2-(4-
-
-etossiben-
-
-zil)-6-
-
-metil-1H-
-
-benzo\[d\]
-
-imidazol-
-
-1-il)-N,N-
-
-dietiletan
-
-\-1-ammina
-
-1-\[2-
-
-(dietilam
-
-mino)etil\]
-
-\-2-
-
-(p-etos) sibenzil)-
-
-6-metil-
-
-benzimi-
-
-dazolo
-
-6-metil
-
-etodesni-
-
-tazene
-
-6-metil
-
-etazene
-
-6-metilde-
-
-snitroeto-
-
-nitazene
-
-6-metilet-
-
-odesnita-
-
-zene
+2-(2-(4- etossiben- zil)-6- metil-1H- benzo\[d\] imidazol- 1-il)-N,N- dietiletan -1-ammina 1-\[2- (dietilam mino)etil\] -2- (p-etos) sibenzil)- 6-metil- benzimi- dazolo 6-metil etodesni- tazene 6-metil etazene 6-metilde- snitroeto- nitazene 6-metilet- odesnita- zene
 
 6-Monoacetilmorfina
 
@@ -1070,25 +968,9 @@ zene
 
 9-OH-HHC
 
-6,6,9-trimetil-3-
+6,6,9-trimetil-3- pentil-6a,7,8,9,10,10a -esaidro-6H-benzo\[c\] cromene-1,9-diolo
 
-pentil-6a,7,8,9,10,10a
-
-\-esaidro-6H-benzo\[c\]
-
-cromene-1,9-diolo
-
-9-idrossi-
-
-esaidro-
-
-cannabino-
-
-lo
-
-9-idrossi
-
-\-HHC
+9-idrossi- esaidro- cannabino- lo 9-idrossi -HHC
 
 25E-NBOH
 
@@ -1274,85 +1156,9 @@ Alcaloidi totali dell'oppio
 
 ALEPH-2
 
-1-\[4-(etilsulfanil)-
+1-\[4-(etilsulfanil)- 2,5-dimetossifenil\] propan-2-ammina
 
-2,5-dimetossifenil\]
-
-propan-2-ammina
-
-1-\[2,5-
-
-dimetossi
-
-\-4-
-
-(etilt-
-
-io)fenil\]
-
-propan-2-
-
-ammina
-
-1-(4-
-
-(etil-
-
-tio)-2,5-
-
-dimetos-
-
-sifenil)
-
-propan-2-
-
-ammina
-
-1-(2,5-
-
-dimetossi-
-
-4-etiltio
-
-\-fenil)-2-
-
-amminopro-
-
-pano
-
-2-(4-
-
-etilsul-
-
-fanil-2,5-
-
-dimetossi-
-
-fenil)-1-
-
-metil-
-
-etilammina
-
-4-(etil-
-
-tio)-2,5-
-
-dimetossi-
-
-α-metilbe-
-
-nzene-
-
-etanammina
-
-2,5-dime-
-
-tossi-4-
-
-etiltioam-
-
-fetamina
+1-\[2,5- dimetossi -4- (etilt- io)fenil\] propan-2- ammina 1-(4- (etil- tio)-2,5- dimetos- sifenil) propan-2- ammina 1-(2,5- dimetossi- 4-etiltio -fenil)-2- amminopro- pano 2-(4- etilsul- fanil-2,5- dimetossi- fenil)-1- metil- etilammina 4-(etil- tio)-2,5- dimetossi- α-metilbe- nzene- etanammina 2,5-dime- tossi-4- etiltioam- fetamina
 
 Alfacetilmetadolo
 
@@ -1810,79 +1616,9 @@ N,N-diallil- triptamina
 
 delta-8-THCH
 
-3-esil-6a,7,10,10a-
+3-esil-6a,7,10,10a- tetraidro-6,6,9- trimetil-6H-dibenzo \[b,d\]piran-1-olo
 
-tetraidro-6,6,9-
-
-trimetil-6H-dibenzo
-
-\[b,d\]piran-1-olo
-
-3-esil-6,
-
-6,9-
-
-trimetil-
-
-6a,7,10,10
-
-atetraidro
-
-benzo\[c\]
-
-cromen-1
-
-\-olo
-
-delta-8-
-
-THCH
-
-delta-8-
-
-tetraidro-
-
-cannabi-
-
-esolo
-
-Δ8-tetrai-
-
-drocanna-
-
-binolo-C6
-
-Δ8-THC-C6
-
-4'-esil-
-
-Δ1(6)-
-
-tetraidro-
-
-cannabi-
-
-nolo
-
-n-esil-Δ-
-
-tetraidro-
-
-cannabi-
-
-nolo
-
-n-esil-Δ8
-
-\-THC
-
-n-esil-
-
-delta-8-
-
-THC
-
-JWH 124
+3-esil-6, 6,9- trimetil- 6a,7,10,10 atetraidro benzo\[c\] cromen-1 -olo delta-8- THCH delta-8- tetraidro- cannabi- esolo Δ8-tetrai- drocanna- binolo-C6 Δ8-THC-C6 4'-esil- Δ1(6)- tetraidro- cannabi- nolo n-esil-Δ- tetraidro- cannabi- nolo n-esil-Δ8 -THC n-esil- delta-8- THC JWH 124
 
 delta-8-THCP
 
@@ -1894,87 +1630,9 @@ Delta-8-trans- tetraidrocannabinolo (THC)
 
 delta-9-THCH
 
-3-esil-6a,7,8,10a-
+3-esil-6a,7,8,10a- tetraidro-6,6,9- trimetil-6H-dibenzo \[b,d\]piran-1-olo
 
-tetraidro-6,6,9-
-
-trimetil-6H-dibenzo
-
-\[b,d\]piran-1-olo
-
-3-esil-6,
-
-6,9-
-
-trimetil-
-
-6a,7,8,10a
-
-\-tetraidr-
-
-obenzo\[c\]
-
-cromen-1
-
-\-olo
-
-3-esil-6,
-
-6,9-
-
-trimetil-
-
-6a,7,8,10a
-
-\-tetraidro
-
-\-6H-benzo
-
-\[c\]cromen
-
-\-1-olo
-
-delta-9-
-
-THCH
-
-delta-9-
-
-tetraidro-
-
-cannabie-
-
-solo
-
-Δ9-THCH
-
-tetraidro-
-
-cannabie-
-
-solo
-
-tetraidro-
-
-cannabin-
-
-olo-C
-
-THC-C6
-
-n-esil-
-
-Δ9-THC
-
-n-esil-
-
-delta-9-
-
-THC
-
-Δ9-
-
-Paraesil
+3-esil-6, 6,9- trimetil- 6a,7,8,10a -tetraidr- obenzo\[c\] cromen-1 -olo 3-esil-6, 6,9- trimetil- 6a,7,8,10a -tetraidro -6H-benzo \[c\]cromen -1-olo delta-9- THCH delta-9- tetraidro- cannabie- solo Δ9-THCH tetraidro- cannabie- solo tetraidro- cannabin- olo-C THC-C6 n-esil- Δ9-THC n-esil- delta-9- THC Δ9- Paraesil
 
 Delta-9-trans- tetraidrocannabinolo (THC)
 
@@ -2009,6 +1667,14 @@ diidrodesossimorfina
 Destroamfetamina
 
 (+)-alfa- metilfeniletilamina
+
+dexamfe-
+
+tamina
+
+desamfe-
+
+tamina
 
 Destromoramide
 
@@ -2304,85 +1970,9 @@ FLUBROMAZOLAM
 
 Fluetonitazene
 
-N,N-dietil-2-\[2-\[\[4-
+N,N-dietil-2-\[2-\[\[4- (2-fluoroetossi) fenil\]metil\]-5- nitro-benzimidazol- 1-il\]etanammina
 
-(2-fluoroetossi) fenil\]metil\]-5-
-
-nitro-benzimidazol-
-
-1-il\]etanammina
-
-N,N-dietil
-
-\-2-(2-(4-
-
-(2-fluoro-
-
-etossi)
-
-benzil)-5
-
-\-nitro-1H
-
-\-benzo\[d\]
-
-imidazol-
-
-1-il)etan-
-
-1-ammina
-
-2F-Etoni-
-
-tazene
-
-F-Eto
-
-N,N-
-
-dietil-2-
-
-(2-«\[4-
-
-(2-fluo-
-
-roetossi)
-
-fenil\]
-
-metil»-5-
-
-(nitro-1H
-
-\-1,3-
-
-benzimi-
-
-dazol-1
-
-\-il)etan
-
-\-1-ammina
-
-Fluoro-
-
-Etonita-
-
-zene
-
-2FEto
-
-F-Etoni-
-
-tazene
-
-4'-(2-
-
-fluoro-
-
-etossi)
-
-nitazene
+N,N-dietil -2-(2-(4- (2-fluoro- etossi) benzil)-5 -nitro-1H -benzo\[d\] imidazol- 1-il)etan- 1-ammina 2F-Etoni- tazene F-Eto N,N- dietil-2- (2-«\[4- (2-fluo- roetossi) fenil\] metil»-5- (nitro-1H -1,3- benzimi- dazol-1 -il)etan -1-ammina Fluoro- Etonita- zene 2FEto F-Etoni- tazene 4'-(2- fluoro- etossi) nitazene
 
 fluonitazene
 
@@ -3020,97 +2610,11 @@ N,N-dietilpentilone
 
 1-(2H-1,3- benzodiossol-5 -il)-2- (dietilammino) pentan-1-one 1-(1,3-benzo- diossol-5-il)- 2-(dietilam- mino)- 1-pentanone 1-(3',4'- metilendiossi- fenil)-2-die- tilammino- pentanone(1) N,N-dietilpen- tilone MDDEVP
 
-N,N-dimetil
+N,N-dimeti etonitazene
 
-etonitazene
+2-\[2-\[(4- etossifenil)metil\]-5- nitro-benzimidazol-1 -il\]-N,N-dimetil- etanammina
 
-2-\[2-\[(4-
-
-etossifenil)metil\]-5-
-
-nitro-benzimidazol-1
-
-\-il\]-N,N-dimetil-
-
-etanammina
-
-2-«2-\[(4-
-
-etossife-
-
-nil)metil\]
-
-\-5-nitro-
-
-1H-1,3-
-
-benzimi-
-
-dazol-1-
-
-il»-N,N-
-
-dimetile-
-
-tan-1-
-
-ammina
-
-(2-(2-(4-
-
-etossi-
-
-benzil)-5
-
-\-nitroben-
-
-zimidazol
-
-\-1-il)
-
-etil) dimetilam-
-
-mina
-
-2-\[(4-
-
-etossi-
-
-fenil)
-
-metil\]-
-
-N,N-
-
-dimetil-5
-
-\-nitro-1H
-
-\-benzimi-
-
-dazol-1-
-
-etanammina
-
-etonita-
-
-zene N,N-
-
-dimetil
-
-analogo
-
-1-dimetil-
-
-amminoetil
-
-N-desal-
-
-chil
-
-etonitaze-
-
-ne
+2-«2-\[(4- etossife- nil)metil\] -5-nitro- 1H-1,3- benzimi- dazol-1- il»-N,N- dimetile- tan-1- ammina (2-(2-(4- etossi- benzil)-5 -nitroben- zimidazol -1-il) etil) dimetilam- mina 2-\[(4- etossi- fenil) metil\]- N,N- dimetil-5 -nitro-1H -benzimi- dazol-1- etanammina etonita- zene N,N- dimetil analogo 1-dimetil- amminoetil N-desal- chil etonitaze- ne
 
 Noracimetadolo
 
