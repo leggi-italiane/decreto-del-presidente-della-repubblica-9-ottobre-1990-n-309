@@ -18,6 +18,7 @@
 - [art. 12](art-012.md)
 - [art. 13](art-013.md)
 - [Art. 14. · (Criteri per la formazione delle tabelle).](art-014.md)
+- [Art. 14-bis. · (Sistema nazionale di allerta rapida per le droghe - NEWS-D)](art-014-bis.md)
 - [Art. 15. · (Legge 22 dicembre 1975, n. 685, art. 13) Adempimenti del Ministero della sanita' e delle regioni](art-015.md)
 - [Art. 16. · (Legge 22 dicembre 1975, n. 685, art. 14) Elenco delle imprese autorizzate](art-016.md)
 - [TITOLO II · DELLE AUTORIZZAZIONI](altro/chp_III.md)
