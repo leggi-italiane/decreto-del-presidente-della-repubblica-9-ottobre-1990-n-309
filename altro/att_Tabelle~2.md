@@ -126,6 +126,58 @@ Butorfanolo
 
 Camazepam
 
+carisoprodol
+
+2-\[(carbamoi-
+
+lossi)metil\]-2
+
+\-metilpentil
+
+isopropilca
+
+rbammato
+
+\-«\[idrossi
+
+(immino)
+
+metossi\]
+
+metil»-2-
+
+metilpentil
+
+idrogeno
+
+propan-2-
+
+ilcarboni
+
+midato
+
+N-isopropil
+
+\-2-metil-2
+
+\-propil-1,3
+
+\-propandiol
+
+dicarbam-
+
+mato
+
+isobamato
+
+isopropil
+
+meprobamato
+
+NIH 10966
+
+NSC 172124
+
 cinazepam
 
 acido4-\[\[7-bromo-5- (2-clorofenil)-2- osso-1,3-diidro-1,4- benzodiazepina-3-il\] ossi\]-4-osso-butano- ico
@@ -406,13 +458,9 @@ Codeina\*\*
 
 3-O-metilmorfina
 
-destroamfe-
+destroamfe- tamina
 
-tamina
-
-desamfetamina
-
-dexamfetamina
+desamfetamina dexamfetamina
 
 Destromoramide
 
