@@ -272,79 +272,9 @@ N-(orto-metos- sibenzil)-3,4- dimetossimfe- tamina
 
 3,4-EtPV
 
-1-(biciclo\[4.2.0\]octa
+1-(biciclo\[4.2.0\]octa -1,3,5-trien-3-il)-2 -(pirrolidin-1-il) pentan-1-one
 
-\-1,3,5-trien-3-il)-2
-
-\-(pirrolidin-1-il)
-
-pentan-1-one
-
-3,4-
-
-dimetilene
-
-\-α-pirro-
-
-lidinopen-
-
-tiofenone
-
-3,4-dimeti
-
-\-lene-alfa
-
-\-pirroli-
-
-dinopen-
-
-tiofenone
-
-cB-α-PVP
-
-cB-alfa-
-
-PVP
-
-3,4-dime-
-
-tilene-α-
-
-PVP
-
-3,4-dime-
-
-tilene-
-
-alfa-PVP
-
-3,4-dime-
-
-tilene-α-
-
-pirrolidi-
-
-novalero-
-
-fenone
-
-3,4-dime-
-
-tilene-
-
-alfa-pir-
-
-rolidino-
-
-valerofe-
-
-\-none
-
-3,4-ciclo-
-
-butanopi-
-
-rovalerone
+3,4- dimetilene -α-pirro- lidinopen- tiofenone 3,4-dimeti -lene-alfa -pirroli- dinopen- tiofenone cB-α-PVP cB-alfa- PVP 3,4-dime- tilene-α- PVP 3,4-dime- tilene- alfa-PVP 3,4-dime- tilene-α- pirrolidi- novalero- fenone 3,4-dime- tilene- alfa-pir- rolidino- valerofe- -none 3,4-ciclo- butanopi- rovalerone
 
 3,4-metilenediossi -fenmetrazina
 
@@ -1066,61 +996,9 @@ Alfa-PHiP α-pirro- lidinoisoesio- fenone α-pirroli di- noisoesa- fenone α-PiH
 
 αMPip-isoesanofenone
 
-4-metil-2-
+4-metil-2- (4-metilpiperidin -1-il)-1-fenilpentan -1-one
 
-(4-metilpiperidin
-
-\-1-il)-1-fenilpentan
-
-\-1-one
-
-αMPip-
-
-isoesano-
-
-fenone
-
-alfa-MPip
-
-\-isoesa-
-
-nofenone
-
-α-(4-meti-
-
-lpiperi-
-
-dina)-isoe
-
-sanofenone
-
-alfa-
-
-(4-metil-
-
-piperi-
-
-dina)-
-
-isoesa-
-
-nofenone
-
-α-MPipHiP
-
-α-MPipiHP
-
-alfa-
-
-MPipHiP
-
-alfa-
-
-MPipiHP
-
-alfa-
-
-MPip-iHP
+αMPip- isoesano- fenone alfa-MPip -isoesa- nofenone α-(4-meti- lpiperi- dina)-isoe sanofenone alfa- (4-metil- piperi- dina)- isoesa- nofenone α-MPipHiP α-MPipiHP alfa- MPipHiP alfa- MPipiHP alfa- MPip-iHP
 
 A-FUBIACA
 
@@ -2321,6 +2199,8 @@ Levomoramide
 Levorfanolo
 
 (-)-3-idrossi-N- metilmorfinano
+
+lisdexamfetamina
 
 Lophophora Williamsii pianta (Peyote)
 

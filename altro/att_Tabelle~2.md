@@ -128,55 +128,9 @@ Camazepam
 
 carisoprodol
 
-2-\[(carbamoi-
+2-\[(carbamoi- lossi)metil\]-2 -metilpentil isopropilca rbammato
 
-lossi)metil\]-2
-
-\-metilpentil
-
-isopropilca
-
-rbammato
-
-\-«\[idrossi
-
-(immino)
-
-metossi\]
-
-metil»-2-
-
-metilpentil
-
-idrogeno
-
-propan-2-
-
-ilcarboni
-
-midato
-
-N-isopropil
-
-\-2-metil-2
-
-\-propil-1,3
-
-\-propandiol
-
-dicarbam-
-
-mato
-
-isobamato
-
-isopropil
-
-meprobamato
-
-NIH 10966
-
-NSC 172124
+\-«\[idrossi (immino) metossi\] metil»-2- metilpentil idrogeno propan-2- ilcarboni midato N-isopropil -2-metil-2 -propil-1,3 -propandiol dicarbam- mato isobamato isopropil meprobamato NIH 10966 NSC 172124
 
 cinazepam
 
@@ -529,6 +483,10 @@ Ketamina
 Levorfanolo
 
 (-)-3-idrossi-N- metilmorfinano
+
+lisdexamfe-
+
+tamina
 
 Mecloqualone
 
