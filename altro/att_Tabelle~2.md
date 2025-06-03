@@ -144,6 +144,52 @@ Clobromazolam
 
 8-bromo-6- (2-clorofenil) -1-metil-4H- \[1,2,4\]triazolo \[4,3-a\]\[1,4\] benzodiazepina
 
+clonazafone deglicinato
+
+2-ammino-N-\[2-(2
+
+\-clorobenzoil)-4
+
+\-nitrofenil\]
+
+acetammide
+
+N-\[2-(2-clo
+
+robenzoil)-
+
+4-nitrofe
+
+nil\]glici
+
+nammide
+
+2-ammino-2'
+
+\-(o-clorobe
+
+nzoil)-4'
+
+\-nitro-ace
+
+tanilide
+
+2-(2-Ammi
+
+noacetam
+
+mide)-2'-
+
+cloro-5-
+
+nitrobenzo
+
+fenone
+
+deglicilclo
+
+zafone
+
 Clonazepam
 
 Clonazolam
@@ -185,6 +231,40 @@ clotizolam-2
 Destropropossifene
 
 Diazepam
+
+diclazafone deglicinato
+
+2-ammino-N-\[4-
+
+cloro-2-(2-cloro
+
+benzoil)fenil\]
+
+acetammide
+
+N-\[4-cloro-
+
+2-(2-cloro
+
+benzoil)fen
+
+il\]glici
+
+nammide
+
+2-ammino-4'
+
+\-cloro-2'
+
+\-(o-cloro
+
+benzoil)-
+
+acetanilide
+
+deglicildi
+
+clazafone
 
 diclazepam
 
@@ -303,6 +383,34 @@ nalbufina
 Nimetazepam
 
 Nitrazepam
+
+noravizafone deglicinato
+
+2-ammino-N-(2-
+
+benzoil-4-cloro
+
+fenil)acetammide
+
+N-(2-benzo
+
+il-4-cloro
+
+fenil)glici
+
+nammide
+
+2-amminoace
+
+tammide-5-
+
+clorobenzo
+
+fenone
+
+deglicilno
+
+ravizafone
 
 Nordazepam
 
@@ -484,9 +592,7 @@ Levorfanolo
 
 (-)-3-idrossi-N- metilmorfinano
 
-lisdexamfe-
-
-tamina
+lisdexamfe- tamina
 
 Mecloqualone
 
