@@ -146,49 +146,9 @@ Clobromazolam
 
 clonazafone deglicinato
 
-2-ammino-N-\[2-(2
+2-ammino-N-\[2-(2 -clorobenzoil)-4 -nitrofenil\] acetammide
 
-\-clorobenzoil)-4
-
-\-nitrofenil\]
-
-acetammide
-
-N-\[2-(2-clo
-
-robenzoil)-
-
-4-nitrofe
-
-nil\]glici
-
-nammide
-
-2-ammino-2'
-
-\-(o-clorobe
-
-nzoil)-4'
-
-\-nitro-ace
-
-tanilide
-
-2-(2-Ammi
-
-noacetam
-
-mide)-2'-
-
-cloro-5-
-
-nitrobenzo
-
-fenone
-
-deglicilclo
-
-zafone
+N-\[2-(2-clo robenzoil)- 4-nitrofe nil\]glici nammide 2-ammino-2' -(o-clorobe nzoil)-4' -nitro-ace tanilide 2-(2-Ammi noacetam mide)-2'- cloro-5- nitrobenzo fenone deglicilclo zafone
 
 Clonazepam
 
@@ -234,37 +194,9 @@ Diazepam
 
 diclazafone deglicinato
 
-2-ammino-N-\[4-
+2-ammino-N-\[4- cloro-2-(2-cloro benzoil)fenil\] acetammide
 
-cloro-2-(2-cloro
-
-benzoil)fenil\]
-
-acetammide
-
-N-\[4-cloro-
-
-2-(2-cloro
-
-benzoil)fen
-
-il\]glici
-
-nammide
-
-2-ammino-4'
-
-\-cloro-2'
-
-\-(o-cloro
-
-benzoil)-
-
-acetanilide
-
-deglicildi
-
-clazafone
+N-\[4-cloro- 2-(2-cloro benzoil)fen il\]glici nammide 2-ammino-4' -cloro-2' -(o-cloro benzoil)- acetanilide deglicildi clazafone
 
 diclazepam
 
@@ -386,31 +318,9 @@ Nitrazepam
 
 noravizafone deglicinato
 
-2-ammino-N-(2-
+2-ammino-N-(2- benzoil-4-cloro fenil)acetammide
 
-benzoil-4-cloro
-
-fenil)acetammide
-
-N-(2-benzo
-
-il-4-cloro
-
-fenil)glici
-
-nammide
-
-2-amminoace
-
-tammide-5-
-
-clorobenzo
-
-fenone
-
-deglicilno
-
-ravizafone
+N-(2-benzo il-4-cloro fenil)glici nammide 2-amminoace tammide-5- clorobenzo fenone deglicilno ravizafone
 
 Nordazepam
 

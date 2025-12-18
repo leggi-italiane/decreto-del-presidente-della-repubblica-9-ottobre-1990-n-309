@@ -368,89 +368,9 @@ N-etil-1- (3-metil- fenil) cicloesa- nammina N-etil-1- (m-tolil) cicloe- sanammi
 
 3'-Me-PHP
 
-1-(3-metilfenil)-2
+1-(3-metilfenil)-2 (pirrolidin-1-il)esan -1-one
 
-(pirrolidin-1-il)esan
-
-\-1-one
-
-1-(m-to
-
-lil)-2-pir
-
-rolidin-1-
-
-il-esan-1
-
-\-one
-
-1-(3-metil
-
-fenil)-2-1
-
-\-pirrolidi
-
-nilesan-1
-
-\-one
-
-3-Me-PHP
-
-3-metil-
-
-alfa-PHP
-
-3-metil-α-
-
-PHP
-
-3-metil-
-
-α-pirroli
-
-dinoesio-
-
-fenone
-
-3-metil-
-
-alfa-pirro
-
-lidinoesio
-
-fenone
-
-3-Metil-
-
-alfa-PHP
-
-3-Metil-α-
-
-PHP
-
-3-Me-alfa-
-
-PHP
-
-3-Me-α-PHP
-
-3-metil-
-
-PHP
-
-3-MPHP
-
-3Me-αP-
-
-esanofe
-
-none
-
-3Me-αP-HP
-
-3-metil-α-
-
-PHP
+1-(m-to lil)-2-pir rolidin-1- il-esan-1 -one 1-(3-metil fenil)-2-1 -pirrolidi nilesan-1 -one 3-Me-PHP 3-metil- alfa-PHP 3-metil-α- PHP 3-metil- α-pirroli dinoesio- fenone 3-metil- alfa-pirro lidinoesio fenone 3-Metil- alfa-PHP 3-Metil-α- PHP 3-Me-alfa- PHP 3-Me-α-PHP 3-metil- PHP 3-MPHP 3Me-αP- esanofe none 3Me-αP-HP 3-metil-α- PHP
 
 3'-Me-PVP
 
@@ -1614,6 +1534,80 @@ N-phenyl-N-\[1-(2-pheyle- thyl)piperidin-4-yl\]cyclo- propanecarboxamide
 
 N-fenil-N-\[1- (2-feniletil) piperidin-4- il\]ciclopropa- nocarbossa- mide
 
+ciclorfina
+
+3-(3-«1-\[1-(4-cloro-
+
+fenil)etil\]piperidin
+
+\-4-il»-2-osso-2,3-di-
+
+idro-1H-1,3-benzimida-
+
+zol-1-il)propano
+
+nitrile
+
+3-\[1-\[1-(4
+
+\-cloro
+
+fenil)etil
+
+\]-4-pipe-
+
+ridinil\]-2
+
+,3-diidro-
+
+2-osso-1H-
+
+benzimida-
+
+zol-1-pro
+
+panoni-
+
+trile
+
+3-(1-\[1-(4
+
+\-cloro-
+
+fenil)etil
+
+\]piperidin
+
+\-4-il)-2-
+
+osso-2,3-
+
+diidro-1H-
+
+benzimida-
+
+zol-1-pro-
+
+panoni-
+
+trile
+
+N-propano-
+
+nitrile
+
+clorfina
+
+N-propano-
+
+nitrile
+
+clorofina
+
+cicloro-
+
+fina
+
 Clonitazene
 
 2-para-clorobenzil- 1-dietilaminoetil- 5-nitrobenzimidazolo
@@ -1714,101 +1708,9 @@ N,N-diallil- triptamina
 
 delta-8-THC-C8
 
-3-octil-6a,7,10,10a-
+3-octil-6a,7,10,10a- tetraidro-6,6,9- trimetil-6H-dibenzo \[b,d\]piran-1-olo
 
-tetraidro-6,6,9-
-
-trimetil-6H-dibenzo
-
-\[b,d\]piran-1-olo
-
-3-octil-
-
-6,6,9-tri
-
-metil-6a,
-
-7,10,10a-
-
-tetraidro
-
-benzo\[c\]
-
-cromen-1
-
-\-olo
-
-3-octil-6,
-
-6,9-trime
-
-til-6a,7,
-
-10,10a-
-
-tetraidro
-
-\-6H-benzo
-
-\[c\]cromen
-
-\-1-olo
-
-(6a,7,10,
-
-10a-tetra
-
-idro-6,6,
-
-9-trimetil
-
-\-3-octil-
-
-6H-dibenzo
-
-\[b,d\]piran
-
-\-1-olo
-
-6,6,9-tri
-
-metil-3-
-
-octil-6a,
-
-7,10,10a-
-
-tetraidro-
-
-6H-dibenzo
-
-\[b,d\]piran
-
-\-1-olo
-
-3-octil-
-
-delta-8-
-
-THC
-
-JWH-138
-
-3-octil-Δ8
-
-\-THC
-
-Δ8-THC-C8
-
-Δ8-tetrai
-
-drocannabi
-
-nolo-C8
-
-Δ8-THC-
-
-octile
+3-octil- 6,6,9-tri metil-6a, 7,10,10a- tetraidro benzo\[c\] cromen-1 -olo 3-octil-6, 6,9-trime til-6a,7, 10,10a- tetraidro -6H-benzo \[c\]cromen -1-olo (6a,7,10, 10a-tetra idro-6,6, 9-trimetil -3-octil- 6H-dibenzo \[b,d\]piran -1-olo 6,6,9-tri metil-3- octil-6a, 7,10,10a- tetraidro- 6H-dibenzo \[b,d\]piran -1-olo 3-octil- delta-8- THC JWH-138 3-octil-Δ8 -THC Δ8-THC-C8 Δ8-tetrai drocannabi nolo-C8 Δ8-THC- octile
 
 delta-8-THCB
 
@@ -1828,103 +1730,9 @@ Delta-8-trans- tetraidrocannabinolo (THC)
 
 delta-9-THC-C8
 
-3-octil-6a,7,8,10a-
+3-octil-6a,7,8,10a- tetraidro-6,6,9- trimetil-6H-dibenzo \[b,d\]piran-1-olo
 
-tetraidro-6,6,9-
-
-trimetil-6H-dibenzo
-
-\[b,d\]piran-1-olo
-
-3-octil-6,
-
-6,9-trime
-
-til-6a,7,
-
-8,10a-
-
-tetraidro
-
-benzo\[c\]
-
-cromen-1
-
-\-olo
-
-3-octil-6,
-
-6,9-trime
-
-til-6a,7,
-
-8,10a-
-
-tetraidro
-
-\-6H-benzo
-
-\[c\]cromen
-
-\-1-olo
-
-6,6,9-tri
-
-metil-3-
-
-octil-6a,
-
-7,8,10a-
-
-tetraidro
-
-benzo\[c\]
-
-cromen-1
-
-\-olo
-
-6,6,9-tri
-
-metil-3-
-
-octil-6a,
-
-7,8,10a-
-
-tetraidro-
-
-6H-dibenzo
-
-\[b,d\]
-
-piran-1-
-
-olo
-
-3-octil
-
-\-delta-9
-
-\-THC
-
-3-octil-Δ9
-
-\-THC
-
-Δ9-THC-C8
-
-Δ9-THC-JD
-
-Δ9-THC-
-
-octile
-
-Δ9-tetrai
-
-drocannabi
-
-nolo-C8
+3-octil-6, 6,9-trime til-6a,7, 8,10a- tetraidro benzo\[c\] cromen-1 -olo 3-octil-6, 6,9-trime til-6a,7, 8,10a- tetraidro -6H-benzo \[c\]cromen -1-olo 6,6,9-tri metil-3- octil-6a, 7,8,10a- tetraidro benzo\[c\] cromen-1 -olo 6,6,9-tri metil-3- octil-6a, 7,8,10a- tetraidro- 6H-dibenzo \[b,d\] piran-1- olo 3-octil -delta-9 -THC 3-octil-Δ9 -THC Δ9-THC-C8 Δ9-THC-JD Δ9-THC- octile Δ9-tetrai drocannabi nolo-C8
 
 delta-9-THCH
 
@@ -2268,65 +2076,9 @@ N,N-dietil -2-(2-(4- (2-fluoro- etossi) benzil)-5 -nitro-1H -benzo\[d\] imidazol
 
 fluetonitazepina
 
-2-«\[4-(2-fluoroetos
+2-«\[4-(2-fluoroetos si)fenil\]metil»-5- nitro-1-\[2-(pirrolidin -1-il)etil\]-1H-1,3- benzimidazolo
 
-si)fenil\]metil»-5-
-
-nitro-1-\[2-(pirrolidin
-
-\-1-il)etil\]-1H-1,3-
-
-benzimidazolo
-
-2-(4-(2-
-
-fluoroe
-
-tossi)ben
-
-zil)-5-
-
-nitro-1-
-
-(2-(pirro
-
-lidin-1-
-
-il)etil)-
-
-1H-benzo
-
-\[d\]imida
-
-zolo
-
-F-etonita
-
-zepina
-
-fluoro-
-
-etonitaze
-
-pina
-
-N-pirroli
-
-dino
-
-fluetonita
-
-zene
-
-N-pirroli
-
-dino-4'
-
-(2-fluo
-
-roetossi)
-
-nitazene
+2-(4-(2- fluoroe tossi)ben zil)-5- nitro-1- (2-(pirro lidin-1- il)etil)- 1H-benzo \[d\]imida zolo F-etonita zepina fluoro- etonitaze pina N-pirroli dino fluetonita zene N-pirroli dino-4' (2-fluo roetossi) nitazene
 
 fluonitazene
 
@@ -2552,69 +2304,9 @@ lisdexamfetamina
 
 lofofina
 
-2-(7-metossi-1,3-
+2-(7-metossi-1,3- benzodiossol-5-il) etanammina
 
-benzodiossol-5-il)
-
-etanammina
-
-3-metossi-
-
-4,5-metile
-
-nediossife
-
-niletilam
-
-mina
-
-3-metossi-
-
-4,5-(metil
-
-enedios
-
-si)fenile
-
-tilammina
-
-7-metossi-
-
-1,3-benzo
-
-diossol-5
-
-\-etanam
-
-mina
-
-2-(7-metos
-
-sibenzo\[d\]
-
-\[1,3\]dios
-
-sol-5-il)
-
-etanammina
-
-2-(7-metos
-
-si-2H-1,3-
-
-benzodios
-
-sol-5-il)
-
-etan-1
-
-\-ammina
-
-MMDPEA
-
-omomiristi
-
-cilammina
+3-metossi- 4,5-metile nediossife niletilam mina 3-metossi- 4,5-(metil enedios si)fenile tilammina 7-metossi- 1,3-benzo diossol-5 -etanam mina 2-(7-metos sibenzo\[d\] \[1,3\]dios sol-5-il) etanammina 2-(7-metos si-2H-1,3- benzodios sol-5-il) etan-1 -ammina MMDPEA omomiristi cilammina
 
 Lophophora Williamsii pianta (Peyote)
 
@@ -2970,63 +2662,11 @@ N-etil-2-\[2-\[ (4-isopropossifenil) metil\]-5-nitro -benzimidazol-1-il \]etanam
 
 N-etil-2- \[\[4-(1- metiletos- si) fenil\] metil\]- 5-nitro- 1H-benzi- midazol- 1-etanam- mina N-desetil isotoni- tazene N-deseti- lisotoni- tazene
 
-N-desetil
+N-desetil protonitazene
 
-protonitazene
+N-etil-2-«5-nitro-2- \[(4-propossifenil) metil\]-1H-1,3-benzimi dazol-1-il»etan-1- ammina
 
-N-etil-2-«5-nitro-2-
-
-\[(4-propossifenil)
-
-metil\]-1H-1,3-benzimi
-
-dazol-1-il»etan-1-
-
-ammina
-
-N-etil-2-
-
-(5-nitro-2
-
-\-(4-propos
-
-sibenzil)-
-
-1H-benzo
-
-\[d\]imid
-
-azol-1-
-
-il) etan-
-
-1-ammina
-
-N-etil-2-
-
-\[5-nitro-2
-
-\-\[(4-pro
-
-possife
-
-nil)metil\]
-
-benzimi
-
-dazol-1-
-
-il\]eta
-
-nammina
-
-N-desetil
-
-protonita
-
-zene
-
-NDP
+N-etil-2- (5-nitro-2 -(4-propos sibenzil)- 1H-benzo \[d\]imid azol-1- il) etan- 1-ammina N-etil-2- \[5-nitro-2 -\[(4-pro possife nil)metil\] benzimi dazol-1- il\]eta nammina N-desetil protonita zene NDP
 
 N-etilamfetamina
 
