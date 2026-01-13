@@ -40,6 +40,90 @@ N,N,7-trietil-4-propionil -4,6,6a,7,8,9-esaidroindol \[4,3-fg\]chinolin-9- carbo
 
 N,N-dietil-7-metil-4- propanoil-6,6a,8,9- tetraidroindolo\[4,3-fg\] chinolina-9-carbossamide
 
+1S-LSD
+
+N,N-dietil-7-metil-4-
+
+\[3-(trimetilsilil)pro
+
+panoil\]-4,6,6a,7,8,
+
+9-esaidroindolo\[4,3
+
+\-fg\]chinolina-9-
+
+carbossammide
+
+N,N-dietil
+
+\-6-metil-1
+
+\-\[3-(trime
+
+tilsilil)
+
+propanoil\]
+
+\-9,10-
+
+dideidroer
+
+golina-8β-
+
+carbossam
+
+mide
+
+1S-LAD
+
+1-(3-tri
+
+metilsi
+
+lil)propa
+
+noil)-LSD
+
+dietilam
+
+mide
+
+dell'acido
+
+1-(3-(tri
+
+metilsi
+
+lil)propio
+
+nil)-liser
+
+gico
+
+dietilam
+
+mide
+
+dell'acido
+
+1S-liser
+
+gico
+
+dietilam
+
+mide
+
+dell'acido
+
+1-trimeti
+
+lsilil-pro
+
+pionil-
+
+lisergico
+
 1T-LSD
 
 N,N-dietil-7-metil-4- (tiofene-2-carbonil) -4,6,6a,7,8,9- esaidroindolo \[4,3-fg\] chinolina-9- carbossammide
@@ -234,6 +318,58 @@ MXP
 
 2-MEB
 
+2-MMC
+
+2-(metilammino)-1-
+
+(2-metilfenil)propan-1
+
+\-one
+
+2-(Metilam
+
+mino)-1-
+
+(o-tolil) propan-1-
+
+one
+
+2-Metilmet
+
+catinone
+
+2-Metil-
+
+metcatino
+
+ne
+
+2-Me-
+
+metcatin
+
+one
+
+2-Metil-N-
+
+metilcati
+
+none
+
+2-Me-MCAT
+
+2-Metil MC
+
+Ortomefe
+
+drone
+
+2-Mefedro
+
+ne
+
+2-Me-MC
+
 25B-NBF
 
 (2-(4-bromo-2,5-dimetossi- fenil)-N-(2-fluorobenzil) etanamina)
@@ -269,6 +405,50 @@ MXP
 1-(3,4-Dimetossifenil)-N- \[(2-metossifenil)metil\] propan-2-amina
 
 N-(orto-metos- sibenzil)-3,4- dimetossimfe- tamina
+
+3,4-EtMC
+
+1-(biciclo\[4.2.0\]
+
+octa-1,3,5-trien-3
+
+\-il)-2-(metilammino) propan-1-one
+
+1-(3-bicic
+
+lo\[4.2.0\]
+
+octa-1(6),
+
+2,4-
+
+trienil)-2
+
+\-(metilam
+
+mino)pro
+
+pan-1-one
+
+3,4-etil
+
+ene-N-meti
+
+lcatinone
+
+3,4-etile
+
+nemetcati
+
+none
+
+NM-PrBCB
+
+NM-propano
+
+benzociclo
+
+butene
 
 3,4-EtPV
 
@@ -491,6 +671,76 @@ O-Acetilpsi- locina
 1-(1-benzofuran-4-il) propan-2-amina
 
 4-(2-ami- nopropil) ben- zofurano
+
+4-BMC
+
+1-(4-bromofenil)-2-
+
+(metilammino)propan-1
+
+\-one
+
+4'-Bromo-2
+
+\-(metilam
+
+mino)propa
+
+nofenone
+
+2-(Metilam
+
+minol-l-(4
+
+\-bromo
+
+fenil)pro
+
+pan-l-one
+
+4-Bromomet
+
+catinone
+
+Brefedrone
+
+4-BMAP
+
+p-BMC
+
+para-BMC
+
+p-Bromomet
+
+catinone
+
+para-Bromo
+
+metcatino
+
+ne
+
+4-Bromo-
+
+metcatino
+
+ne
+
+4-Br-metca
+
+tinone
+
+4-Bromo-N-
+
+metilcati
+
+none
+
+4-Br-MCAT
+
+4-Bromo MC
+
+4Br-MC
 
 4Br-MAR
 
@@ -938,6 +1188,110 @@ N-(1-carbamoil-2,2-dimetil -propil)-5-(4-fluorofenil) -1-pent-4-enil-pirazol-3- 
 
 N2-\[5-(4- fluorofenil)-1 -(pent-4-en-1- il)-1H-pirazol -3-carbonil\]-3 -metilvalinam- mid 5,3-ADB-4en- PFUPPICA
 
+5,6-dicloro
+
+desmetilclorfina
+
+5,6-dicloro-1-«1-\[(4-
+
+clorofenil)metil\]
+
+piperidin-4-il»-1,3-
+
+diidro-2H-benzimidazol
+
+\-2-one
+
+5,6-diclo
+
+ro-1-«1-
+
+\[(4-cloro
+
+fenil)
+
+metil\]
+
+piperidin
+
+\-4-il»-2,3
+
+\-diidro-1H
+
+\-1,3-benzo
+
+diazol-2
+
+\-one
+
+5,6-diclo
+
+ro-1-«1-
+
+\[(4-cloro
+
+fenil) metil\]
+
+piperidin-
+
+4-il»-3H-
+
+1,3-benzo
+
+diazol-2-
+
+one
+
+5,6-diclo
+
+ro-1-(1-(4
+
+\-cloroben
+
+zil)piperi
+
+din-4-il)-
+
+1,3-diidro
+
+\-2H-benzo
+
+\[d\]imida
+
+zol-2-one
+
+1-(1-(4-
+
+cloroben
+
+zil)piperi
+
+din-4-il)-
+
+5,6-diclo
+
+ro-1H-
+
+benzo\[d\]
+
+imidazol-2
+
+(3H)-one
+
+5,6-diclo
+
+rodesmetil
+
+clorfina
+
+SR 17018
+
+SR-17018
+
+Sr-17018
+
+S186.006
+
 6-APB
 
 6-(2-aminopropil)benzo- furano
@@ -983,6 +1337,72 @@ N2-\[5-(4- fluorofenil)-1 -(pent-4-en-1- il)-1H-pirazol -3-carbonil\]-3 -metilva
 6,6,9-trimetil-3- pentil-6a,7,8,9,10,10a -esaidro-6H-benzo\[c\] cromene-1,9-diolo
 
 9-idrossi- esaidro- cannabino- lo 9-idrossi -HHC
+
+10-OH-HHC
+
+6,6,9-trimetil-3-
+
+pentil-6a,7,8,9,10,
+
+10a-esaidro-6H-dibenzo
+
+\[b,d\]piran-1,10-diolo
+
+10-idrossi
+
+esaidrocan
+
+nabinolo
+
+10-idros
+
+siesa-idro
+
+cannabi
+
+nolo
+
+10-OH-
+
+esaidrocan
+
+nabinolo
+
+10-idrossi
+
+\-HHC
+
+10-OH-HHC-P
+
+3-eptil-6,6,9-trimetil
+
+\-6a,7,8,9,10,10a-
+
+esaidro-6H-dibenzo
+
+\[b,d\]piran-1,10-diolo
+
+10-idrossi
+
+esaidrocan
+
+nabiforolo
+
+10-OH-HHCP
+
+10-idrossi
+
+\-HHC-P
+
+10-idrossi
+
+\-HHCP
+
+10-OH-esai
+
+drocannabi
+
+forolo
 
 25E-NBOH
 
@@ -1199,6 +1619,34 @@ N-\[1-(alfa- metilfeniletil)- 4-piperidil\]propioanilide
 Alfametiltiofentanil
 
 N-(1-\[1-metil- 2-(2-tienil)etil\]- 4-piperidil\]propioanilide
+
+alfa-PCYP
+
+2-cicloesil-1-fenil-2
+
+\-(pirrolidin-1-il)etan
+
+\-1-one
+
+2-ciclo
+
+esil-1-
+
+fenil-2-
+
+(1-pirroli
+
+dinil)-
+
+etanone
+
+α-pirroli
+
+dinocicloe
+
+silfenone
+
+α-PCYP
 
 alfa-PEP
 
@@ -1536,77 +1984,9 @@ N-fenil-N-\[1- (2-feniletil) piperidin-4- il\]ciclopropa- nocarbossa- mide
 
 ciclorfina
 
-3-(3-«1-\[1-(4-cloro-
+3-(3-«1-\[1-(4-cloro- fenil)etil\]piperidin -4-il»-2-osso-2,3-di- idro-1H-1,3-benzimida- zol-1-il)propano nitrile
 
-fenil)etil\]piperidin
-
-\-4-il»-2-osso-2,3-di-
-
-idro-1H-1,3-benzimida-
-
-zol-1-il)propano
-
-nitrile
-
-3-\[1-\[1-(4
-
-\-cloro
-
-fenil)etil
-
-\]-4-pipe-
-
-ridinil\]-2
-
-,3-diidro-
-
-2-osso-1H-
-
-benzimida-
-
-zol-1-pro
-
-panoni-
-
-trile
-
-3-(1-\[1-(4
-
-\-cloro-
-
-fenil)etil
-
-\]piperidin
-
-\-4-il)-2-
-
-osso-2,3-
-
-diidro-1H-
-
-benzimida-
-
-zol-1-pro-
-
-panoni-
-
-trile
-
-N-propano-
-
-nitrile
-
-clorfina
-
-N-propano-
-
-nitrile
-
-clorofina
-
-cicloro-
-
-fina
+3-\[1-\[1-(4 -cloro fenil)etil \]-4-pipe- ridinil\]-2 ,3-diidro- 2-osso-1H- benzimida- zol-1-pro panoni- trile 3-(1-\[1-(4 -cloro- fenil)etil \]piperidin -4-il)-2- osso-2,3- diidro-1H- benzimida- zol-1-pro- panoni- trile N-propano- nitrile clorfina N-propano- nitrile clorofina cicloro- fina
 
 Clonitazene
 
@@ -1667,6 +2047,30 @@ CUMIL-4CN-B7AICA
 CUMIL-4CN-BINACA
 
 1-(4-cianobutil)-N- (1-metil-1-fenil-etil) indazolo-3-carbossamide
+
+CUMIL-EINACA
+
+1-etil-N-(2-fenilpro
+
+pan-2-il)-1H-indazol-3
+
+\-carbossammide
+
+1-etil-N-
+
+(1-metil-1
+
+\-fenil-
+
+etil) indazol-3-
+
+carbossam
+
+mide
+
+CUMYL-
+
+EINACA
 
 CUMIL-INACA
 
@@ -1733,6 +2137,60 @@ delta-9-THC-C8
 3-octil-6a,7,8,10a- tetraidro-6,6,9- trimetil-6H-dibenzo \[b,d\]piran-1-olo
 
 3-octil-6, 6,9-trime til-6a,7, 8,10a- tetraidro benzo\[c\] cromen-1 -olo 3-octil-6, 6,9-trime til-6a,7, 8,10a- tetraidro -6H-benzo \[c\]cromen -1-olo 6,6,9-tri metil-3- octil-6a, 7,8,10a- tetraidro benzo\[c\] cromen-1 -olo 6,6,9-tri metil-3- octil-6a, 7,8,10a- tetraidro- 6H-dibenzo \[b,d\] piran-1- olo 3-octil -delta-9 -THC 3-octil-Δ9 -THC Δ9-THC-C8 Δ9-THC-JD Δ9-THC- octile Δ9-tetrai drocannabi nolo-C8
+
+delta-9-THC-
+
+metilcarbonato
+
+Metil 6,6,9-trimetil-3
+
+\-pentil-6a,7,8,10a-
+
+tetraidro-6H-dibenzo
+
+\[b,d\]piran-1-ile
+
+carbonato
+
+delta-9-
+
+tetraidro
+
+cannabinol
+
+\-metilcar
+
+bonato
+
+delta-9-
+
+THC-O-
+
+metilcar
+
+bonato
+
+Δ9-THC-O-
+
+metilcar
+
+bonato
+
+Δ9-THC-
+
+metilcar
+
+bonato
+
+Δ9-tetra
+
+idrocan
+
+nabinol-
+
+metilcarbo
+
+nato
 
 delta-9-THCH
 
@@ -2246,6 +2704,116 @@ isotonitazene
 
 N,N-dietil-2-\[\[4-(1-meti letossi)fenil\]metil\]-5-ni tro-1H-benzimidazol-1-eta namina
 
+isotonitazepina
+
+5-nitro-2-(«4-\[(propan
+
+\-2-il)ossi\]fenil»
+
+metil)-1-\[2-
+
+(pirrolidin-1-il)
+
+etil\]-1H-1,3-
+
+benzimidazolo
+
+5-nitro-2-
+
+\[4-(propan
+
+\-2-ilossi) benzil\]-1-
+
+\[2-(pir
+
+rolidin-1
+
+\-il)etil\]-
+
+1H-benzi
+
+midazolo
+
+2-\[(4-
+
+isopropos
+
+sifenil)
+
+metil\]-5-
+
+nitro-1-
+
+(2-pirro
+
+lidin-1-
+
+iletil)ben
+
+zimidazolo
+
+2-(4-
+
+isopropos
+
+sibenzil)-
+
+5-nitro-1-
+
+(2-(pir
+
+rolidin-1-
+
+il)etil)-
+
+1H-benzo
+
+\[d\]imida
+
+zolo
+
+2-(4-iso
+
+propossi
+
+benzil)-5-
+
+nitro-1-
+
+\[2-(1-pir
+
+rolidinil) etil\]-1H-
+
+benzimida
+
+zolo
+
+2-\[\[4-
+
+(1-metile
+
+tossi) fenil\]
+
+metil\]-5-
+
+nitro-1-\[2
+
+\-(1-pirro
+
+lidinil) etil\]-1H-
+
+benzimida
+
+zolo
+
+N-pirroli
+
+dino
+
+isotonita
+
+zene
+
 JWH-018
 
 (naftalen-1-il) (1-pentil-1H-indol-3-il) metanone
@@ -2510,6 +3078,60 @@ Metilone
 
 (beta-cheto-MDMA)
 
+metiodone
+
+4-(etansulfonil)-N,N-
+
+dimetil-4,4-difenil
+
+butan-2-ammina
+
+3-(etilsul
+
+fonil)-
+
+N,N,1-
+
+trimetil-
+
+3,3-
+
+difenil-
+
+propilam
+
+mina
+
+i-(etilsul
+
+fonil)-N,N
+
+,α-trime
+
+til-i-
+
+fenilbenze
+
+nepropanam
+
+mina
+
+etil 1,1-
+
+difenil-3-
+
+dimetilam
+
+minobutil
+
+sulfone
+
+IC-26
+
+I-C-26
+
+WIN 1161-3
+
 metodesnitazene
 
 N,N-dietil-2-\[2-\[ (4-metossifenil)metil\] benzimidazol-1-il\] etanamina
@@ -2605,6 +3227,62 @@ MPA
 (N-Metil-1-(tiofen-2il) propan-2-ammina)
 
 Metiopropamina Metiltienprop- amina
+
+MPHP
+
+4'-Metil-α
+
+\-pirrolidi
+
+noesanofenone
+
+(R,S)-4'-
+
+Metil-alfa
+
+\-pirrolidi
+
+noesanofe
+
+none
+
+4'-metil-α
+
+\-pirroli
+
+dino
+
+esanofe
+
+none
+
+4'-metil-
+
+alfa-
+
+pirrolidi
+
+noesano
+
+fenone
+
+1-(4-metil
+
+fenil)-2-
+
+(pirroli
+
+din-1-il)-
+
+esan-1-one
+
+4'-Me-α-
+
+PHP
+
+4'-Me-PHP
+
+PV4
 
 MPPP
 
@@ -2796,6 +3474,34 @@ Octodrina
 
 6-metileptan-2-amina
 
+omomazindolo
+
+6-(4-clorofenil)-
+
+2,3,4,6-
+
+tetraidropirimido
+
+\[2,1-a\]isoindol-6-olo
+
+9-(4-cloro
+
+\-fenil)-
+
+1,2,3,9-
+
+tetraidro-
+
+4,9a-diaza
+
+\-fluoren-9
+
+\-olo
+
+omomazi
+
+ndole
+
 Oppio
 
 Oripavina
@@ -2911,6 +3617,56 @@ Piritramide
 amide dell'acido 1-(3-ciano-3,3- difenilpropil)-4- (1-piperidin)piperidin- 4-carbossilico
 
 pirinitramide
+
+pirofenidone
+
+1-(4-metilfenil)-2-
+
+fenil-2-(pirrolidin-1
+
+\-il)etan-1-one
+
+2-fenil-1-
+
+(p-tolil)-
+
+2-pirroli
+
+din-1-il-
+
+etanone
+
+4Me-αP-2Ph
+
+\-AcP; 4Me-
+
+αP-2Ph-
+
+acetofeno
+
+ne
+
+alfa-fenil
+
+\-pirovale
+
+rone
+
+α-fenilpi
+
+rovalerone
+
+4'-Metil-α
+
+\-fenil-α-
+
+(pirroli
+
+din-1-il) acetofen
+
+one
+
+AL5G8BFU4C
 
 Pirrolidide dell'acido (+) lisergico
 
