@@ -266,6 +266,76 @@ fonazepam
 
 Gamma-butirrolattone (GBL)
 
+gidazepam
+
+2-(7-bromo-2-
+
+osso-5-fenil-2,
+
+3-diidro-1H-1,4
+
+\-benzodiazepin-1
+
+\-il)
+
+acetoidrazide
+
+2-(7-bromo-
+
+2-osso-5-
+
+fenil-3H-1,
+
+4-benzo-
+
+diazepin-1-
+
+il)aceto-
+
+idrazide
+
+7-bromo-2,3
+
+\-diidro-2-
+
+osso-5-
+
+fenil-1H-1,
+
+4-benzo-
+
+diazepin-1
+
+\-acetico
+
+acido,
+
+idrazide
+
+2-(7-
+
+bromanil-2
+
+\-ossidani-
+
+lidene-5-
+
+fenil-3H-1,
+
+4-benzo-
+
+diazepin-1
+
+\-il)
+
+etaneidra-
+
+zide
+
+idazepam
+
+gidasepam
+
 Ketazolam
 
 Lefetamina (SPA)
@@ -328,55 +398,9 @@ Desmetildiazepam
 
 norfludiazepam
 
-7-cloro-5-(2-
+7-cloro-5-(2- fluorofenil)-1,3 -diidro-1,4- benzodiazepin-2 -one
 
-fluorofenil)-1,3
-
-\-diidro-1,4-
-
-benzodiazepin-2
-
-\-one
-
-7-cloro-5-
-
-(o-fluorofe
-
-nil)-1,3-
-
-diidro-2H-
-
-1,4-benzo
-
-diazepin-2
-
-\-one
-
-N-desalchi
-
-lflurazepam
-
-desalchil
-
-flurazepam
-
-norfluraze
-
-pam
-
-dealchil
-
-flurazepam
-
-desalchil
-
-flurazepam
-
-norfluto
-
-prazepam
-
-Ro 5-3367
+7-cloro-5- (o-fluorofe nil)-1,3- diidro-2H- 1,4-benzo diazepin-2 -one N-desalchi lflurazepam desalchil flurazepam norfluraze pam dealchil flurazepam desalchil flurazepam norfluto prazepam Ro 5-3367
 
 Ossazepam
 
@@ -412,63 +436,9 @@ rilmazafone
 
 Ro 07-3953
 
-7-cloro-5-
+7-cloro-5- (2,6-difluorofe nil)-1,3-diidro -2H-1,4-benzodia zepin-2-one
 
-(2,6-difluorofe
-
-nil)-1,3-diidro
-
-\-2H-1,4-benzodia
-
-zepin-2-one
-
-7-cloro-5-
-
-(2,6-difluo
-
-rofenil)-
-
-1H-benzo\[e\]
-
-\[1,4\]diaze
-
-pin-2(3H)-
-
-one
-
-7-cloro-1,3
-
-\-diidro-5-
-
-(2,6-difluo
-
-rofenil)-2H
-
-\-1,4-benzo
-
-diazepin-2
-
-\-one
-
-1,3-diidro-
-
-7-cloro-5-
-
-(2,6-difluo
-
-rofenil)-2H
-
-\-1,4-benzo
-
-diazepin-2
-
-\-one
-
-Ro-07-3953
-
-Ro-073953
-
-Ro07-3953
+7-cloro-5- (2,6-difluo rofenil)- 1H-benzo\[e\] \[1,4\]diaze pin-2(3H)- one 7-cloro-1,3 -diidro-5- (2,6-difluo rofenil)-2H -1,4-benzo diazepin-2 -one 1,3-diidro- 7-cloro-5- (2,6-difluo rofenil)-2H -1,4-benzo diazepin-2 -one Ro-07-3953 Ro-073953 Ro07-3953
 
 Ro 07-4065
 
