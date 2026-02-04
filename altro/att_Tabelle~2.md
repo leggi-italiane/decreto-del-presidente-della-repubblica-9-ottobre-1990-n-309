@@ -268,73 +268,9 @@ Gamma-butirrolattone (GBL)
 
 gidazepam
 
-2-(7-bromo-2-
+2-(7-bromo-2- osso-5-fenil-2, 3-diidro-1H-1,4 -benzodiazepin-1 -il) acetoidrazide
 
-osso-5-fenil-2,
-
-3-diidro-1H-1,4
-
-\-benzodiazepin-1
-
-\-il)
-
-acetoidrazide
-
-2-(7-bromo-
-
-2-osso-5-
-
-fenil-3H-1,
-
-4-benzo-
-
-diazepin-1-
-
-il)aceto-
-
-idrazide
-
-7-bromo-2,3
-
-\-diidro-2-
-
-osso-5-
-
-fenil-1H-1,
-
-4-benzo-
-
-diazepin-1
-
-\-acetico
-
-acido,
-
-idrazide
-
-2-(7-
-
-bromanil-2
-
-\-ossidani-
-
-lidene-5-
-
-fenil-3H-1,
-
-4-benzo-
-
-diazepin-1
-
-\-il)
-
-etaneidra-
-
-zide
-
-idazepam
-
-gidasepam
+2-(7-bromo- 2-osso-5- fenil-3H-1, 4-benzo- diazepin-1- il)aceto- idrazide 7-bromo-2,3 -diidro-2- osso-5- fenil-1H-1, 4-benzo- diazepin-1 -acetico acido, idrazide 2-(7- bromanil-2 -ossidani- lidene-5- fenil-3H-1, 4-benzo- diazepin-1) -il) etaneidra- zide idazepam gidasepam
 
 Ketazolam
 
@@ -402,6 +338,72 @@ norfludiazepam
 
 7-cloro-5- (o-fluorofe nil)-1,3- diidro-2H- 1,4-benzo diazepin-2 -one N-desalchi lflurazepam desalchil flurazepam norfluraze pam dealchil flurazepam desalchil flurazepam norfluto prazepam Ro 5-3367
 
+O-2172
+
+metil ciclopen
+
+til( 3,4-dicloro
+
+fenil )acetato
+
+ciclopentil
+
+\-(3,4-
+
+dicloro-
+
+fenil)-
+
+acetico
+
+acido metil
+
+estere
+
+metil 3,4-
+
+dicloro-α-
+
+ciclopentil
+
+benzeneace
+
+tato
+
+metil
+
+ciclopentil
+
+(3,4-
+
+diclorofe
+
+nil)acetato
+
+metil 3,4-
+
+dicloro-α-
+
+ciclopentil
+
+benzenea
+
+cetato
+
+3,4-dicloro
+
+\-α-ciclopen
+
+til-benze
+
+neacetico
+
+acido,metil
+
+estere
+
+DCCPM
+
 Ossazepam
 
 Ossazolam
@@ -433,6 +435,22 @@ rilmazafone
 5-\[\[(2-amminoace til)ammino\]metil \]-1-\[4-cloro-2 -(2-clorobenzoil )fenil\]-N,N-dime til-1H-1,2,4- triazolo-3-car bossammide
 
 450191-S
+
+rilmazolam
+
+8-cloro-6-( 2-
+
+clorofenil )-N,N
+
+\-dimetil-4H-
+
+\[1,2,4\]triazolo
+
+\[1,5-a\]\[1,4\]
+
+benzodiazepina-
+
+2-carbossammide
 
 Ro 07-3953
 
