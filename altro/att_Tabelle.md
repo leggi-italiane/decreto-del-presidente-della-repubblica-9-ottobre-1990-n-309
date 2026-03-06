@@ -32,6 +32,66 @@ ALTRA DENOMINAZIONE
 
 5-metilesan-2-amina
 
+1'-etil-HHC
+
+3-(eptan-3-il)-6,6,9
+
+\-trimetil-6a,7,8,9,10,
+
+10a-esaidro-6H-dibenzo
+
+\[b,d\]piran-1-olo
+
+3-(1-etil-
+
+pentil)-6,
+
+6,9-trime-
+
+til-6a,7,
+
+8,9,10,10a
+
+\-esaidro-
+
+benzo\[c\]
+
+cromen-1
+
+\-olo
+
+3-(eptan-3
+
+\-il)-6,6,9
+
+\-trimetil-
+
+6a,7,8,9,
+
+10,10a-esa
+
+idro-6H-
+
+benzo\[c\]
+
+cromen-1
+
+\-olo
+
+1'-etil-
+
+esaidrocan
+
+nabinolo
+
+etil-esa-
+
+idrocanna-
+
+binolo
+
+etil-HHC
+
 1P-AL-LAD
 
 N,N-dietil-1-propanoil -6-(prop-2-en-1-il)-9, 10-dideidroergolina-8 -carbossammide
@@ -86,6 +146,8 @@ Acrilfentanil
 
 2-(2-ami- nopropil) benzofura- no
 
+2-Br-HHC
+
 2-bromomescalina
 
 2-(2-bromo-3,4,5- trimetossifenil) etanamina
@@ -115,6 +177,36 @@ Acrilfentanil
 (2,5-Dimetossi-4- etilfenetilammina)
 
 (2,5-Dimetho- xy-4-ethylphe- nethylami- ne)
+
+2C-EF
+
+2-\[4-(2-fluoroetil)-2,
+
+5-dimetossifenil\]etan-
+
+1-ammina
+
+4-(2-fluo-
+
+roetil)-2,
+
+5-dimetos-
+
+sifeneti-
+
+lammina
+
+4-(2-fluo-
+
+roetil)-2,
+
+5-dimetos-
+
+sibenzene-
+
+etanammina
+
+2C-FE
 
 2C-H
 
@@ -281,6 +373,92 @@ MXP
 3,4-CFP
 
 1-(3-cloro-4-fluorofenil) piperazina
+
+3',4'-dimetil-α-PVP
+
+1-(3,4-dimetilfenil)-
+
+2-(pirrolidin-1-il)pen
+
+tan-1-one
+
+1-(3,4-di-
+
+metilfe-
+
+nil)-2-(1-
+
+pirrolidi-
+
+nil)-1-
+
+pentanone
+
+3',4'-di-
+
+metil-α-
+
+(pirrolin-
+
+1-il)vale-
+
+rofenone
+
+3,4-dime-
+
+til-α-PVP
+
+3,4-dime-
+
+til-alfa-
+
+PVP
+
+3',4'-di-
+
+metil-α-
+
+pirrolidi-
+
+novalero-
+
+fenone
+
+3',4'-di
+
+metil-2-(1
+
+\-pirroli-
+
+dinil)-va-
+
+lerofenone
+
+3,4-dime-
+
+til-α-pir-
+
+rolidino-
+
+pentiofe-
+
+none
+
+3',4'-Me-
+
+\-PVP
+
+3,4-Me-PVP
+
+3,4Me-αP-
+
+\-VP
+
+3,4Me-αP-
+
+valerofe-
+
+none
 
 3,4-DMA NBOMe
 
@@ -488,67 +666,9 @@ N-(2-(dimetilamino) cicloesil)-N-metilbenzo\[d\] \[1,3\]diossol-5- carbossamide
 
 4'-Ph-PVP
 
-1-( \[1,1'-bifenil\]-4-
+1-( \[1,1'-bifenil\]-4- il)-2-( pirrolidin-1- il )pentan-1-one
 
-il)-2-( pirrolidin-1-
-
-il )pentan-1-one
-
-α-pirroli
-
-dino 4'-
-
-fenilvale
-
-rofenone
-
-2-pirroli
-
-dino 4'-
-
-fenilvale
-
-rofenone
-
-4'-fenil-
-
-α-pirroli
-
-dinovalero
-
-fenone
-
-4'-fenil-
-
-PVP
-
-4'-fenil-
-
-α-PVP
-
-α-bifenil
-
-\-PVP
-
-alfabi
-
-fenil-PVP
-
-a-BPVP
-
-α-BPVP
-
-α-B-PVP
-
-alfa-B-PVP
-
-4Ph-αP-VP
-
-4Ph-αP-
-
-valerofe
-
-none
+α-pirroli dino 4'- fenilvale rofenone 2-pirroli dino 4'- fenilvale rofenone 4'-fenil- α-pirroli dinovalero fenone 4'-fenil- PVP 4'-fenil- α-PVP α-bifenil -PVP alfabi fenil-PVP a-BPVP α-BPVP α-B-PVP alfa-B-PVP 4Ph-αP-VP 4Ph-αP- valerofe none
 
 4-AcO-DMT
 
@@ -783,6 +903,42 @@ CZ-74, etocina
 4-HO-MET
 
 3-«2-\[etil(metil)amino\] etil»-1H-indol-4-olo
+
+4-HO-MPT
+
+3-(2-(metil(propil)am-
+
+mino)etil)-1H-indol-4-
+
+olo
+
+3-\[2-(me-
+
+tilpropi-
+
+lammino)e-
+
+til\]-1H-
+
+Indol-4
+
+\-olo
+
+4-idrossi-
+
+N-metil-N-
+
+propil-
+
+triptamina
+
+4-idrossi-
+
+metil-pro-
+
+pil-trip-
+
+tamina
 
 4-Metilamfetamina
 
@@ -1270,6 +1426,68 @@ N-(1-ammino-3,3-dimetil -1-ossobutan-2-il)-1- (3-(trimetilsilil) propil)-1H-inda
 
 N-(1-carbamoil -2,2-dimetil -propil)-1- (3-trime tilsililpro pil)indazol -3-carbos sammide ADB-3TMS -PRINACA
 
+ADMB-5en-HEXINACA
+
+N-(1-ammino-3,3-dime-
+
+til-1-ossobutan-2-il)-
+
+1-(es-5en-1-il)-1H-
+
+indazol-3-carbossammi-
+
+de
+
+N-\[1-(ammi
+
+nocarbonil
+
+)-2,2-di-
+
+metilpro-
+
+pil\]-1-(5-
+
+esen-1-il
+
+)-1H-in-
+
+dazol-3-
+
+carbossam-
+
+mide
+
+N-(1-carba
+
+moil-2,2-
+
+dimetil-
+
+propil)-1-
+
+indazol-3-
+
+carbossam
+
+mide
+
+ADB-5en-
+
+HEXINACA
+
+ADB-5en-HE
+
+NICA
+
+ADB-5en-
+
+HxINACA
+
+ADMB-5en-
+
+HINACA
+
 ADMB-INACA
 
 N-(1-ammino-3,3-dimetil -1-ossobutan-2-il) -1H-indazol-3- carbossammide
@@ -1600,6 +1818,18 @@ Catinone
 
 (-)-(S)-2-aminopropio- fenone
 
+CH-BINACA
+
+1-butil-N-cicloesil-
+
+1H-indazol-3-carbossam
+
+mide
+
+CH-BUTINA-
+
+CA
+
 Chetobemidone
 
 4-meta-idrossifenil- 1-metil-4- propionilpiperidina
@@ -1723,6 +1953,70 @@ CUMIL-EINACA
 1-etil-N-(2-fenilpro pan-2-il)-1H-indazol-3 -carbossammide
 
 1-etil-N- (1-metil-1 -fenil- etil) indazol-3- carbossam mide CUMYL- EINACA
+
+CUMIL-FUBINACA
+
+1-\[(4-fluorofenil)me
+
+til\]-N-(2-fenilpropan-
+
+2-il)-1H-indazol-3-car
+
+bossammide
+
+1-(4-fluo
+
+robenzil)-
+
+N-(2-fenil
+
+propan-2-
+
+il)-1H-
+
+indazol-3-
+
+carbossam
+
+mide
+
+1-\[(4-fluo
+
+rofenil)me
+
+til\]-N-(1-
+
+metil-1-
+
+fenil-etil
+
+)indazol-
+
+3-carbos
+
+sammide
+
+1-\[(4-fluo
+
+rofenil)me
+
+til\]-N-(1-
+
+metil-1-
+
+feniletil
+
+)-1H-inda
+
+zol-3-car
+
+bossammide
+
+SGT-149
+
+cumil-
+
+FUBINACA
 
 CUMIL-INACA
 
@@ -1986,6 +2280,98 @@ Ecgonina
 
 acido 3-beta-idrossi- 1-alfa-H,-5alfa-H- tropan-2-beta- carbossilico
 
+EDMB-4en-PINACA
+
+Etil 3,3-dimetil-2-«\[1
+
+\-(pent-4-en-1-il)- 1H-
+
+indazol-3-carbonil\]
+
+ammino»butanoato
+
+Etil 3,3-
+
+dimetil-2-
+
+(1-(pent-4
+
+\-en-1-il)-
+
+1H-indazol
+
+\-3-carbos
+
+sammide)bu
+
+tanoato
+
+etil 3,3-
+
+dimetil-2-
+
+(1-(pent-
+
+4-enilinda
+
+zol-3-car-
+
+bonil)ammi
+
+no\]buta-
+
+noato
+
+etil 3-
+
+metil-N-\[1
+
+\-(pent-4-
+
+en-1-il)-
+
+1H-indazol
+
+\-3-carbo-
+
+nil\]valina
+
+to
+
+etil 3-
+
+metil-N-\[1
+
+\-(pent-4-
+
+en-1-il)-
+
+1H-indazol
+
+\-3-carbo-
+
+nil\]-L-
+
+valinato
+
+3-metil-N-
+
+\[\[1-(4-pen
+
+ten-1-il)-
+
+1H-indazol
+
+\-3-il\]car-
+
+bonil\]-
+
+valina,
+
+etil
+
+estere
+
 EDMB-PINACA
 
 etil 3,3-dimetil-2- \[(1-pentilindazolo-3- carbonil)ammino\] butanoato
@@ -2033,6 +2419,58 @@ ETH-LAD
 ( (6aR,9R)-N,N-dietil-7- etil-4,6,6a,7,8,9- esaidroindolo-\[4,3-fg\]chi- nolina-9-carbossamide)
 
 (6-ethyl-6- nor-lysergic acid diethyla- mide)
+
+etilene
+
+isotonitazepina
+
+5-nitro-2-(2-«4-\[(
+
+propan--2-il)ossi\]
+
+»etil)-1-\[2-(
+
+pirrolidin-1-il)etil\]
+
+\-1H-1,3-benzimidazolo
+
+2-\[2-(4-
+
+isopropos
+
+sifenil)
+
+etil\]-5-
+
+nitro-1-(2
+
+\-pirroli
+
+din-1-ile
+
+til)benzi
+
+midazolo
+
+N-pirroli-
+
+dino
+
+etilene
+
+isotonita-
+
+zene
+
+etilene
+
+N-pirroli-
+
+dino
+
+isotonita-
+
+zene
 
 etileneossinitazene
 
@@ -2236,77 +2674,49 @@ HHC acetato
 
 esaidrocanna- binolo acetato acetil-esaidro cannabinolo O-acetil-esai- drocannabinolo HHC-O-acetato HHCO HHC-O HHCOA HHCOAc HHC-OAc
 
-HHC-C9
+HHC-C8
 
-3-nonil-6a,7,8,9,10,
+3-octil-6a,7,8,9,10,
 
 10a-esaidro-6,6,9-
 
-trimetil-6H-dibenzo
+trimetil-6H-dibenzo\[b,
 
-\[b,d\]piran-1-olo
-
-6,6,9-
-
-trimetil-
-
-3-nonil-
-
-6a,7,8,9,
-
-10,10a-
-
-esaidro
-
-benzo\[c\]
-
-cromen-1-
-
-olo
-
-(6a,9,10a) -6,6,9-
-
-trimetil-3
-
-\-nonano-
-
-6a,7,8,9,
-
-10,10a-e
-
-saidro
-
-benzo\[c\]
-
-cromen-1-
-
-olo
+,d\]piran-1-olo
 
 6,6,9-
 
 trimetil-
 
-3-nonil-
+3-octil-6a
 
-6a,7,8,9,
+,7,8,9,10,
 
-10,10a-
+10a-esa-
 
-esaidro-6H
+idrobenzo\[
 
-\-benzo\[c\]
+c\]\]cromeno
 
-cromen-1-
-
-olo
-
-CC9
+\-1-olo
 
 esaidrocan
 
-nabinolo
+nabinolo-
 
-\-C9
+C8
+
+HHC-JD
+
+esaidrocan
+
+nabioctile
+
+HHC-C9
+
+3-nonil-6a,7,8,9,10, 10a-esaidro-6,6,9- trimetil-6H-dibenzo \[b,d\]piran-1-olo
+
+6,6,9- trimetil- 3-nonil- 6a,7,8,9, 10,10a- esaidro benzo\[c\] cromen-1- olo (6a,9,10a) -6,6,9- trimetil-3 -nonano- 6a,7,8,9, 10,10a-e saidro benzo\[c\] cromen-1- olo 6,6,9- trimetil- 3-nonil- 6a,7,8,9, 10,10a- esaidro-6H -benzo\[c\] cromen-1- olo CC9 esaidrocan nabinolo -C9
 
 HHC-P
 
@@ -2556,7 +2966,7 @@ Metil 2-(7-bromo-1H- indazol-3-carbossammide) -3,3-dimetilbutanoato
 
 Metil 2-\[(7-bromo -1H-indazol -3-carbonil) ammino\]-3,3 -dimetil- butanoato MDMB-7- bromo- INACA
 
-MDMB-BINACA
+MDMB-BINACA buta
 
 Metil 2-(1-butil-1H- indazol-3-carbossa- mmide)-3,3-dimetilbu- tanoato
 
@@ -2577,6 +2987,60 @@ metil N- (1H-indazol-3- carbonil)-3- metilvalinato
 MDMB-PCZCA
 
 Metil 3,3-dimetil-2-(9- pentil-9H-carbazol-3- carbossamide)butanoato
+
+MDMB-PINACA
+
+Metil 3,3-dimetil-2-\[(
+
+1-pentil-1H-indazol-3-
+
+carbonil)ammino\]butano
+
+ato
+
+Metil 2-(1
+
+\-(pentil)-
+
+1H-indazol
+
+\-3-carbos-
+
+sammide)-3
+
+,3-dimetil
+
+butanoato
+
+metil
+
+3-metil-N-
+
+(1-pentil-
+
+1H-indazol
+
+\-3-carbo-
+
+nil)-L-
+
+valinato
+
+3-metil-N-
+
+\[(1-pentil
+
+\-1H-inda-
+
+zol-3-il)
+
+carbonil\]-
+
+L-valina
+
+metil este
+
+re
 
 MDPBP
 
@@ -2609,6 +3073,34 @@ N-metil-1-(5-metil-2- tienil)propan-2-ammina
 Mefedrone
 
 4-metilcatinone
+
+mefenaqualone
+
+8-metossi-3-(2-metilfe
+
+nil)-2-fenilchinazolin
+
+\-4(3H)-one
+
+8-metossi-
+
+3-(o-tolil
+
+)-2-fenil-
+
+chinazolin
+
+\-4-one
+
+8-metossi-
+
+\-2-fenil-3
+
+\-(o-tolil
+
+chinazolin
+
+\-4(3H)-one
 
 Mescalina
 
@@ -2739,6 +3231,98 @@ MITRAGININA
 16,17-dideidro-9,17-dime- tossi-17,18-seco-20-alfa- ioimban-16-car bossiacido metilestere
 
 MITRAGYNA SPECIOSA pianta (Kratom)
+
+MMB-PINACA
+
+metil 3-metil-2-\[(1-
+
+pentil-1H-indazol-3-
+
+carbonil)ammino\]butano
+
+ato
+
+metil 3-me
+
+til-2-\[(1-
+
+pentilinda
+
+zol-3-
+
+carbonil)
+
+ammino\]bu-
+
+tanoato
+
+metil 3-me
+
+til-2-\[(1-
+
+pentil-1H-
+
+indazol-3-
+
+il)formam-
+
+mide\] buta
+
+noato
+
+metil N-(1
+
+\-pentil-1H
+
+\-indazol-3
+
+\-carbonil
+
+)-L-valina
+
+to
+
+metil (1-
+
+pentil-1H-
+
+indazol-3-
+
+carbonil)-
+
+L-valinato
+
+metil N-\[(
+
+1-pentil-1
+
+H-indazol-
+
+3-il)carbo
+
+nil\]valina
+
+to
+
+N-\[(1-pen-
+
+til-1H-in-
+
+dazol-3-il
+
+)carbonil\]
+
+valina
+
+metil
+
+estere
+
+AMB-PINACA
+
+AMB
+
+AMP
 
 MMDA (5-metossi-3,4- metilendiossiamfetamina)
 
@@ -3210,95 +3794,9 @@ SL-164
 
 spiroclorfina
 
-8-\[1-(4-clorofenil)
+8-\[1-(4-clorofenil) etil\]-1-fenil-1,3,8 -triazaspiro\[4.5\] decan-4-one
 
-etil\]-1-fenil-1,3,8
-
-\-triazaspiro\[4.5\]
-
-decan-4-one
-
-8-(p-cloro
-
-\-α-metil
-
-benzil)-1
-
-\-fenil-1,
-
-3,8-triaza
-
-spiro\[4.5\]
-
-decan-4-
-
-one
-
-1-fenil-4-
-
-osso-8-\[1-
-
-(4-cloro-
-
-fenil)-
-
-etil\]-1,3,
-
-8-triaza-
-
-spiro(4.5) decano
-
-8-\[1-'(4-
-
-cloro
-
-fenil)-
-
-etil\]-4-
-
-osso-l-
-
-fenil-l,3,
-
-8-triaza
-
-spiro\[4.5\]
-
-decano
-
-1-fenil-4-
-
-osso-8-\[1-
-
-(4-cloro
-
-fenil) etil\]-1,3,
-
-8-triaza
-
-spiro(4.5) decano
-
-1-fenil-
-
-8-\[1-(p-
-
-clorofe
-
-nil)etil\]
-
-\-1,3,8-
-
-triaza
-
-spiro\[4.5\]
-
-decan-4
-
-\-one
-
-R-6890
-
-R6890
+8-(p-cloro -α-metil benzil)-1 -fenil-1,) 3,8-triaza spiro\[4.5\] decan-4- one 1-fenil-4- osso-8-\[1- (4-cloro- fenil)- etil\]-1,3, 8-triaza- spiro(4.5) decano 8-\[1-'(4- cloro fenil)- etil\]-4- osso-l- fenil-l,3, 8-triaza spiro\[4.5\] decano 1-fenil-4- osso-8-\[1- (4-cloro fenil) etil\]-1,3, 8-triaza spiro(4.5) decano 1-fenil- 8-\[1-(p- clorofe nil)etil\] -1,3,8- triaza spiro\[4.5\] decan-4 -one R-6890 R6890
 
 Sufentanil
 

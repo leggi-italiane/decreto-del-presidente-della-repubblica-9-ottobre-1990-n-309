@@ -138,11 +138,69 @@ acido4-\[\[7-bromo-5- (2-clorofenil)-2- osso-1,3-diidro-1,4- benzodiazepina-3-il
 
 BD-798
 
+CL-218,872
+
+3-metil-6-\[3-(
+
+trifluorometil
+
+)fenil\]\[1,2,4\]
+
+triazolo\[4,3-b\]
+
+piridazina
+
+3-metil-6-
+
+\[3-(trifluo
+
+rometil)fe
+
+nil\]-\[1,2,4
+
+\]triazolo\[3
+
+,4-f\]pirida
+
+zina
+
+CL 218,872
+
+CL 218872
+
+CL 218872
+
 Clobazam
 
 Clobromazolam
 
 8-bromo-6- (2-clorofenil) -1-metil-4H- \[1,2,4\]triazolo \[4,3-a\]\[1,4\] benzodiazepina
+
+Clonazafone
+
+2-ammino-N-«2-\[
+
+2-(2-clorobenzo
+
+il)-4-nitroanili
+
+na\]-2-ossoetil»
+
+acetammide
+
+2-ammino-N-
+
+(2-( (2- (2-cloroben
+
+zoil)-4-ni
+
+trofenil)am
+
+mino)-2-os
+
+soetil)ace
+
+tammide
 
 clonazafone deglicinato
 
@@ -205,6 +263,44 @@ Estazolam
 Etclorvinolo
 
 Etifossina
+
+etilbromazolam
+
+8-bromo-1-etil-
+
+6-fenil-4H-\[1,2,
+
+4\] triazolo\[4,3-
+
+a\]\[1,4\]benzodia
+
+zepina
+
+8-bromo-1-e
+
+til-6-fenil
+
+\-4H-benzo\[f
+
+\]\[1,2,4\]tri
+
+azolo\[4,3-a
+
+\]\[1,4\]diaze
+
+pina
+
+1-demetil 1
+
+\-etil broma
+
+zolam
+
+decloro-bro
+
+mo-alprazo
+
+lam
 
 Etil loflazepato
 
@@ -340,69 +436,9 @@ norfludiazepam
 
 O-2172
 
-metil ciclopen
+metil ciclopen til( 3,4-dicloro fenil )acetato
 
-til( 3,4-dicloro
-
-fenil )acetato
-
-ciclopentil
-
-\-(3,4-
-
-dicloro-
-
-fenil)-
-
-acetico
-
-acido metil
-
-estere
-
-metil 3,4-
-
-dicloro-α-
-
-ciclopentil
-
-benzeneace
-
-tato
-
-metil
-
-ciclopentil
-
-(3,4-
-
-diclorofe
-
-nil)acetato
-
-metil 3,4-
-
-dicloro-α-
-
-ciclopentil
-
-benzenea
-
-cetato
-
-3,4-dicloro
-
-\-α-ciclopen
-
-til-benze
-
-neacetico
-
-acido,metil
-
-estere
-
-DCCPM
+ciclopentil -(3,4- dicloro- fenil)- acetico acido metil estere metil 3,4- dicloro-α- ciclopentil benzeneace tato metil ciclopentil (3,4- diclorofe nil)acetato metil 3,4- dicloro-α- ciclopentil benzenea cetato 3,4-dicloro -α-ciclopen til-benze neacetico acido,metil estere DCCPM
 
 Ossazepam
 
@@ -438,19 +474,7 @@ rilmazafone
 
 rilmazolam
 
-8-cloro-6-( 2-
-
-clorofenil )-N,N
-
-\-dimetil-4H-
-
-\[1,2,4\]triazolo
-
-\[1,5-a\]\[1,4\]
-
-benzodiazepina-
-
-2-carbossammide
+8-cloro-6-( 2- clorofenil )-N,N -dimetil-4H- \[1,2,4\]triazolo \[1,5-a\]\[1,4\] benzodiazepina- 2-carbossammide
 
 Ro 07-3953
 
