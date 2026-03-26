@@ -140,35 +140,9 @@ BD-798
 
 CL-218,872
 
-3-metil-6-\[3-(
+3-metil-6-\[3-( trifluorometil )fenil\]\[1,2,4\] triazolo\[4,3-b\] piridazina
 
-trifluorometil
-
-)fenil\]\[1,2,4\]
-
-triazolo\[4,3-b\]
-
-piridazina
-
-3-metil-6-
-
-\[3-(trifluo
-
-rometil)fe
-
-nil\]-\[1,2,4
-
-\]triazolo\[3
-
-,4-f\]pirida
-
-zina
-
-CL 218,872
-
-CL 218872
-
-CL 218872
+3-metil-6- \[3-(trifluo rometil)fe nil\]-\[1,2,4 \]triazolo\[3 ,4-f\]pirida zina CL 218,872 CL 218872 CL 218872
 
 Clobazam
 
@@ -178,29 +152,9 @@ Clobromazolam
 
 Clonazafone
 
-2-ammino-N-«2-\[
+2-ammino-N-«2-\[ 2-(2-clorobenzo il)-4-nitroanili na\]-2-ossoetil» acetammide
 
-2-(2-clorobenzo
-
-il)-4-nitroanili
-
-na\]-2-ossoetil»
-
-acetammide
-
-2-ammino-N-
-
-(2-( (2- (2-cloroben
-
-zoil)-4-ni
-
-trofenil)am
-
-mino)-2-os
-
-soetil)ace
-
-tammide
+2-ammino-N- (2-( (2- (2-cloroben zoil)-4-ni trofenil)am mino)-2-os soetil)ace tammide
 
 clonazafone deglicinato
 
@@ -266,41 +220,9 @@ Etifossina
 
 etilbromazolam
 
-8-bromo-1-etil-
+8-bromo-1-etil- 6-fenil-4H-\[1,2, 4\] triazolo\[4,3- a\]\[1,4\]benzodia zepina
 
-6-fenil-4H-\[1,2,
-
-4\] triazolo\[4,3-
-
-a\]\[1,4\]benzodia
-
-zepina
-
-8-bromo-1-e
-
-til-6-fenil
-
-\-4H-benzo\[f
-
-\]\[1,2,4\]tri
-
-azolo\[4,3-a
-
-\]\[1,4\]diaze
-
-pina
-
-1-demetil 1
-
-\-etil broma
-
-zolam
-
-decloro-bro
-
-mo-alprazo
-
-lam
+8-bromo-1-e til-6-fenil -4H-benzo\[f \]\[1,2,4\]tri azolo\[4,3-a \]\[1,4\]diaze pina 1-demetil 1 -etil broma zolam decloro-bro mo-alprazo lam
 
 Etil loflazepato
 
