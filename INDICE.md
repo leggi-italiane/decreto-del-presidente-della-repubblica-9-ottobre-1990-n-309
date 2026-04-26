@@ -164,4 +164,5 @@
 - [ALLEGATO III](altro/att_Allegato-III.md)
 - [Allegato III-bis](altro/att_Allegato-III-Allegato-III-bis.md)
 - [TABELLA I](altro/att_Tabelle.md)
-- [Tabelle~2](altro/att_Tabelle~2.md)
+- [CUMIL-FUBINACA](altro/att_Tabelle~2.md)
+- [TABELLA II](altro/att_Tabelle~3.md)
