@@ -228,6 +228,108 @@ N-(2-fluoro fenil) -N- \[1-\[2- (2-fluoro fenil) etil\]-3 -metil-4- piperidil\] 
 
 1-(2-fluorofenil)-N- metilpropan-2-amina
 
+2-formil-delta-9-THCP
+
+6,6,9-trimetil-3-eptil
+
+\-2-formil-6a,7,8,10a-
+
+tetraidro-6Hdibenzo
+
+\[b,d\]piran-1-olo
+
+3-eptil-1-
+
+idrossi-
+
+6,6,9-
+
+trimetil-
+
+6a,7,8,10a
+
+\-tetraidro
+
+benzo\[c\]
+
+cromene-2-
+
+carbalde
+
+ide
+
+3-eptil-1-
+
+idrossi-
+
+6,6,9-
+
+trimetil-
+
+6a,7,8,10a
+
+\-tetraidro
+
+\-6H-benzo
+
+\[c\]cromene
+
+\-2-carbal
+
+deide
+
+2-formil-
+
+Δ9-THCP
+
+delta-9-
+
+THCP-2-
+
+carbalde
+
+ide
+
+delta-9-
+
+tetraidro
+
+cannabi
+
+forol-2-
+
+carbalde
+
+ide
+
+Δ9-tetrai
+
+drocannabi
+
+forol-2-
+
+carbalde
+
+ide
+
+2-formil-
+
+delta-9-
+
+tetraidro
+
+cannabi
+
+forolo
+
+2-formil-
+
+Δ9-tetrai
+
+drocanna
+
+biforolo
+
 2F-QMPSB
 
 chinolin-8-il-3-( (4,4-di- fluoropiperidin-1-il) solfonil)-4-metilbenzoato
@@ -678,59 +780,9 @@ N-(adamantan-1-il)-1- (4-fluorobutil)-1H-indazol -3-carbossamide
 
 4F-ADMB-BINACA
 
-N-(1-ammino-3,3-
+N-(1-ammino-3,3- dimetil-1-ossobutan-2 -il)-1-(4-fluoro butil)-1H-indazol-3- carbossammide
 
-dimetil-1-ossobutan-2
-
-\-il)-1-(4-fluoro
-
-butil)-1H-indazol-3-
-
-carbossammide
-
-N-(1-carba
-
-moil-2,2-
-
-dmetil-
-
-propil)-1-
-
-(4-fluoro
-
-butil)inda
-
-zol-3-
-
-carbossam
-
-mide
-
-ADMB-4F-
-
-BINACA
-
-4F-ADMB-
-
-BUTINACA
-
-4F-ADB-
-
-BUTINACA
-
-4-fluoro-
-
-ADB-BUTI
-
-NACA
-
-4F-ADB-
-
-BINACA
-
-ADB-4F-
-
-BUTINACA
+N-(1-carba moil-2,2- dmetil- propil)-1- (4-fluoro butil)inda zol-3- carbossam mide ADMB-4F- BINACA 4F-ADMB- BUTINACA 4F-ADB- BUTINACA 4-fluoro- ADB-BUTI NACA 4F-ADB- BINACA ADB-4F- BUTINACA
 
 4F-deprenyl
 
@@ -752,99 +804,9 @@ Metil N-\[1- (4-fluoro- butil)-1H- indol-3- carbonil\]-3 -metilvalinato Metil 2-
 
 4F-MDMB-PINACA
 
-metil2-\[1-(4-fluoropen
+metil2-\[1-(4-fluoropen til)-1H-indazol-3- carbossammide\]-3,3- dimetilbutanoato
 
-til)-1H-indazol-3-
-
-carbossammide\]-3,3-
-
-dimetilbutanoato
-
-metil2-«\[1
-
-\-(4-fluoro
-
-pentil)-1H
-
-\-indazol-3
-
-\-il\]carbos
-
-sammide»-
-
-3,3-dimeti
-
-lbutanoato
-
-metil2-\[\[1
-
-\-(4-fluoro
-
-pentil)in
-
-dazol-3-
-
-carbonil\]
-
-ammino\]-
-
-3,3-
-
-dimetilbu
-
-tanoato
-
-metilN-\[1-
-
-(4-fluoro
-
-pentil)-1H
-
-\-indazol-
-
-3-carbo
-
-nil\]-3-
-
-metil-L-
-
-valinato
-
-N-\[\[1-(4-
-
-fluoropen
-
-til)-1H-
-
-indazol-3
-
-\-il\]carbo
-
-nil\]-3-
-
-metil-L-
-
-valina
-
-metil
-
-estere
-
-4F-ADB
-
-4-fluoro
-
-ADB
-
-4-fluoro-
-
-MDMB-
-
-PINACA
-
-MDMB-4F-
-
-PINACA
+metil2-«\[1 -(4-fluoro pentil)-1H -indazol-3 -il\]carbos sammide»- 3,3-dimeti lbutanoato metil2-\[\[1 -(4-fluoro pentil)in dazol-3- carbonil\] ammino\]-3,3- dimetilbu tanoato metilN-\[1- (4-fluoro pentil)-1H -indazol- 3-carbo nil\]-3- metil-L- valinato N-\[\[1-(4- fluoropen til)-1H- indazol-3 -il\]carbo nil\]-3- metil-L- valina metil estere 4F-ADB 4-fluoro ADB 4-fluoro- MDMB- PINACA MDMB-4F- PINACA
 
 4F-MPH
 
@@ -1256,6 +1218,56 @@ Alfa-PHiP α-pirro- lidinoisoesio- fenone α-pirroli di- noisoesa- fenone α-PiH
 
 αMPip- isoesano- fenone alfa-MPip -isoesa- nofenone α-(4-meti- lpiperi- dina)-isoe sanofenone alfa- (4-metil- piperi- dina)- isoesa- nofenone α-MPipHiP α-MPipiHP alfa- MPipHiP alfa- MPipiHP alfa- MPip-iHP
 
+α-PiHPP
+
+5-metil-1-fenil
+
+\-2-(pirrolidin-1-il)
+
+esan-1-one
+
+5-metil-1-
+
+fenil-2-
+
+(1-pirro
+
+lidinil)-1
+
+\-esanone
+
+α-PiHPP
+
+α-pirroli
+
+dinoisoe
+
+ptanofe
+
+none
+
+alfa-pirro
+
+lidinoisoe
+
+ptanofeno
+
+ne
+
+alfa-PiHPP
+
+alfa-PiHpP
+
+α-PiHpP
+
+iso-PV8
+
+αP-iHpP
+
+α-P-isoept
+
+anofenone
+
 A-FUBIACA
 
 N-(1-adamantil)-2- \[1-\[(4-fluorofenil)metil\] indol-3-il\]acetammide
@@ -1313,6 +1325,72 @@ N-(1-ammino-3,3-dimetil-1 -ossobutan-2-il)-5-bromo- 1H-indazol-3-carbossammide
 ADB-BUTINACA
 
 N-(1-ammino-3,3- dimetil- 1-ossobutan-2-il)-1- butil-1H-indazolo-3-c arbossamide
+
+ADMB-FUBBIOCA
+
+N-(1-ammino-3,3-dime
+
+til-1-ossobutan-2-il)-
+
+3-\[(4-fluorofenil)
+
+metil\]-2-osso-2,3-
+
+diidro-1H-1,3-
+
+benzimidazol-1-
+
+carbossammide
+
+N-(1-car
+
+bamoil-2,2
+
+\-dimetil-
+
+propil)-3-
+
+\[(4-fluoro
+
+fenil)
+
+metil\]-2-
+
+osso-benzi
+
+midazol-1-
+
+carbossam
+
+mide
+
+N-\[1-(ammi
+
+nocarbo
+
+nil)-2,2-
+
+dimetilpro
+
+pil\]-3-(4-
+
+fluoroben
+
+zil)-2-
+
+osso-2,3-
+
+diidro-1H-
+
+benzimida
+
+zol-1-car
+
+bossammide
+
+ADB-
+
+FUBBIOCA
 
 AMB-FUBINACA
 
@@ -1542,15 +1620,7 @@ Analoghi di struttura derivanti dal 3-(1-naftoil)indolo
 
 Analoghi di struttura e derivati del fentanil (vedi nota descrittiva in calce alla Tabella)
 
-analoghi di struttura
-
-e derivati del 2-
-
-\[(fenil)metil\]-
-
-benzimidazol-1-il\]-
-
-etanammina
+analoghi di struttura e derivati del 2- \[(fenil)metil\]- benzimidazol-1-il\]- etanammina
 
 analogo pent-4-ene di MDA 19
 

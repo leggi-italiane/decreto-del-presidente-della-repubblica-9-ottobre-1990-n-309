@@ -26,61 +26,9 @@ CUMIL-PeGACLONE
 
 CUMIL-PMINACA
 
-1-pentil-N-(2-fenilpro
+1-pentil-N-(2-fenilpro pan-2-il)-4,5,6,7- tetraidro-1H-4,7- metanoindazol-3- carbossammide
 
-pan-2-il)-4,5,6,7-
-
-tetraidro-1H-4,7-
-
-metanoindazol-3-
-
-carbossammide
-
-N-(1-metil
-
-\-1-fenil-
-
-etil)-3-
-
-pentil-3,4
-
-\-diazatri
-
-ciclo\[5.2.
-
-1.02,6\]
-
-deca-2(6),
-
-4-diene-5-
-
-carbossam
-
-mide
-
-3-pentil-
-
-N-(2-fenil
-
-propan-2-
-
-il)-3,4-
-
-diazatrici
-
-clo\[5.2.1.
-
-02,6\]deca
-
-\-2(6),4-
-
-diene-5-
-
-carbossam
-
-mide
-
-SGT-313
+N-(1-metil -1-fenil- etil)-3- pentil-3,4 -diazatri ciclo\[5.2. 1.02,6\] deca-2(6), 4-diene-5- carbossam mide 3-pentil- N-(2-fenil propan-2- il)-3,4- diazatrici clo\[5.2.1. 02,6\]deca -2(6),4- diene-5- carbossam mide SGT-313
 
 CUMIL-5F-PINACA
 
@@ -151,6 +99,90 @@ delta-9-THCH
 3-esil-6a,7,8,10a- tetraidro-6,6,9- trimetil-6H-dibenzo \[b,d\]piran-1-olo
 
 3-esil-6, 6,9- trimetil- 6a,7,8,10a -tetraidr- obenzo\[c\] cromen-1 -olo 3-esil-6, 6,9- trimetil- 6a,7,8,10a -tetraidro -6H-benzo \[c\]cromen -1-olo delta-9- THCH delta-9- tetraidro- cannabie- solo Δ9-THCH tetraidro- cannabie- solo tetraidro- cannabin- olo-C THC-C6 n-esil- Δ9-THC n-esil- delta-9- THC Δ9- Paraesil
+
+delta-9-THCP-metilcar
+
+bonato
+
+Metil6,6,9-trimetil-3-
+
+eptil-6a,7,8,10a-
+
+tetraidro-6H-dibenzo
+
+\[b,d\]piran-1-ile
+
+carbonato
+
+3-eptil-6,
+
+6,9-trime
+
+til-6a,7,
+
+8,10a-te
+
+traidro-6H
+
+\-benzo\[c\]
+
+cromen-1-
+
+ile metil
+
+carbonato
+
+(3-eptil-
+
+6,6,9-
+
+trimetil-
+
+6a,7,8,10a
+
+\-tetraidro
+
+benzo\[c\]
+
+cromen-1-
+
+ile)metil
+
+carbonato
+
+Δ9-THCP-
+
+metilcarbo
+
+nato
+
+Δ9-tetrai
+
+drocannabi
+
+noforolo
+
+metilcarbo
+
+nato
+
+delta-9-
+
+THCP-O-
+
+metilcarbo
+
+nato
+
+delta-9-
+
+tetraidro
+
+cannabifo
+
+rolo metil
+
+carbonato
 
 delta-9-THCV
 
@@ -784,89 +816,9 @@ M-ALFA-HCMA
 
 MADMB-4en-PINACA
 
-N-\[3,3-dimetil-1-
+N-\[3,3-dimetil-1- (metilammino)-1- ossobutan-2-il\]-1- (pent-4-en-1-il)-1H- indazol-3- carbossammide
 
-(metilammino)-1-
-
-ossobutan-2-il\]-1-
-
-(pent-4-en-1-il)-1H-
-
-indazol-3-
-
-carbossammide
-
-N-\[1-
-
-(metilam
-
-minocar
-
-bonil)-2,2
-
-\-dimetil
-
-propil\]-1-
-
-(4-penten
-
-\-1-il)-1H-
-
-indazol-3-
-
-carbossam
-
-mide
-
-N-\[2,2-
-
-dimetil-1-
-
-(metilcar
-
-bamoil)
-
-propil\]-1-
-
-pent-4-
-
-enil-
-
-indazol-3-
-
-carbossam
-
-mide
-
-N-\[3,3-
-
-dimetil-1-
-
-(metilam
-
-mino)-1-
-
-ossobutan-
-
-2-il\]-1-
-
-pent-4-
-
-enilinda
-
-zol-3-
-
-carbossam
-
-mide
-
-MADB-4en-
-
-PINACA
-
-MMAB-4en-
-
-PINACA
+N-\[1- (metilam minocar bonil)-2,2 -dimetil propil\]-1- (4-penten -1-il)-1H- indazol-3- carbossam mide N-\[2,2- dimetil-1- (metilcar bamoil) propil\]-1- pent-4- enil- indazol-3- carbossam mide N-\[3,3- dimetil-1- (metilam mino)-1- ossobutan- 2-il\]-1- pent-4- enilinda zol-3- carbossam mide MADB-4en- PINACA MMAB-4en- PINACA
 
 MALT
 
@@ -1372,6 +1324,56 @@ N-pirrolidinil-3,4 -DMA
 
 1-(1-(3,4- dimetossi fenil)pro pan-2-il) pirrolidi na N-pirro lidinil- DMA N-pir rolidinil -3,4-dime tossiamfe tamina N-pirroli dinil-dime tossiamfe tamina
 
+N-propil efenidina
+
+N-(1,2-difeniletil)
+
+propan-1-ammina
+
+N-(1,2-
+
+difenile
+
+til)-1-
+
+propanam
+
+mina
+
+α-fenil-N-
+
+propil-
+
+benzene-
+
+etanammina
+
+(1,2-dife
+
+niletil)
+
+(propil)
+
+ammina
+
+N-propil-
+
+1,2-difeni
+
+letilam
+
+mina
+
+N-propil
+
+EPE
+
+NSC 36860
+
+propilfeni
+
+dina
+
 N-sec-butil-pente- drone
 
 2-\[(butan-2-il)ammino \]-1-fenilpentan-1-one
@@ -1680,21 +1682,9 @@ Tilidina
 
 tilmetamina
 
-2-(metilammino)-2-
+2-(metilammino)-2- (tiofen-2-il) cicloesan-1-one
 
-(tiofen-2-il)
-
-cicloesan-1-one
-
-2-(metilam
-
-mino)-2-
-
-(2-tien
-
-il)cicloe
-
-sanone
+2-(metilam mino)-2- (2-tien il)cicloe sanone
 
 Tiofenefentanil
 
